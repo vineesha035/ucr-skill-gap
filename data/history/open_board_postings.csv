@@ -1,4 +1,6 @@
 first_seen,source,role_family,company,title,location,url
+2026-11-28,boards,data_science,gitlab,"Data Scientist, Enterprise Analytics","Remote, United Kingdom",https://job-boards.greenhouse.io/gitlab/jobs/8963786002
+2026-11-28,boards,software,flyzipline,Sr. Client Platform Engineer,"South San Francisco, California, USA",https://www.zipline.com/open-roles/8217395003?gh_jid=8217395003
 2026-11-27,boards,software,stripe,Software Engineer,"South San Francisco, CA",https://stripe.com/jobs/search?gh_jid=8421434
 2026-11-27,boards,software,stripe,Software Engineer,"South San Francisco, CA ",https://stripe.com/jobs/search?gh_jid=8421452
 2026-11-27,boards,software,stripe,"Software Engineer, Backend","Seattle, WA",https://stripe.com/jobs/search?gh_jid=8421091
@@ -613,7 +615,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,data_science,waymo,"Senior Machine Learning Engineer, Predictive Planner, Systems Arch","Mountain View, CA, USA; San Francisco, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=8191840
 2026-11-07,boards,data_science,waymo,"Senior Machine Learning Engineer, Runtime and Serving","Mountain View, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=7845732
 2026-11-07,boards,data_science,waymo,"Senior Machine Learning Engineer, Scenes, Traffic Controls","Mountain View, California, United States, San Francisco, California, United States",https://careers.withwaymo.com/jobs?gh_jid=8212626
-2026-11-07,boards,data_science,waymo,"Senior Machine Learning Engineer, Simulation","Mountain View, CA, USA; New York, NY, USA",https://careers.withwaymo.com/jobs?gh_jid=7430187
 2026-11-07,boards,data_science,waymo,"Senior Machine Learning Engineer, Vehicle Interaction & Behavior Policy ML","Mountain View, California, USA",https://careers.withwaymo.com/jobs?gh_jid=8157298
 2026-11-07,boards,data_science,waymo,"Senior ML Compiler Engineer, Compute","Mountain View, CA, US; New York, NY, US",https://careers.withwaymo.com/jobs?gh_jid=8049986
 2026-11-07,boards,software,waymo,Senior Onboard Developer Platform Software Engineer,"Mountain View, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=7461052
@@ -667,7 +668,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,waymo,Staff Software Engineer - Simulation Realism,"Mountain View, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=8031615
 2026-11-07,boards,software,waymo,"Staff Software Engineer, Simulator Platform","Mountain View, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=7222566
 2026-11-07,boards,software,waymo,Staff Software Engineer / Technical Lead Manager ,"San Francisco, California, United States",https://careers.withwaymo.com/jobs?gh_jid=7680942
-2026-11-07,boards,software,waymo,"Staff Software Engineer, TLM, Quantitative Evaluations","San Francisco, CA, USA; Mountain View, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=8244908
 2026-11-07,boards,data_science,waymo,"Staff/Sr. Staff Machine Learning Engineer - World Modeling, Simulation","Mountain View, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=6669555
 2026-11-07,boards,robotics,waymo,"Staff Tech Lead, Machine Learning Engineer, Perception","Mountain View, California, United States; San Francisco, California, United States",https://careers.withwaymo.com/jobs?gh_jid=7450706
 2026-11-07,boards,data_science,waymo,"Staff Tech Lead Manager, Machine Learning, Simulator Evaluation ","Mountain View, California, United States; San Francisco, California, United States. ",https://careers.withwaymo.com/jobs?gh_jid=8209790
