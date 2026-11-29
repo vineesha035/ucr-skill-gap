@@ -1,4 +1,5 @@
 first_seen,source,role_family,company,title,location,url
+2026-11-29,boards,robotics,waymo,"Staff Vehicle Controls Engineer, Steering","Mountain View, Ca, USA;Novi, Mi, USA",https://careers.withwaymo.com/jobs?gh_jid=8427947
 2026-11-28,boards,data_science,gitlab,"Data Scientist, Enterprise Analytics","Remote, United Kingdom",https://job-boards.greenhouse.io/gitlab/jobs/8963786002
 2026-11-28,boards,software,flyzipline,Sr. Client Platform Engineer,"South San Francisco, California, USA",https://www.zipline.com/open-roles/8217395003?gh_jid=8217395003
 2026-11-27,boards,software,stripe,Software Engineer,"South San Francisco, CA",https://stripe.com/jobs/search?gh_jid=8421434
@@ -676,7 +677,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,waymo,"Staff Tech Lead Software Engineer, Vehicle Realism Platform","Mountain View, CA, USA; San Francisco, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=8209835
 2026-11-07,boards,data_science,waymo,"Staff Technical Lead Manager, Simulation, Machine Learning ","New York, NY, USA; Mountain View, CA, USA; San Francisco, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=7483051
 2026-11-07,boards,robotics,waymo,"Staff TLM, Perception, Sensor Pipelines","Mountain View, CA, USA; San Francisco, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=7596467
-2026-11-07,boards,robotics,waymo,"Staff Vehicle Controls Engineer, Steering","Mountain View, Ca, USA;Novi, Mi, USA",https://careers.withwaymo.com/jobs?gh_jid=7490150
 2026-11-07,boards,data_science,waymo,Tech Lead  Manager ML Optimization,"Mountain View, California, United States",https://careers.withwaymo.com/jobs?gh_jid=7686010
 2026-11-07,boards,data_science,waymo,"Technical Lead Manager, Machine Learning, Maneuvering Tech","Mountain View, California, USA; San Francisco, California, USA",https://careers.withwaymo.com/jobs?gh_jid=7460470
 2026-11-07,boards,data_science,waymo,"Technical Program Manager - Onboard Systems, ML Modeling ","Mountain View, CA, USA; San Francisco, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=8204338
@@ -2301,7 +2301,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,data_science,discord,Staff Data Engineer,San Francisco Bay Area,https://job-boards.greenhouse.io/discord/jobs/8691572002
 2026-11-07,boards,data_science,discord,"Staff Data Scientist, Causal Inference & Experimentation",San Francisco Bay Area,https://job-boards.greenhouse.io/discord/jobs/8652853002
 2026-11-07,boards,data_science,discord,"Staff Software Engineer, Machine Learning (Consumer Revenue)",San Francisco Bay Area,https://job-boards.greenhouse.io/discord/jobs/8802354002
-2026-11-07,boards,robotics,dexterity,"Customer Product Solutions Manager, Aviation Robotics","Redwood City, CA",https://jobs.lever.co/dexterity/f955e34a-5b7e-41ac-8ca9-117e554c4635
 2026-11-07,boards,data_science,dexterity,"Principal Product Manager, Physical AI Applications (Retail & 3PL)","Redwood City, CA",https://jobs.lever.co/dexterity/9c4bd592-9047-4bea-81d5-1e760af2d4b6
 2026-11-07,boards,data_science,datadog,AI Research Scientist - Datadog AI Research (DAIR),"New York, New York, USA; Pittsburgh, Pennsylvania, USA",https://careers.datadoghq.com/detail/6572669/?gh_jid=6572669
 2026-11-07,boards,data_science,datadog,"Distinguished Architect, AI","New York, New York, USA; San Francisco, California, USA",https://careers.datadoghq.com/detail/7966795/?gh_jid=7966795
