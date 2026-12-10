@@ -1,9 +1,48 @@
 first_seen,source,role_family,company,title,location,url
+2026-12-10,boards,robotics,zoox,Staff Software Engineer – Cloud & Embedded Systems Configuration,"Foster City, CA",https://jobs.lever.co/zoox/4c616be1-4d0c-42fc-9413-cc78b2f8df20
+2026-12-10,boards,data_science,waymo,"Staff Product Data Scientist, Expansion","Mountain View, CA, US; San Francisco, CA, US",https://careers.withwaymo.com/jobs?gh_jid=8458879
+2026-12-10,boards,software,twilio,Software Engineer (L2),Remote - US,https://job-boards.greenhouse.io/twilio/jobs/8100236
+2026-12-10,boards,software,twilio,Software Engineer (L2) ,Remote - US,https://job-boards.greenhouse.io/twilio/jobs/7689461
+2026-12-10,boards,software,twilio,Software Engineer (L2) Messaging Channels Team ,Remote - US,https://job-boards.greenhouse.io/twilio/jobs/8247182
+2026-12-10,boards,data_science,spacex,AI Software Engineer (Starship Launch Engineering),"Starbase, TX",https://boards.greenhouse.io/spacex/jobs/8979474002?gh_jid=8979474002
+2026-12-10,boards,software,roblox,"Senior Security Software Engineer, Enterprise IAM","San Mateo, CA, United States",https://careers.roblox.com/jobs/8397870?gh_jid=8397870
+2026-12-10,boards,software,roblox,Senior Software Engineer - Notifications,"San Mateo, CA, United States",https://careers.roblox.com/jobs/8394812?gh_jid=8394812
+2026-12-10,boards,software,robinhood,"Senior Full Stack Engineer, Credit Cards","Menlo Park, CA; New York, NY",https://boards.greenhouse.io/robinhood/jobs/8438502?t=gh_src=&gh_jid=8438502
+2026-12-10,boards,data_science,robinhood,"Software Engineer, AI Security","Bellevue, WA; Menlo Park, CA",https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&gh_jid=8458185
+2026-12-10,boards,software,reddit,Software Engineer,"New York City, NY",https://job-boards.greenhouse.io/reddit/jobs/8460679
+2026-12-10,boards,data_science,reddit,Sr. Machine Learning Engineer,"New York City, NY",https://job-boards.greenhouse.io/reddit/jobs/8460600
+2026-12-10,boards,software,reddit,"Staff Software Engineer, Ads Privacy","San Francisco, CA",https://job-boards.greenhouse.io/reddit/jobs/8460571
+2026-12-10,boards,software,ramp,"Software Engineer, International","New York, NY (HQ)",https://jobs.ashbyhq.com/ramp/be75224c-854c-4a55-9da5-62ca2dcc09df
+2026-12-10,boards,robotics,ramp,"Senior Partner Account Manager, Embedded","New York, NY (HQ)",https://jobs.ashbyhq.com/ramp/ed1cdf7e-eb48-43bf-abc7-b058224492fc
+2026-12-10,boards,software,openai,"Principal Software Engineer, Model Serving Platform (Performance)",San Francisco,https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09
+2026-12-10,boards,data_science,openai,"Research Engineer/Research Scientist-Post Training, Consumer Agents",San Francisco,https://jobs.ashbyhq.com/openai/c33a5bc3-208f-4691-9c6d-8c672ea82fc8
+2026-12-10,boards,data_science,okta,Senior Data Engineering Manager,"San Francisco, CA, United States",https://www.okta.com/company/careers/opportunity/8448771?gh_jid=8448771
+2026-12-10,boards,software,mongodb,"Software Engineer 3, Billing Platform",New York City,https://www.mongodb.com/careers/job/?gh_jid=8435729
+2026-12-10,boards,data_science,instacart,Applied AI Lead,United States - Remote,https://instacart.careers/job/?gh_jid=8469344
+2026-12-10,boards,software,gitlab,Senior Backend Engineer,"Remote, United Kingdom",https://job-boards.greenhouse.io/gitlab/jobs/8955472002
+2026-12-10,boards,software,gitlab,"Staff Backend Engineer, SF Extensibility and Ecosystem","Remote, United Kingdom",https://job-boards.greenhouse.io/gitlab/jobs/8965472002
+2026-12-10,boards,software,gitlab,"Staff Backend Engineer, Unified Search and Query API","Remote, United States",https://job-boards.greenhouse.io/gitlab/jobs/8965449002
+2026-12-10,boards,software,dropbox,"Staff Backend Product Software Engineer, Tigris Agent Cloud",Remote - US: All locations,https://jobs.dropbox.com/listing/8443107?gh_jid=8443107
+2026-12-10,boards,software,dropbox,"Staff Infrastructure Software Engineer, Tigris Agent Cloud",Remote - US: All locations,https://jobs.dropbox.com/listing/8469714?gh_jid=8469714
+2026-12-10,boards,software,dropbox,"Staff Infrastructure Software Engineer, Tigris Agent Cloud",Remote - US: All locations,https://jobs.dropbox.com/listing/8469722?gh_jid=8469722
+2026-12-10,boards,software,coinbase,Site Reliability Engineer,Remote - USA,https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910
+2026-12-10,boards,software,coinbase,"Staff Software Engineer, Data Platform",Remote - USA,https://www.coinbase.com/careers/positions/8243697?gh_jid=8243697
+2026-12-10,boards,software,chime,"Senior Software Engineer, Developer Foundations","Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",https://boards.greenhouse.io/chime/jobs/8954542002?gh_jid=8954542002
+2026-12-10,boards,robotics,andurilindustries,Embedded Software Engineer,"Broomfield, Colorado, United States; Fort Collins, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5322046007?gh_jid=5322046007
+2026-12-10,boards,software,andurilindustries,Field Software Engineer,"Broomfield, Colorado, United States; Fort Collins, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5322361007?gh_jid=5322361007
+2026-12-10,boards,data_science,andurilindustries,Machine Learning Tracking Engineer,"Waltham, Massachusetts, United States",https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007
+2026-12-10,boards,data_science,andurilindustries,Machine Learning Tracking Engineer,"Broomfield, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007
+2026-12-10,boards,robotics,andurilindustries,Senior Embedded Linux Engineer - Altius 700,"Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5128646007?gh_jid=5128646007
+2026-12-10,boards,robotics,andurilindustries,Senior Firmware Engineer - Altius 700,"Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5303164007?gh_jid=5303164007
+2026-12-10,boards,data_science,andurilindustries,Senior Machine Learning Tracking Engineer,"Waltham, Massachusetts, United States",https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007
+2026-12-10,boards,data_science,andurilindustries,Senior Machine Learning Tracking Engineer,"Broomfield, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5322234007?gh_jid=5322234007
+2026-12-10,boards,software,andurilindustries,"Senior Software Engineer, Radar","Broomfield, Colorado, United States; Fort Collins, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5322333007?gh_jid=5322333007
+2026-12-10,boards,software,andurilindustries,"Site Reliability Engineer - Deployed, Connected Warfare","Honolulu, Hawaii, United States",https://boards.greenhouse.io/andurilindustries/jobs/5321772007?gh_jid=5321772007
+2026-12-10,boards,software,andurilindustries,"Site Reliability Engineer - Deployed, Connected Warfare","Colorado Springs, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5321775007?gh_jid=5321775007
 2026-12-09,boards,data_science,zoox,"Senior/Staff Software Engineer, ML Performance Optimization","Foster City, CA",https://jobs.lever.co/zoox/d94592cf-cbc6-4966-9761-e7e07b40da3b
 2026-12-09,boards,software,stripe,"Software Engineer, Terminal Developer Productivity","US - San Francisco, Seattle, New York City",https://stripe.com/jobs/search?gh_jid=8318506
 2026-12-09,boards,software,spacex,Software Engineer (Thermal & Fluid Analysis),"Starbase, TX",https://boards.greenhouse.io/spacex/jobs/8976476002?gh_jid=8976476002
 2026-12-09,boards,software,spacex,Sr. IT Site Reliability Engineer ,"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8975213002?gh_jid=8975213002
-2026-12-09,boards,software,scaleai,"Site Reliability Engineer, Infrastructure & Security","Washington, DC",https://job-boards.greenhouse.io/scaleai/jobs/4761821005
 2026-12-09,boards,data_science,samsara,Specialist Seller - Enterprise Select - (AI Products),Remote - CA; Remote - NY; Remote - OH; Remote - TX,https://www.samsara.com/company/careers/roles/8325410?gh_jid=8325410
 2026-12-09,boards,data_science,samsara,Specialist Seller - Enterprise Select -(AI Products),Remote - CA; Remote - NC,https://www.samsara.com/company/careers/roles/8325411?gh_jid=8325411
 2026-12-09,boards,data_science,samsara,"Specialist Seller, Enterprise Select (AI Products)",Remote - US,https://www.samsara.com/company/careers/roles/7292081?gh_jid=7292081
@@ -20,7 +59,6 @@ first_seen,source,role_family,company,title,location,url
 2026-12-09,boards,software,mongodb,"Senior Software Engineer, Atlas Clusters Platform",New York City,https://www.mongodb.com/careers/job/?gh_jid=8463005
 2026-12-09,boards,software,gusto,"Staff Software Engineer, Gustie Assist","Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",https://job-boards.greenhouse.io/gusto/jobs/8417564
 2026-12-09,boards,software,gitlab,Associate Backend Engineer,"Remote, United Kingdom",https://job-boards.greenhouse.io/gitlab/jobs/8955474002
-2026-12-09,boards,software,gitlab,Intermediate Backend Engineer,"Remote, United Kingdom",https://job-boards.greenhouse.io/gitlab/jobs/8973111002
 2026-12-09,boards,software,gitlab,Intermediate Backend Engineer,"Remote, Canada; Remote, United States",https://job-boards.greenhouse.io/gitlab/jobs/8952867002
 2026-12-09,boards,software,gitlab,Intermediate Backend Engineer,"Remote, United Kingdom",https://job-boards.greenhouse.io/gitlab/jobs/8955470002
 2026-12-09,boards,software,doordashusa,"Senior Software Engineer, Proactive Security - Platform",United States - Remote,https://job-boards.greenhouse.io/doordashusa/jobs/8337751
@@ -102,7 +140,6 @@ first_seen,source,role_family,company,title,location,url
 2026-12-04,boards,data_science,duolingo,"Staff Product Manager, Conversational AI","New York, NY; Pittsburgh, PA",https://careers.duolingo.com/jobs/8973067002?gh_jid=8973067002
 2026-12-04,boards,data_science,databricks,Specialist Solutions Architect - Data Engineering (Digital Native Business),United States,https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002
 2026-12-04,boards,data_science,coinbase,"Senior Data Scientist, Platform",Remote - USA,https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184
-2026-12-04,boards,software,coinbase,"Senior Software Engineer, Test Infrastructure",Remote - USA,https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406
 2026-12-04,boards,software,coinbase,Software Engineer,Remote - USA,https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733
 2026-12-04,boards,software,coinbase,Software Engineer,Remote - USA,https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792
 2026-12-04,boards,software,coinbase,"Staff Software Engineer, Security Platform",Remote - USA,https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811
@@ -136,8 +173,6 @@ first_seen,source,role_family,company,title,location,url
 2026-12-03,boards,software,roblox,Senior Software Engineer - IAM,"San Mateo, CA, United States",https://careers.roblox.com/jobs/8265850?gh_jid=8265850
 2026-12-03,boards,software,robinhood,"Software Engineer, Agentic Trading","Menlo Park, CA; New York, NY",https://boards.greenhouse.io/robinhood/jobs/8406591?t=gh_src=&gh_jid=8406591
 2026-12-03,boards,software,reddit,"Full-Stack Software Engineer, Signals",Remote - United States,https://job-boards.greenhouse.io/reddit/jobs/8415139
-2026-12-03,boards,data_science,reddit,Machine Learning Engineer,"San Francisco, CA",https://job-boards.greenhouse.io/reddit/jobs/8433778
-2026-12-03,boards,software,reddit,Senior Software Engineer,"New York City, NY",https://job-boards.greenhouse.io/reddit/jobs/8433650
 2026-12-03,boards,software,openai,"Software Engineer, Workload Validation",San Francisco,https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703
 2026-12-03,boards,data_science,openai,"Applied Scientist, Life Sciences",San Francisco,https://jobs.ashbyhq.com/openai/a984559b-a1b7-49d3-9610-8f9b84fac656
 2026-12-03,boards,software,openai,"Software Engineer, Inference Services - Multicloud",San Francisco,https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b
@@ -165,6 +200,7 @@ first_seen,source,role_family,company,title,location,url
 2026-12-02,boards,software,verkada,Senior Backend Engineer - Intercom,"San Mateo, CA United States",https://job-boards.greenhouse.io/verkada/jobs/5313913007
 2026-12-02,boards,software,verkada,Staff Backend Engineer - Licensing & Revenue Platform,"San Mateo, CA United States",https://job-boards.greenhouse.io/verkada/jobs/5313910007
 2026-12-02,boards,data_science,twilio,Machine Learning Engineer 4,Remote - US,https://job-boards.greenhouse.io/twilio/jobs/8405831
+2026-12-02,boards,software,twilio,Software Engineer Platform Access L3,Remote - US,https://job-boards.greenhouse.io/twilio/jobs/8419044
 2026-12-02,boards,data_science,spacex,"AI Deployment Manager, Public Sector","San Francisco, CA",https://boards.greenhouse.io/spacex/jobs/8961096002?gh_jid=8961096002
 2026-12-02,boards,data_science,spacex,"AI Tutor, Humanities - Temporary","Remote, United States",https://boards.greenhouse.io/spacex/jobs/8946343002?gh_jid=8946343002
 2026-12-02,boards,software,spacex,Flight Software Engineer (Starlink Mobile) ,"Redmond, WA",https://boards.greenhouse.io/spacex/jobs/8966270002?gh_jid=8966270002
@@ -179,7 +215,6 @@ first_seen,source,role_family,company,title,location,url
 2026-12-02,boards,software,spacex,"Software Engineer, X Core Product","Palo Alto, CA",https://boards.greenhouse.io/spacex/jobs/8966716002?gh_jid=8966716002
 2026-12-02,boards,robotics,spacex,Sr. Embedded Software Engineer (Starlink)   ,"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8960745002?gh_jid=8960745002
 2026-12-02,boards,robotics,spacex,Sr. GNC Software Engineer (Starship),"Starbase, TX",https://boards.greenhouse.io/spacex/jobs/8967954002?gh_jid=8967954002
-2026-12-02,boards,software,spacex,"Sr. Ground Software Engineer, LabVIEW (Falcon & Dragon)","Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8967743002?gh_jid=8967743002
 2026-12-02,boards,software,spacex,"Sr. Software Engineer, Ads Serving","Palo Alto, CA",https://boards.greenhouse.io/spacex/jobs/8967960002?gh_jid=8967960002
 2026-12-02,boards,software,spacex,"Sr. Software Engineer, Voice and Media Infrastructure","Palo Alto, CA",https://boards.greenhouse.io/spacex/jobs/8966458002?gh_jid=8966458002
 2026-12-02,boards,software,spacex,Sr. Wireless Software Engineer (Starlink),"Redmond, WA",https://boards.greenhouse.io/spacex/jobs/8966317002?gh_jid=8966317002
@@ -189,6 +224,7 @@ first_seen,source,role_family,company,title,location,url
 2026-12-02,boards,software,roblox,Senior Frontend Software Engineer - Marketplace,"San Mateo, CA, United States",https://careers.roblox.com/jobs/8414771?gh_jid=8414771
 2026-12-02,boards,software,robinhood,"Senior Software Engineer, Developer Infrastructure -I5","Menlo Park, CA",https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091
 2026-12-02,boards,data_science,openai,"Manager, Applied AI Engineering (SMB & Mid-Market)",San Francisco,https://jobs.ashbyhq.com/openai/6af8c527-2ac7-4a17-8f4b-e8450eae2a85
+2026-12-02,boards,software,okta,Staff Software Engineer,"Bellevue, WA, United States",https://www.okta.com/company/careers/opportunity/8359934?gh_jid=8359934
 2026-12-02,boards,software,motional,Senior Software Engineer Remote Vehicle Assistance,"Las Vegas, Nevada, United States",https://motional.com/open-positions/?gh_jid=8221413003#/8221413003
 2026-12-02,boards,software,gitlab,"Backend Engineer (Go), Primitives: Workflow Engine","Remote, United Kingdom",https://job-boards.greenhouse.io/gitlab/jobs/8962191002
 2026-12-02,boards,software,dropbox,"Senior Atlassian Cloud Engineer, Jira Service Management",Remote - US: Select locations,https://jobs.dropbox.com/listing/8328529?gh_jid=8328529
@@ -285,6 +321,7 @@ first_seen,source,role_family,company,title,location,url
 2026-12-01,boards,data_science,perplexity,"Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",San Francisco,https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0
 2026-12-01,boards,software,perplexity,"Member of Technical Staff (Software Engineer, Training Infrastructure)",San Francisco,https://jobs.ashbyhq.com/Perplexity/ec527647-fa98-4a40-bd7b-531daceab188
 2026-12-01,boards,software,openai,"Software Engineer, Businesses on ChatGPT",San Francisco,https://jobs.ashbyhq.com/openai/9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479
+2026-12-01,boards,software,okta,Senior Software Engineer,"San Francisco, CA, United States",https://www.okta.com/company/careers/opportunity/8359949?gh_jid=8359949
 2026-12-01,boards,data_science,nuro,"Machine Learning Engineer, Sensor Simulation","Mountain View, California (HQ)",https://nuro.ai/careersitem?gh_jid=8430558
 2026-12-01,boards,robotics,doordashusa,Digital & Embedded Electrical Engineer - Dot,"Oakland, CA",https://job-boards.greenhouse.io/doordashusa/jobs/8430699
 2026-12-01,boards,robotics,andurilindustries,"Embedded Software Engineer, Manufacturing ","Irvine, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5303349007?gh_jid=5303349007
@@ -496,7 +533,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-18,boards,software,discord,"Staff Software Engineer, Safety Platform",San Francisco Bay Area or Remote (U.S.),https://job-boards.greenhouse.io/discord/jobs/8948573002
 2026-11-18,boards,data_science,chime,"Senior Data Scientist, Lending","San Francisco, CA, USA",https://boards.greenhouse.io/chime/jobs/8612037002?gh_jid=8612037002
 2026-11-18,boards,data_science,anthropic,"Applied AI Engineer, Commercial","San Francisco, CA",https://job-boards.greenhouse.io/anthropic/jobs/5483945008
-2026-11-18,boards,data_science,affirm,"Manager, Machine Learning Engineering",Remote US,https://job-boards.greenhouse.io/affirm/jobs/8205742003
 2026-11-18,boards,software,affirm,"Software Engineer II, Backend",Remote Spain,https://job-boards.greenhouse.io/affirm/jobs/8197317003
 2026-11-17,boards,software,zoox,"Software Engineer, Vehicle Deployment","Foster City, CA",https://jobs.lever.co/zoox/15b6716e-5b08-4e04-a0c7-00532b82fa69
 2026-11-17,boards,software,waymo,"Director, Software Engineering - Hardware","Mountain View, California, USA",https://careers.withwaymo.com/jobs?gh_jid=8396527
@@ -517,7 +553,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-17,boards,data_science,gitlab,"Backend Engineer (Ruby), AI Engineering: AI Catalog ","Remote, United Kingdom",https://job-boards.greenhouse.io/gitlab/jobs/8940898002
 2026-11-17,boards,software,gitlab,"Senior Staff SRE, Architecture Engineering: Hosted Runners","Remote, Canada; Remote, United Kingdom; Remote, United States",https://job-boards.greenhouse.io/gitlab/jobs/8932489002
 2026-11-17,boards,data_science,figma,"Technical Program Manager, AI","New York, NY • United States",https://boards.greenhouse.io/figma/jobs/6261622004?gh_jid=6261622004
-2026-11-17,boards,data_science,discord,"Engineering Manager, Machine Learning - Safety",San Francisco Bay Area or Remote (U.S.),https://job-boards.greenhouse.io/discord/jobs/8761356002
 2026-11-17,boards,software,coinbase,"Senior Software Engineer, Financial Integrity",Remote - USA,https://www.coinbase.com/careers/positions/8395582?gh_jid=8395582
 2026-11-17,boards,data_science,anthropic,"Applied AI Architect, Beneficial Deployments (Non-Profits)","San Francisco, CA | New York City, NY",https://job-boards.greenhouse.io/anthropic/jobs/5484035008
 2026-11-17,boards,software,andurilindustries,"Infrastructure Engineer, Space","Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5282155007?gh_jid=5282155007
@@ -614,7 +649,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-12,boards,software,verkada,"Senior Software Engineer, Business Systems - Data Trust","San Mateo, CA United States",https://job-boards.greenhouse.io/verkada/jobs/5264711007
 2026-11-12,boards,software,verkada,Staff Software Engineer - Data Protection,"San Mateo, CA United States",https://job-boards.greenhouse.io/verkada/jobs/5143763007
 2026-11-12,boards,data_science,stripe,"Machine Learning Engineer, Transaction Risk","Seattle, New York City",https://stripe.com/jobs/search?gh_jid=8187574
-2026-11-12,boards,data_science,stripe,"Solutions Architect, Metronome (AI Native)","San Francisco, Seattle, US-Remote",https://stripe.com/jobs/search?gh_jid=8368260
 2026-11-12,boards,software,spacex,Aerospace Software Engineer (Starfall),"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8939698002?gh_jid=8939698002
 2026-11-12,boards,data_science,spacex,Data Engineer (Starship),"Starbase, TX",https://boards.greenhouse.io/spacex/jobs/8938027002?gh_jid=8938027002
 2026-11-12,boards,data_science,spacex,Data Scientist (Starlink),"Redmond, WA",https://boards.greenhouse.io/spacex/jobs/8920514002?gh_jid=8920514002
@@ -679,7 +713,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-12,boards,software,pinterest,"Staff Security Software Engineer, Detection & Response","Seattle, WA, US; Remote, US",https://www.pinterestcareers.com/jobs/?gh_jid=8230775
 2026-11-12,boards,software,pinterest,Staff Software Engineer,"San Francisco, CA, US; Los Angeles, CA, US; Seattle, WA, US; New York, NY, US",https://www.pinterestcareers.com/jobs/?gh_jid=8262940
 2026-11-12,boards,robotics,openai,"Firmware Engineer, Robotics",San Francisco,https://jobs.ashbyhq.com/openai/3f99bfef-5b1a-48ea-aed0-2dbd57b12722
-2026-11-12,boards,software,openai,"Principal Software Engineer, Full Stack — Codex",San Francisco,https://jobs.ashbyhq.com/openai/74842880-e750-4664-9e2e-83b4c96c5a03
 2026-11-12,boards,software,openai,"Full-Stack Software Engineer, Child Safety Tools & Systems",San Francisco,https://jobs.ashbyhq.com/openai/d7dfc19d-e508-4522-91fa-e31c3b612a47
 2026-11-12,boards,data_science,openai,"Partner Applied AI Engineer, Google Cloud ",San Francisco,https://jobs.ashbyhq.com/openai/9a57d693-24ad-4457-a408-50617551ea5e
 2026-11-12,boards,data_science,openai,"Partner Applied AI Engineer, Oracle and Cloud ISV",San Francisco,https://jobs.ashbyhq.com/openai/edfaa3d2-3434-4e51-af74-3945d63ad871
@@ -753,7 +786,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,data_science,zoox,"Engineering Manager, ML Performance Optimization","Foster City, CA",https://jobs.lever.co/zoox/222978c8-80d6-4a55-aa40-3bb6eb15671c
 2026-11-07,boards,robotics,zoox,"Engineering Manager, Robot Data Visualization","Foster City, CA",https://jobs.lever.co/zoox/29d141cb-1289-4954-8fe6-d9e6053cbf8c
 2026-11-07,boards,robotics,zoox,Firmware Validation Engineer,"Foster City, CA",https://jobs.lever.co/zoox/4b00bf61-6547-4c50-be83-5d659176090b
-2026-11-07,boards,data_science,zoox,"Lead AI Engineer – Enterprise, Data & AI","Foster City, CA",https://jobs.lever.co/zoox/48a6b2ac-0dcb-4481-ab26-386ce62decab
 2026-11-07,boards,data_science,zoox,"Lead Analytics Engineer – Enterprise, Data & AI","Foster City, CA",https://jobs.lever.co/zoox/17b2714f-5454-48a4-bb76-d14157575498
 2026-11-07,boards,data_science,zoox,Machine Learning Engineer - 3D Sensor Simulation,"Foster City, CA",https://jobs.lever.co/zoox/2347453a-f11f-4dc2-ad14-572bc1f6247f
 2026-11-07,boards,data_science,zoox,Machine Learning Engineer - Vision Foundation Models,"Foster City, CA",https://jobs.lever.co/zoox/06f146c2-25f6-40fd-8393-4f92ce518929
@@ -813,7 +845,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,zoox,Staff / Senior Staff Software Engineer - Collision Avoidance System,"Foster City, CA",https://jobs.lever.co/zoox/01ff8f1c-eda8-4c45-9cca-b4461d8757d5
 2026-11-07,boards,software,zoox,"Staff Software Engineer - GPU System Software, Onboard Execution","Foster City, CA",https://jobs.lever.co/zoox/6f987774-9331-46fa-991a-0e01e0c69282
 2026-11-07,boards,software,zoox,Staff/Senior Staff Software Engineer - Product Security,"Foster City, CA",https://jobs.lever.co/zoox/bdeeba8c-947d-474d-9d90-d788d09d0ce6
-2026-11-07,boards,robotics,zoox,"Systems Engineer, Autonomy Verification and Validation","Foster City, CA",https://jobs.lever.co/zoox/1d0b857f-cd93-4ba3-a9d2-a23721c4c97c
 2026-11-07,boards,robotics,zoox,Wireless Firmware Validation Engineer,"Foster City, CA",https://jobs.lever.co/zoox/5b0c4c1d-9308-4809-995a-223161fb5068
 2026-11-07,boards,data_science,waymo,AI Enablement Lead,"Mountain View, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=8044534
 2026-11-07,boards,data_science,waymo,Data Scientist,"Mountain View, California, USA; San Francisco, California, USA",https://careers.withwaymo.com/jobs?gh_jid=7455592
@@ -828,7 +859,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,waymo,"Principal Software Engineer, Post Training","Mountain View, CA. USA",https://careers.withwaymo.com/jobs?gh_jid=8140089
 2026-11-07,boards,data_science,waymo,"Research Scientist, Map Scalability","Mountain View, CA, U.S.A ; San Francisco, CA, U.S.A ; New York City, NY, U.S.A",https://careers.withwaymo.com/jobs?gh_jid=8180692
 2026-11-07,boards,robotics,waymo,"Research Scientist, RL for Autonomous Planning & World Modeling  ","Mountain View, CA, USA; San Francisco, CA, USA; Kirkland, WA, USA; New York City, NY, USA",https://careers.withwaymo.com/jobs?gh_jid=8165872
-2026-11-07,boards,software,waymo,Senior Android Platform Engineer,"San Francisco, CA, USA; Mountain View, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=7382506
 2026-11-07,boards,software,waymo,"Senior Backend Engineer, Security","Mountain View, CA, USA ; San Francsico, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=7347335
 2026-11-07,boards,data_science,waymo,Senior Data Engineer,"Mountain View, California, USA",https://careers.withwaymo.com/jobs?gh_jid=7438328
 2026-11-07,boards,data_science,waymo,Senior Data Scientist,"Mountain View, California, USA; San Francisco, California, USA",https://careers.withwaymo.com/jobs?gh_jid=7456042
@@ -949,12 +979,10 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,stripe,"Backend/API Engineer, Money as a Service",US,https://stripe.com/jobs/search?gh_jid=6176758
 2026-11-07,boards,software,stripe,"Backend Engineer, Core Technology","US-Remote, Chicago, Seattle, San Francisco",https://stripe.com/jobs/search?gh_jid=6042172
 2026-11-07,boards,software,stripe,"Backend Engineer, Developer & End-user Experience Platform","Toronto Canada, San Francisco, Remote in US, Remote in Canada",https://stripe.com/jobs/search?gh_jid=7292520
-2026-11-07,boards,data_science,stripe,"Data Scientist, FX Quantitative Research","New York, NY",https://stripe.com/jobs/search?gh_jid=8346831
 2026-11-07,boards,software,stripe,"Full Stack Engineer, Bridge","San Francisco, NYC",https://stripe.com/jobs/search?gh_jid=8142764
 2026-11-07,boards,software,stripe,"Full Stack Engineer, Support Experience (Greater China Support)",US,https://stripe.com/jobs/search?gh_jid=8039548
 2026-11-07,boards,software,stripe,"Infrastructure Engineer, Privy",New York,https://stripe.com/jobs/search?gh_jid=7462961
 2026-11-07,boards,data_science,stripe,"Machine Learning Engineer, Radar",Seattle,https://stripe.com/jobs/search?gh_jid=8243617
-2026-11-07,boards,data_science,stripe,"Partner Development Manager, AI Partnerships",San Francisco,https://stripe.com/jobs/search?gh_jid=8165269
 2026-11-07,boards,software,stripe,"Software Engineer, Bridge","San Francisco, NY, Seattle",https://stripe.com/jobs/search?gh_jid=7277110
 2026-11-07,boards,software,stripe,"Software Engineer, High Availability and Disaster Recovery","Seattle, WA",https://stripe.com/jobs/search?gh_jid=8197135
 2026-11-07,boards,software,stripe,"Software Engineer, New Grad","San Francisco, Seattle, New York",https://stripe.com/jobs/search?gh_jid=8128744
@@ -1012,7 +1040,7 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,robotics,spacex,Embedded Software Engineer (Starlink),"Bastrop, TX",https://boards.greenhouse.io/spacex/jobs/8706480002?gh_jid=8706480002
 2026-11-07,boards,data_science,spacex,Environmental Engineer (AI Supercomputer) ,"Memphis, TN",https://boards.greenhouse.io/spacex/jobs/8639498002?gh_jid=8639498002
 2026-11-07,boards,data_science,spacex,Environmental Health & Safety Engineer (AI Supercomputer),"Memphis, TN",https://boards.greenhouse.io/spacex/jobs/8861009002?gh_jid=8861009002
-2026-11-07,boards,data_science,spacex,Environmental Health & Safety Specialist (AI Supercomputer),"Memphis, TN",https://boards.greenhouse.io/spacex/jobs/8652202002?gh_jid=8652202002
+2026-11-07,boards,data_science,spacex,Environmental Health & Safety Technician (AI Supercomputer),"Memphis, TN",https://boards.greenhouse.io/spacex/jobs/8652223002?gh_jid=8652223002
 2026-11-07,boards,robotics,spacex,Environmental & Thermal Control Engineer (Dragon),"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8904042002?gh_jid=8904042002
 2026-11-07,boards,software,spacex,Flight Software Infrastructure Engineer (Starlink),"Redmond, WA",https://boards.greenhouse.io/spacex/jobs/8692260002?gh_jid=8692260002
 2026-11-07,boards,software,spacex,Full Stack Engineer (Application Software),"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8681166002?gh_jid=8681166002
@@ -1048,7 +1076,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,robotics,spacex,GNC Engineer (Dragon) ,"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8933642002?gh_jid=8933642002
 2026-11-07,boards,robotics,spacex,"GNC Engineer - Embedded Controls, AI Satellites (Starmind)","Bastrop, TX",https://boards.greenhouse.io/spacex/jobs/8677846002?gh_jid=8677846002
 2026-11-07,boards,robotics,spacex,GNC Engineer - Embedded Controls (Starlink),"Redmond, WA",https://boards.greenhouse.io/spacex/jobs/8784235002?gh_jid=8784235002
-2026-11-07,boards,robotics,spacex,"GNC Engineer, Fleet Management (Starshield)","Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8564126002?gh_jid=8564126002
 2026-11-07,boards,robotics,spacex,"GNC Engineer, Orbit Determination/Stargaze (Starlink)","Redmond, WA",https://boards.greenhouse.io/spacex/jobs/8751036002?gh_jid=8751036002
 2026-11-07,boards,robotics,spacex,"GNC Engineer, Phased Array Devices (Starshield) ","Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8749195002?gh_jid=8749195002
 2026-11-07,boards,robotics,spacex,GNC Engineer (Starfall),"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8665541002?gh_jid=8665541002
@@ -1060,7 +1087,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,spacex,"IT Infrastructure Engineer, Virtualization & Storage ","Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8875925002?gh_jid=8875925002
 2026-11-07,boards,software,spacex,"IT Network Infrastructure Engineer, Launch","Starbase, TX",https://boards.greenhouse.io/spacex/jobs/8933928002?gh_jid=8933928002
 2026-11-07,boards,software,spacex,"IT Network Infrastructure Engineer, Outside Plant","College Station, TX",https://boards.greenhouse.io/spacex/jobs/8932628002?gh_jid=8932628002
-2026-11-07,boards,software,spacex,"IT Network Infrastructure Engineer, Outside Plant","Starbase, TX",https://boards.greenhouse.io/spacex/jobs/8815068002?gh_jid=8815068002
 2026-11-07,boards,software,spacex,"IT Network Infrastructure Engineer, Outside Plant","Starbase, TX",https://boards.greenhouse.io/spacex/jobs/8869044002?gh_jid=8869044002
 2026-11-07,boards,software,spacex,Kubernetes Platform Infrastructure Engineer (Starlink),"Redmond, WA",https://boards.greenhouse.io/spacex/jobs/8573281002?gh_jid=8573281002
 2026-11-07,boards,software,spacex,"Lead Full Stack Engineer, Starship Manufacturing (Application Software) ","Starbase, TX",https://boards.greenhouse.io/spacex/jobs/8641549002?gh_jid=8641549002
@@ -1462,7 +1488,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,roblox,"Senior Software Engineer, Realtime Analytics Platform","San Mateo, CA, United States",https://careers.roblox.com/jobs/8287853?gh_jid=8287853
 2026-11-07,boards,software,roblox,Senior Software Engineer - Replication,"San Mateo, CA, United States",https://careers.roblox.com/jobs/7561743?gh_jid=7561743
 2026-11-07,boards,software,roblox,Senior Software Engineer - Roblox Database,"San Mateo, CA, United States",https://careers.roblox.com/jobs/8129408?gh_jid=8129408
-2026-11-07,boards,software,roblox,"Senior Software Engineer, Safety Foundation","San Mateo, CA, United States",https://careers.roblox.com/jobs/8036690?gh_jid=8036690
 2026-11-07,boards,software,roblox,"Senior Software Engineer, Service Mesh","San Mateo, CA, United States",https://careers.roblox.com/jobs/8148698?gh_jid=8148698
 2026-11-07,boards,software,roblox,"Senior Software Engineer, Test Frameworks & Tools","San Mateo, CA, United States",https://careers.roblox.com/jobs/8244812?gh_jid=8244812
 2026-11-07,boards,software,roblox,"Senior Software Engineer, Video Rendering","San Mateo, CA, United States",https://careers.roblox.com/jobs/8265736?gh_jid=8265736
@@ -1494,7 +1519,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,robinhood,"Senior Staff Software Engineer, Data Platform","Bellevue, WA",https://boards.greenhouse.io/robinhood/jobs/7729014?t=gh_src=&gh_jid=7729014
 2026-11-07,boards,software,robinhood,"Senior Staff Software Engineer, Developer Infrastructure","Menlo Park, CA; New York, NY",https://boards.greenhouse.io/robinhood/jobs/8189867?t=gh_src=&gh_jid=8189867
 2026-11-07,boards,software,robinhood,"Software Engineer 2, Backend","Menlo Park, CA; New York, NY",https://boards.greenhouse.io/robinhood/jobs/7263592?t=gh_src=&gh_jid=7263592
-2026-11-07,boards,data_science,robinhood,"Staff Data Scientist,  ML (Credit Risk)","Menlo Park, CA; New York, NY; Washington, DC",https://boards.greenhouse.io/robinhood/jobs/7997218?t=gh_src=&gh_jid=7997218
 2026-11-07,boards,data_science,robinhood,Staff Data Scientist (People Analytics & Insights),"Bellevue, WA; Chicago, IL; Menlo Park, CA; New York, NY",https://boards.greenhouse.io/robinhood/jobs/8072766?t=gh_src=&gh_jid=8072766
 2026-11-07,boards,data_science,robinhood,"Staff Machine Learning Engineer, AI Platform & Agentic Apps","Menlo Park, CA",https://boards.greenhouse.io/robinhood/jobs/8107212?t=gh_src=&gh_jid=8107212
 2026-11-07,boards,data_science,robinhood,"Staff Software Engineer, AI Security","Bellevue, WA; Menlo Park, CA",https://boards.greenhouse.io/robinhood/jobs/8214383?t=gh_src=&gh_jid=8214383
@@ -1522,7 +1546,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,robotics,relativity,Senior Robotics Automation and Controls Engineer,"Long Beach, California, United States",https://boards.greenhouse.io/relativity/jobs/8917602002?gh_jid=8917602002
 2026-11-07,boards,software,relativity,Senior Software Engineer (Factory Platform),"Long Beach, California, United States",https://boards.greenhouse.io/relativity/jobs/8633354002?gh_jid=8633354002
 2026-11-07,boards,software,relativity,Software Engineer II (Factory Platform),"Long Beach, California, United States",https://boards.greenhouse.io/relativity/jobs/8834015002?gh_jid=8834015002
-2026-11-07,boards,software,relativity,"Software Engineer II, Front-End Platforms","Long Beach, California, United States",https://boards.greenhouse.io/relativity/jobs/8929521002?gh_jid=8929521002
 2026-11-07,boards,robotics,relativity,Sr Instrumentation and Controls Engineer,"Stennis Space Center, Mississippi, United States",https://boards.greenhouse.io/relativity/jobs/8924159002?gh_jid=8924159002
 2026-11-07,boards,software,relativity,Staff Software Engineer (Factory Platform),"Long Beach, California, United States",https://boards.greenhouse.io/relativity/jobs/8715897002?gh_jid=8715897002
 2026-11-07,boards,software,relativity,"Staff Software Engineer, Front-End Platforms","Long Beach, California, United States",https://boards.greenhouse.io/relativity/jobs/8929522002?gh_jid=8929522002
@@ -1607,7 +1630,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,ramp,Backend Engineer | Accounting,"New York, NY (HQ)",https://jobs.ashbyhq.com/ramp/c0a71032-1efb-40dc-b1e8-aa0f30cd5961
 2026-11-07,boards,software,ramp,"Software Engineer, Enterprise Product","New York, NY (HQ)",https://jobs.ashbyhq.com/ramp/09360e92-fc95-4ba6-9611-dfefd60b13ce
 2026-11-07,boards,data_science,pinterest,"Business Development, AI Product Partnerships","San Francisco, CA, US; Remote, US",https://www.pinterestcareers.com/jobs/?gh_jid=8319154
-2026-11-07,boards,data_science,pinterest,"Director, Machine Learning Engineering, Ads Measurement","San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",https://www.pinterestcareers.com/jobs/?gh_jid=8234555
 2026-11-07,boards,data_science,pinterest,"Director, Machine Learning Engineering, Ads Quality","Palo Alto, CA, US; San Francisco, CA, US",https://www.pinterestcareers.com/jobs/?gh_jid=8258175
 2026-11-07,boards,data_science,pinterest,"Machine Learning Engineer, Core Engineering","San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; Remote, US",https://www.pinterestcareers.com/jobs/?gh_jid=6121450
 2026-11-07,boards,data_science,pinterest,"Machine Learning Engineer, EPD Ads","San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",https://www.pinterestcareers.com/jobs/?gh_jid=6121543
@@ -1616,7 +1638,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,data_science,pinterest,"Principal Software Engineer, ML & Media Infra","Palo Alto, CA; US;  San Francisco, CA, US",https://www.pinterestcareers.com/jobs/?gh_jid=7685466
 2026-11-07,boards,data_science,pinterest,"Software Engineer II, Data Analytics & Engineering","San Francisco, CA, US; Remote, US",https://www.pinterestcareers.com/jobs/?gh_jid=8213988
 2026-11-07,boards,software,pinterest,"Software Engineer II, EPD Ads","San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US",https://www.pinterestcareers.com/jobs/?gh_jid=8227344
-2026-11-07,boards,data_science,pinterest,"Sr. Data Scientist, Core","San Francisco, CA, US; Remote, US",https://www.pinterestcareers.com/jobs/?gh_jid=6087213
 2026-11-07,boards,data_science,pinterest,"Sr. Data Scientist, Monetization","San Francisco, CA, US; Seattle, WA, US",https://www.pinterestcareers.com/jobs/?gh_jid=5740948
 2026-11-07,boards,data_science,pinterest,"Sr. Machine Learning Engineer, Core Engineering ","San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",https://www.pinterestcareers.com/jobs/?gh_jid=6121464
 2026-11-07,boards,data_science,pinterest,"Sr. Machine Learning Engineer, EPD Ads","San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",https://www.pinterestcareers.com/jobs/?gh_jid=6121551
@@ -1631,11 +1652,9 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,data_science,pinterest,"Staff Machine Learning Engineer, Ads Bidding & Pacing","San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",https://www.pinterestcareers.com/jobs/?gh_jid=8238679
 2026-11-07,boards,data_science,pinterest,"Staff Machine Learning Engineer, Content Visual AI","San Francisco, CA, US; New York, NY, US; Seattle, WA, US; Remote, US",https://www.pinterestcareers.com/jobs/?gh_jid=8247246
 2026-11-07,boards,data_science,pinterest,"Staff Machine Learning Engineer, Homefeed","San Francisco, CA, US; Remote, US",https://www.pinterestcareers.com/jobs/?gh_jid=8279563
-2026-11-07,boards,software,pinterest,"Staff Software Engineer, Ads Agent Infra","San Francisco, CA, US; Remote, US",https://www.pinterestcareers.com/jobs/?gh_jid=8328868
 2026-11-07,boards,software,pinterest,"Staff Software Engineer, App Promotion ","San Francisco, CA, US; Seattle, WA, US; Remote, CA, WA, US",https://www.pinterestcareers.com/jobs/?gh_jid=8131793
 2026-11-07,boards,software,pinterest,"Staff Software Engineer, Batch Processing Platform","Seattle, WA, US; Remote, US",https://www.pinterestcareers.com/jobs/?gh_jid=7832348
 2026-11-07,boards,software,pinterest,"Staff Software Engineer, Big Data Storage","Palo Alto, CA, US; Remote, US",https://www.pinterestcareers.com/jobs/?gh_jid=7437356
-2026-11-07,boards,software,pinterest,"Staff Software Engineer, Capacity Engineering","San Francisco, CA, US; Remote, US",https://www.pinterestcareers.com/jobs/?gh_jid=7494668
 2026-11-07,boards,software,pinterest,"Staff Software Engineer, Delivery Platform","Palo Alto, CA, US; San Francisco, CA, US",https://www.pinterestcareers.com/jobs/?gh_jid=8055266
 2026-11-07,boards,software,pinterest,"Staff Software Engineer, Edge","Palo Alto, CA, US; Remote, US",https://www.pinterestcareers.com/jobs/?gh_jid=7990090
 2026-11-07,boards,data_science,pinterest,"Staff Software Engineer, Infrastructure Data Engineering   ","New York, NY, US; Remote, US",https://www.pinterestcareers.com/jobs/?gh_jid=8162539
@@ -1651,7 +1670,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,robotics,physicalintelligence,Robot Prototype Technician,San Francisco,https://jobs.ashbyhq.com/physicalintelligence/41dfbfcd-a9d1-4969-b11b-821f3319cae2
 2026-11-07,boards,robotics,physicalintelligence,Robot Integration Engineer,San Francisco,https://jobs.ashbyhq.com/physicalintelligence/8e9830f4-89ba-46e6-ab73-648c550aaf3c
 2026-11-07,boards,robotics,physicalintelligence,Robot Integration and Test Technician,San Francisco,https://jobs.ashbyhq.com/physicalintelligence/a32cf6ed-b81c-4ee6-8785-d5895cf39ffb
-2026-11-07,boards,data_science,physicalintelligence,"Software Engineer, AI Productivity",San Francisco,https://jobs.ashbyhq.com/physicalintelligence/7f8397a4-c3cd-45c6-90c7-13c4481f4699
 2026-11-07,boards,software,physicalintelligence,Deployments Software Engineer,San Francisco,https://jobs.ashbyhq.com/physicalintelligence/1e8a741a-d415-4c34-9ac8-eda4c5393e41
 2026-11-07,boards,robotics,physicalintelligence,Robotics Technician,San Francisco,https://jobs.ashbyhq.com/physicalintelligence/11208bdc-a679-4cf7-b7a9-67848f7660ab
 2026-11-07,boards,software,physicalintelligence,"Software Engineer, Data Quality ",San Francisco,https://jobs.ashbyhq.com/physicalintelligence/c01b0e18-5eb8-4255-a10a-7e9a171676b7
@@ -1920,8 +1938,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,openai,Full Stack Software Engineer - Codex for Finance,New York City,https://jobs.ashbyhq.com/openai/099dd6af-b017-4a60-85d5-4c79da3a9ead
 2026-11-07,boards,software,openai,Backend Software Engineer - Codex for Finance,San Francisco,https://jobs.ashbyhq.com/openai/a23bd45a-e192-460d-bd34-a0f6c4bc6865
 2026-11-07,boards,data_science,openai,AI Support Engineer - Toronto,Ontario - Remote,https://jobs.ashbyhq.com/openai/d7a7c653-19d8-43db-800e-ce4dd2abf9ec
-2026-11-07,boards,data_science,openai,"AI Support Engineer, Government - San Francisco, CA",San Francisco,https://jobs.ashbyhq.com/openai/48993416-b5f5-4c3f-b7c8-b8ca7c2395e0
-2026-11-07,boards,data_science,openai,"AI Support Engineer, Government - Washington, D.C.","Washington, DC",https://jobs.ashbyhq.com/openai/6d1d835d-5882-4191-b78e-fd04a4c05f11
 2026-11-07,boards,data_science,openai,"Technical Program Manager, AI Safety & Safeguards",San Francisco,https://jobs.ashbyhq.com/openai/3a05c5d7-fdd9-4e0e-823a-2ae08b59958b
 2026-11-07,boards,software,openai,"Software Engineer, Plugin Developer Platform",San Francisco,https://jobs.ashbyhq.com/openai/71838fdf-4476-490c-81b6-4bf0746f6774
 2026-11-07,boards,software,openai,"Full Stack Software Engineer, Monetization Platform",San Francisco,https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67
@@ -1998,10 +2014,8 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,data_science,openai,"Data Scientist, Preparedness",San Francisco,https://jobs.ashbyhq.com/openai/bd1ac97f-20f9-4727-9f92-7064035a416f
 2026-11-07,boards,software,okta,"Manager, Site Reliability Engineering (Auth0)","New York, New York; Washington, DC",https://www.okta.com/company/careers/opportunity/8160475?gh_jid=8160475
 2026-11-07,boards,data_science,okta,"Principal Product Manager, Enterprise AI","Bellevue, Washington; Chicago, Illinois; San Francisco, California",https://www.okta.com/company/careers/opportunity/8332523?gh_jid=8332523
-2026-11-07,boards,data_science,okta,"Principal Software Engineer, Applied AI","San Francisco, California",https://www.okta.com/company/careers/opportunity/8282012?gh_jid=8282012
 2026-11-07,boards,data_science,okta,Senior Data Analyst (Auth0),"Chicago, Illinois; New York, New York; Seattle, Washington; Washington, DC",https://www.okta.com/company/careers/opportunity/8304288?gh_jid=8304288
 2026-11-07,boards,data_science,okta,"Senior Product Manager, AI Products (Auth0)","Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC",https://www.okta.com/company/careers/opportunity/8351434?gh_jid=8351434
-2026-11-07,boards,data_science,okta,"Senior Product Manager, Okta for AI Agents","Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Washington, DC",https://www.okta.com/company/careers/opportunity/8249918?gh_jid=8249918
 2026-11-07,boards,software,okta,Senior Site Reliability Engineer  - EPG,"Bellevue, Washington; San Francisco, California",https://www.okta.com/company/careers/opportunity/8268917?gh_jid=8268917
 2026-11-07,boards,software,okta,Senior Software Engineer - Core Infrastructure,"San Francisco, California",https://www.okta.com/company/careers/opportunity/8212358?gh_jid=8212358
 2026-11-07,boards,software,okta,"Senior Software Engineer in Test, Federal Classified","Maryland; Washington, DC",https://www.okta.com/company/careers/opportunity/8069707?gh_jid=8069707
@@ -2454,7 +2468,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,databricks,Staff Fullstack Engineer,"San Francisco, California",https://databricks.com/company/careers/open-positions/job?gh_jid=6704975002
 2026-11-07,boards,software,databricks,"Staff Fullstack Engineer, Agentic Applications","Mountain View, California",https://databricks.com/company/careers/open-positions/job?gh_jid=8220836002
 2026-11-07,boards,software,databricks,"Staff Fullstack Engineer, Agentic Applications","Mountain View, California",https://databricks.com/company/careers/open-positions/job?gh_jid=8220840002
-2026-11-07,boards,data_science,databricks,Staff Machine Learning Engineer ,"San Francisco, California",https://databricks.com/company/careers/open-positions/job?gh_jid=8401114002
 2026-11-07,boards,data_science,databricks,"Staff Machine Learning Engineer, CustomerLake (ML/LLM)","New York City, New York",https://databricks.com/company/careers/open-positions/job?gh_jid=8923831002
 2026-11-07,boards,data_science,databricks,"Staff Product Manager, Agentic AI Applications","Mountain View, California; San Francisco, California",https://databricks.com/company/careers/open-positions/job?gh_jid=8560772002
 2026-11-07,boards,software,databricks,"Staff Software Engineer, Ads Measurement & Orchestration","New York City, New York",https://databricks.com/company/careers/open-positions/job?gh_jid=8760165002
@@ -2513,7 +2526,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,coinbase,"Senior Software Engineer, Simple Trade Experience",Remote - USA,https://www.coinbase.com/careers/positions/8103569?gh_jid=8103569
 2026-11-07,boards,software,coinbase,Senior Staff Software Engineer - Blockchain Platform,Remote - USA,https://www.coinbase.com/careers/positions/7366208?gh_jid=7366208
 2026-11-07,boards,software,coinbase,"Senior Staff Software Engineer, Native Mobile",Remote - USA,https://www.coinbase.com/careers/positions/8241716?gh_jid=8241716
-2026-11-07,boards,software,coinbase,"Software Engineer, Blockchain Platform Nodes",Remote - USA,https://www.coinbase.com/careers/positions/8105437?gh_jid=8105437
 2026-11-07,boards,software,coinbase,"Software Engineer, CDP - Payment Acceptance ",Remote - USA,https://www.coinbase.com/careers/positions/8164730?gh_jid=8164730
 2026-11-07,boards,software,coinbase,Software Engineer - Crypto Data Foundations,Remote - USA,https://www.coinbase.com/careers/positions/8304038?gh_jid=8304038
 2026-11-07,boards,software,coinbase,Software Engineer- Money Movement ,Remote - USA,https://www.coinbase.com/careers/positions/8177946?gh_jid=8177946
@@ -2544,7 +2556,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,cohere,"Software Engineer, Data Infrastructure",New York,https://jobs.ashbyhq.com/cohere/6aa3cb2b-ee8b-4c92-b505-3a7509f80d7f
 2026-11-07,boards,software,cohere,"Software Engineer, GPU Infrastructure",Seattle,https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4
 2026-11-07,boards,data_science,chime,AI/ML Engineer,"Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002
-2026-11-07,boards,data_science,chime,"Lead Data Scientist, Credit Risk","Chicago, IL, USA; San Francisco, CA, USA",https://boards.greenhouse.io/chime/jobs/8788322002?gh_jid=8788322002
 2026-11-07,boards,software,chime,Senior Mobile Cross Platform Engineer,"New York, NY, USA; San Francisco, CA, USA",https://boards.greenhouse.io/chime/jobs/8604565002?gh_jid=8604565002
 2026-11-07,boards,data_science,chime,"Senior Software Engineer, Data Engineering","San Francisco, CA, USA",https://boards.greenhouse.io/chime/jobs/8505462002?gh_jid=8505462002
 2026-11-07,boards,software,chime,"Senior Software Engineer, Data Platform","San Francisco, CA, USA",https://boards.greenhouse.io/chime/jobs/8840193002?gh_jid=8840193002
@@ -2593,7 +2604,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,brex,"Staff Software Engineer, Travel & Expense","San Francisco, California, United States",https://www.brex.com/careers/8635339002?gh_jid=8635339002
 2026-11-07,boards,data_science,asana,"Senior Staff Engineer, AI",San Francisco,https://www.asana.com/jobs/apply/8098020?gh_jid=8098020
 2026-11-07,boards,software,asana,"Senior Staff Software Engineer, Developer Productivity",New York City,https://www.asana.com/jobs/apply/8212172?gh_jid=8212172
-2026-11-07,boards,software,asana,"Senior Staff Software Engineer, Developer Productivity",San Francisco,https://www.asana.com/jobs/apply/8095555?gh_jid=8095555
 2026-11-07,boards,data_science,asana,"Staff Software Engineer, AI Developer Experience",New York City,https://www.asana.com/jobs/apply/7964388?gh_jid=7964388
 2026-11-07,boards,data_science,anyscale,Distributed LLM Inference Engineer,San Francisco,https://jobs.ashbyhq.com/anyscale/1cf38233-8aa0-47f8-9d85-65ce27bc3047
 2026-11-07,boards,software,anyscale," Staff Software Engineer, Platform Infrastructure (Foundations)",San Francisco,https://jobs.ashbyhq.com/anyscale/02ed9406-2b43-4009-a80f-2dd94e2f6e96
@@ -2998,11 +3008,9 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,robotics,andurilindustries,"Senior Software Engineer, Robotics Tracking and Fusion","Washington, District of Columbia, United States",https://boards.greenhouse.io/andurilindustries/jobs/5236499007?gh_jid=5236499007
 2026-11-07,boards,software,andurilindustries,"Senior Software Engineer, Rust ","Waltham, Massachusetts, United States",https://boards.greenhouse.io/andurilindustries/jobs/5281213007?gh_jid=5281213007
 2026-11-07,boards,software,andurilindustries,"Senior Software Engineer, Rust ","Broomfield, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5281212007?gh_jid=5281212007
-2026-11-07,boards,software,andurilindustries,"Senior Software Engineer (Rust), Intelligence Systems","Reston, Virginia, United States",https://boards.greenhouse.io/andurilindustries/jobs/5257727007?gh_jid=5257727007
 2026-11-07,boards,software,andurilindustries,"Senior Software Engineer, Satellite Command and Control","Colorado Springs, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5225306007?gh_jid=5225306007
 2026-11-07,boards,software,andurilindustries,"Senior Software Engineer, Satellite Command and Control","Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5182108007?gh_jid=5182108007
 2026-11-07,boards,software,andurilindustries,"Senior Software Engineer, Sensor Fusion","Broomfield, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5240148007?gh_jid=5240148007
-2026-11-07,boards,software,andurilindustries,"Senior Software Engineer, State Estimation ","Broomfield, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5236474007?gh_jid=5236474007
 2026-11-07,boards,software,andurilindustries,"Senior Software Engineer, Strategic Defense ","Costa Mesa, California, United States; Reston, Virginia, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",https://boards.greenhouse.io/andurilindustries/jobs/5261122007?gh_jid=5261122007
 2026-11-07,boards,software,andurilindustries,"Senior Software Engineer, Strategic Defense (Active Clearance)","Costa Mesa, California, United States; Reston, Virginia, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",https://boards.greenhouse.io/andurilindustries/jobs/5247868007?gh_jid=5247868007
 2026-11-07,boards,software,andurilindustries,"Senior Software Engineer, Tactical Networking","Seattle, Washington, United States",https://boards.greenhouse.io/andurilindustries/jobs/5237960007?gh_jid=5237960007
@@ -3180,6 +3188,8 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,affirm,"Senior Software Engineer, Mobile (Repayment UX)",Remote Spain,https://job-boards.greenhouse.io/affirm/jobs/7799935003
 2026-11-07,boards,software,affirm,"Senior Staff Software Engineer, Backend (Cards)",Remote US,https://job-boards.greenhouse.io/affirm/jobs/8015279003
 2026-11-07,boards,software,affirm,"Senior Staff Software Engineer, Backend (Compute Platform)",Remote US,https://job-boards.greenhouse.io/affirm/jobs/8057948003
+2026-11-07,boards,software,affirm,"Software Engineer, Early Career (NYC)","New York, New York, United States",https://job-boards.greenhouse.io/affirm/jobs/8008649003
+2026-11-07,boards,software,affirm,"Software Engineer, Early Career (SF)","San Francisco, California, United States",https://job-boards.greenhouse.io/affirm/jobs/8010617003
 2026-11-07,boards,software,affirm,"Software Engineer I, Fullstack (Search)",Remote US,https://job-boards.greenhouse.io/affirm/jobs/8017340003
 2026-11-07,boards,software,affirm,"Software Engineer II, Backend",Remote US,https://job-boards.greenhouse.io/affirm/jobs/8196112003
 2026-11-07,boards,software,affirm,Software Engineer II - CIAM,Remote US,https://job-boards.greenhouse.io/affirm/jobs/8040751003
