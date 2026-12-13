@@ -1,4 +1,7 @@
 first_seen,source,role_family,company,title,location,url
+2026-12-13,boards,data_science,twilio,Machine Learning Engineer L2,Remote - US,https://job-boards.greenhouse.io/twilio/jobs/8476922
+2026-12-13,boards,data_science,twilio,Machine Learning Engineer L3,Remote - US,https://job-boards.greenhouse.io/twilio/jobs/8476926
+2026-12-13,boards,software,twilio,Software Engineer (L2),Remote - US,https://job-boards.greenhouse.io/twilio/jobs/8476924
 2026-12-12,boards,data_science,zoox,Lead Analytics Engineer – Enterprise Data (Manufacturing and Supply Chain),"Foster City, CA",https://jobs.lever.co/zoox/a51588ec-48ef-4e12-8966-5dd37a808762
 2026-12-12,boards,software,twilio,"Manager, Software Engineering",Remote - US,https://job-boards.greenhouse.io/twilio/jobs/8417806
 2026-12-12,boards,software,stripe,"Staff Software Engineer, Core Infrastructure","Seattle, San Francisco, New York",https://stripe.com/jobs/search?gh_jid=8477185
@@ -32,6 +35,7 @@ first_seen,source,role_family,company,title,location,url
 2026-12-12,boards,robotics,1x,Senior Controls Engineer,"San Carlos, CA",https://jobs.ashbyhq.com/1x/2821caf5-016b-45b9-9f5b-6b037b8e80d8
 2026-12-11,boards,data_science,waymo,"Research Scientist, World Action Model","Mountain View, CA, USA; San Francisco, CA, USA",https://careers.withwaymo.com/jobs?gh_jid=8469964
 2026-12-11,boards,software,twilio,"Senior Manager, Software Engineering, Ola",Remote - US,https://job-boards.greenhouse.io/twilio/jobs/8385595
+2026-12-11,boards,software,twilio,Software Engineer (L3),Remote - US,https://job-boards.greenhouse.io/twilio/jobs/8470849
 2026-12-11,boards,software,twilio,Staff Platform Engineer,Remote - US,https://job-boards.greenhouse.io/twilio/jobs/8400404
 2026-12-11,boards,data_science,spacex,"Operations Engineer II, Applied AI (Starlink Regulatory) ","Bastrop, TX",https://boards.greenhouse.io/spacex/jobs/8981935002?gh_jid=8981935002
 2026-12-11,boards,data_science,spacex,"Operations Engineer II, Applied AI (Starlink Regulatory) ","Washington, DC",https://boards.greenhouse.io/spacex/jobs/8981923002?gh_jid=8981923002
@@ -1028,7 +1032,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,verkada,Staff Software Engineer - Detection and Response Platform,"San Mateo, CA United States",https://job-boards.greenhouse.io/verkada/jobs/5143766007
 2026-11-07,boards,software,verkada,"Staff Software Engineer, Identity & Access Management Platform","San Mateo, CA United States",https://job-boards.greenhouse.io/verkada/jobs/5227954007
 2026-11-07,boards,software,verkada,"Staff+ Software Engineer, Security ","San Mateo, CA United States",https://job-boards.greenhouse.io/verkada/jobs/5226046007
-2026-11-07,boards,data_science,twilio,Machine Learning Engineer 2,Remote - US,https://job-boards.greenhouse.io/twilio/jobs/8240487
 2026-11-07,boards,data_science,twilio,Senior Analytics Engineer,Remote - US,https://job-boards.greenhouse.io/twilio/jobs/8044650
 2026-11-07,boards,software,twilio,Staff Software Engineer (L4) Data Platform,Remote - US,https://job-boards.greenhouse.io/twilio/jobs/7782805
 2026-11-07,boards,data_science,stripe,Accounting AI Solutions Lead,"Seattle, San Francisco, New York",https://stripe.com/jobs/search?gh_jid=8103750
