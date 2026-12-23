@@ -77,8 +77,8 @@ software,Security engineer,Security engineering,concept,0.85,60,MS Computer Scie
 software,Security engineer,Backend development,concept,0.2833333333333333,60,MS Computer Science,0.1063829787234043,CS 110,0.17695035460992903
 software,Security engineer,Cloud computing,concept,0.25,60,MS Computer Science,0.1063829787234043,CS 208,0.1436170212765957
 software,Security engineer,AI agents,concept,0.18333333333333332,60,MS Computer Science,0.1063829787234043,CS 258,0.07695035460992902
-software,Software engineer (general),Backend development,concept,0.4121287128712871,808,MS Computer Science,0.1063829787234043,CS 110,0.3057457341478828
-software,Software engineer (general),Safety-critical systems,concept,0.18935643564356436,808,MS Computer Science,0.0,,0.18935643564356436
-software,Software engineer (general),APIs,concept,0.29455445544554454,808,MS Computer Science,0.1063829787234043,CS 167,0.18817147672214024
-software,Software engineer (general),Site reliability engineering,concept,0.1782178217821782,808,MS Computer Science,0.0,,0.1782178217821782
-software,Software engineer (general),Frontend development,concept,0.25866336633663367,808,MS Computer Science,0.1063829787234043,CS 110,0.15228038761322937
+software,Software engineer (general),Backend development,concept,0.411619283065513,809,MS Computer Science,0.1063829787234043,CS 110,0.3052363043421087
+software,Software engineer (general),Safety-critical systems,concept,0.18912237330037082,809,MS Computer Science,0.0,,0.18912237330037082
+software,Software engineer (general),APIs,concept,0.2941903584672435,809,MS Computer Science,0.1063829787234043,CS 167,0.1878073797438392
+software,Software engineer (general),Site reliability engineering,concept,0.17799752781211373,809,MS Computer Science,0.0,,0.17799752781211373
+software,Software engineer (general),Frontend development,concept,0.2595797280593325,809,MS Computer Science,0.1063829787234043,CS 110,0.1531967493359282

@@ -1,9 +1,9 @@
 {
   "as_of": "2026-12-23",
-  "n_open": 3157,
-  "n_analyzed": 2551,
+  "n_open": 3159,
+  "n_analyzed": 2552,
   "n_ds": 689,
-  "n_sw": 1555,
+  "n_sw": 1556,
   "n_rob": 307,
   "n_companies": 53,
   "n_courses": 176,
@@ -16,8 +16,8 @@
       "entry_mid": 0.4023
     },
     "MS Computer Science": {
-      "all_levels": 0.2329,
-      "entry_mid": 0.2371
+      "all_levels": 0.2328,
+      "entry_mid": 0.237
     },
     "MS Robotics": {
       "all_levels": 0.4048,

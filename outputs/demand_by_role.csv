@@ -2191,140 +2191,140 @@ software,Security engineer,Safety-critical systems,concept,0.05,60
 software,Security engineer,Hardware testing and validation,concept,0.0,60
 software,Security engineer,Electrical engineering,concept,0.0,60
 software,Security engineer,Autonomous vehicles,practice,0.016666666666666666,60
-software,Software engineer (general),Python,tool,0.45792079207920794,808
-software,Software engineer (general),SQL,tool,0.10148514851485149,808
-software,Software engineer (general),Java,tool,0.2301980198019802,808
-software,Software engineer (general),C++,tool,0.40470297029702973,808
-software,Software engineer (general),C,tool,0.08787128712871287,808
-software,Software engineer (general),Go,tool,0.2660891089108911,808
-software,Software engineer (general),Rust,tool,0.20173267326732675,808
-software,Software engineer (general),Scala,tool,0.053217821782178217,808
-software,Software engineer (general),Kotlin,tool,0.028465346534653466,808
-software,Software engineer (general),TypeScript,tool,0.1745049504950495,808
-software,Software engineer (general),JavaScript,tool,0.15099009900990099,808
-software,Software engineer (general),C#,tool,0.06806930693069307,808
-software,Software engineer (general),R,tool,0.0,808
-software,Software engineer (general),MATLAB,tool,0.01608910891089109,808
-software,Software engineer (general),Bash / shell,tool,0.023514851485148515,808
-software,Software engineer (general),Ruby,tool,0.028465346534653466,808
-software,Software engineer (general),Swift,tool,0.0037128712871287127,808
-software,Software engineer (general),Machine learning,concept,0.19183168316831684,808
-software,Software engineer (general),Deep learning,concept,0.006188118811881188,808
-software,Software engineer (general),Reinforcement learning,concept,0.01485148514851485,808
-software,Software engineer (general),Statistics,concept,0.04455445544554455,808
-software,Software engineer (general),Probability and Bayesian methods,concept,0.022277227722772276,808
-software,Software engineer (general),Experimentation and A/B testing,concept,0.08787128712871287,808
-software,Software engineer (general),Causal inference,concept,0.0012376237623762376,808
-software,Software engineer (general),Time series and forecasting,concept,0.028465346534653466,808
-software,Software engineer (general),Recommender systems,concept,0.006188118811881188,808
-software,Software engineer (general),Search and ranking,concept,0.012376237623762377,808
-software,Software engineer (general),Anomaly detection,concept,0.022277227722772276,808
-software,Software engineer (general),Mathematical optimization,concept,0.01608910891089109,808
-software,Software engineer (general),Linear algebra,concept,0.02103960396039604,808
-software,Software engineer (general),Classical ML methods,concept,0.06683168316831684,808
-software,Software engineer (general),Feature engineering,concept,0.007425742574257425,808
-software,Software engineer (general),Data mining,concept,0.0,808
-software,Software engineer (general),Large language models,concept,0.11633663366336634,808
-software,Software engineer (general),Generative AI,concept,0.023514851485148515,808
-software,Software engineer (general),Fine-tuning and post-training,concept,0.013613861386138614,808
-software,Software engineer (general),Retrieval-augmented generation,concept,0.013613861386138614,808
-software,Software engineer (general),Prompt engineering,concept,0.013613861386138614,808
-software,Software engineer (general),Embeddings and vector search,concept,0.01485148514851485,808
-software,Software engineer (general),AI agents,concept,0.1646039603960396,808
-software,Software engineer (general),LLM frameworks,tool,0.0037128712871287127,808
-software,Software engineer (general),Model evaluation,concept,0.043316831683168314,808
-software,Software engineer (general),Transformers,concept,0.0012376237623762376,808
-software,Software engineer (general),Diffusion models,concept,0.0012376237623762376,808
-software,Software engineer (general),Multimodal models,concept,0.013613861386138614,808
-software,Software engineer (general),NLP,concept,0.0012376237623762376,808
-software,Software engineer (general),Inference optimization,concept,0.017326732673267328,808
-software,Software engineer (general),PyTorch,tool,0.007425742574257425,808
-software,Software engineer (general),TensorFlow,tool,0.0037128712871287127,808
-software,Software engineer (general),JAX,tool,0.0024752475247524753,808
-software,Software engineer (general),scikit-learn,tool,0.0,808
-software,Software engineer (general),Hugging Face,tool,0.0,808
-software,Software engineer (general),Gradient boosting libraries,tool,0.0,808
-software,Software engineer (general),GPU programming (CUDA),tool,0.02103960396039604,808
-software,Software engineer (general),Model serving,tool,0.02103960396039604,808
-software,Software engineer (general),MLOps,tool,0.017326732673267328,808
-software,Software engineer (general),Distributed training,concept,0.011138613861386138,808
-software,Software engineer (general),Spark,tool,0.04579207920792079,808
-software,Software engineer (general),Kafka and streaming,tool,0.0952970297029703,808
-software,Software engineer (general),Workflow orchestration,tool,0.01608910891089109,808
-software,Software engineer (general),dbt,tool,0.006188118811881188,808
-software,Software engineer (general),ETL / data pipelines,concept,0.09777227722772278,808
-software,Software engineer (general),Data warehousing,tool,0.03217821782178218,808
-software,Software engineer (general),Databricks and lakehouse,tool,0.05693069306930693,808
-software,Software engineer (general),Data modeling,concept,0.03217821782178218,808
-software,Software engineer (general),Hadoop ecosystem,tool,0.017326732673267328,808
-software,Software engineer (general),Distributed query engines,tool,0.009900990099009901,808
-software,Software engineer (general),Big data,concept,0.05198019801980198,808
-software,Software engineer (general),PostgreSQL,tool,0.11014851485148515,808
-software,Software engineer (general),MySQL,tool,0.03094059405940594,808
-software,Software engineer (general),NoSQL databases,tool,0.11138613861386139,808
-software,Software engineer (general),Redis,tool,0.03589108910891089,808
-software,Software engineer (general),Elasticsearch,tool,0.018564356435643563,808
-software,Software engineer (general),ClickHouse,tool,0.013613861386138614,808
-software,Software engineer (general),Relational databases,concept,0.04579207920792079,808
-software,Software engineer (general),Graph databases,concept,0.0,808
-software,Software engineer (general),AWS,tool,0.1782178217821782,808
-software,Software engineer (general),GCP,tool,0.0853960396039604,808
-software,Software engineer (general),Azure,tool,0.09405940594059406,808
-software,Software engineer (general),Kubernetes,tool,0.18811881188118812,808
-software,Software engineer (general),Docker and containers,tool,0.12995049504950495,808
-software,Software engineer (general),Infrastructure as code,tool,0.0952970297029703,808
-software,Software engineer (general),CI/CD,tool,0.1943069306930693,808
-software,Software engineer (general),Linux,tool,0.15594059405940594,808
-software,Software engineer (general),Observability,tool,0.25495049504950495,808
-software,Software engineer (general),Cloud computing,concept,0.14232673267326731,808
-software,Software engineer (general),High-performance computing,concept,0.04207920792079208,808
-software,Software engineer (general),Distributed systems,concept,0.39851485148514854,808
-software,Software engineer (general),System design,concept,0.1485148514851485,808
-software,Software engineer (general),Microservices,concept,0.06806930693069307,808
-software,Software engineer (general),APIs,concept,0.29455445544554454,808
-software,Software engineer (general),Concurrency,concept,0.08787128712871287,808
-software,Software engineer (general),Software testing,practice,0.1051980198019802,808
-software,Software engineer (general),Version control (Git),tool,0.11633663366336634,808
-software,Software engineer (general),Code review,practice,0.17326732673267325,808
-software,Software engineer (general),Debugging,practice,0.3069306930693069,808
-software,Software engineer (general),Performance optimization,concept,0.2079207920792079,808
-software,Software engineer (general),Frontend development,concept,0.25866336633663367,808
-software,Software engineer (general),Backend development,concept,0.4121287128712871,808
-software,Software engineer (general),Mobile development,concept,0.038366336633663366,808
-software,Software engineer (general),Security engineering,concept,0.0891089108910891,808
-software,Software engineer (general),Networking,concept,0.0655940594059406,808
-software,Software engineer (general),Compilers and programming languages,concept,0.011138613861386138,808
-software,Software engineer (general),Operating systems,concept,0.10272277227722772,808
-software,Software engineer (general),Agile practices,practice,0.04702970297029703,808
-software,Software engineer (general),Site reliability engineering,concept,0.1782178217821782,808
-software,Software engineer (general),Data visualization,concept,0.039603960396039604,808
-software,Software engineer (general),BI tools,tool,0.007425742574257425,808
-software,Software engineer (general),Dashboards,concept,0.0594059405940594,808
-software,Software engineer (general),Excel / spreadsheets,tool,0.007425742574257425,808
-software,Software engineer (general),Pandas / NumPy,tool,0.0037128712871287127,808
-software,Software engineer (general),Data analysis,concept,0.12623762376237624,808
-software,Software engineer (general),Data science ethics and privacy,concept,0.02599009900990099,808
-software,Software engineer (general),ROS,tool,0.011138613861386138,808
-software,Software engineer (general),Robotics simulation,concept,0.16212871287128713,808
-software,Software engineer (general),SLAM and localization,concept,0.0,808
-software,Software engineer (general),State estimation,concept,0.023514851485148515,808
-software,Software engineer (general),Sensor fusion,concept,0.05816831683168317,808
-software,Software engineer (general),Perception,concept,0.024752475247524754,808
-software,Software engineer (general),Computer vision,concept,0.01608910891089109,808
-software,Software engineer (general),3D vision and point clouds,concept,0.0024752475247524753,808
-software,Software engineer (general),Motion planning,concept,0.03341584158415842,808
-software,Software engineer (general),Control systems,concept,0.022277227722772276,808
-software,Software engineer (general),Kinematics and dynamics,concept,0.011138613861386138,808
-software,Software engineer (general),Robotic manipulation,concept,0.0,808
-software,Software engineer (general),Robot learning,concept,0.0049504950495049506,808
-software,Software engineer (general),Embedded systems,concept,0.10396039603960396,808
-software,Software engineer (general),Real-time systems,concept,0.050742574257425746,808
-software,Software engineer (general),"Robot sensors (LiDAR, radar, IMU)",concept,0.027227722772277228,808
-software,Software engineer (general),Hardware interfaces,tool,0.04207920792079208,808
-software,Software engineer (general),FPGA and hardware design,tool,0.008663366336633664,808
-software,Software engineer (general),Mechatronics and actuators,concept,0.024752475247524754,808
-software,Software engineer (general),"Guidance, navigation and control",concept,0.03589108910891089,808
-software,Software engineer (general),Safety-critical systems,concept,0.18935643564356436,808
-software,Software engineer (general),Hardware testing and validation,concept,0.07673267326732673,808
-software,Software engineer (general),Electrical engineering,concept,0.07673267326732673,808
-software,Software engineer (general),Autonomous vehicles,practice,0.11014851485148515,808
+software,Software engineer (general),Python,tool,0.45859085290482077,809
+software,Software engineer (general),SQL,tool,0.10135970333745364,809
+software,Software engineer (general),Java,tool,0.22991347342398022,809
+software,Software engineer (general),C++,tool,0.40667490729295425,809
+software,Software engineer (general),C,tool,0.08899876390605686,809
+software,Software engineer (general),Go,tool,0.2657601977750309,809
+software,Software engineer (general),Rust,tool,0.20148331273176762,809
+software,Software engineer (general),Scala,tool,0.05315203955500618,809
+software,Software engineer (general),Kotlin,tool,0.02843016069221261,809
+software,Software engineer (general),TypeScript,tool,0.17428924598269468,809
+software,Software engineer (general),JavaScript,tool,0.15203955500618047,809
+software,Software engineer (general),C#,tool,0.06674907292954264,809
+software,Software engineer (general),R,tool,0.0,809
+software,Software engineer (general),MATLAB,tool,0.016069221260815822,809
+software,Software engineer (general),Bash / shell,tool,0.023485784919653894,809
+software,Software engineer (general),Ruby,tool,0.02843016069221261,809
+software,Software engineer (general),Swift,tool,0.003708281829419036,809
+software,Software engineer (general),Machine learning,concept,0.1915945611866502,809
+software,Software engineer (general),Deep learning,concept,0.006180469715698393,809
+software,Software engineer (general),Reinforcement learning,concept,0.014833127317676144,809
+software,Software engineer (general),Statistics,concept,0.04449938195302843,809
+software,Software engineer (general),Probability and Bayesian methods,concept,0.022249690976514216,809
+software,Software engineer (general),Experimentation and A/B testing,concept,0.08776266996291718,809
+software,Software engineer (general),Causal inference,concept,0.0012360939431396785,809
+software,Software engineer (general),Time series and forecasting,concept,0.02843016069221261,809
+software,Software engineer (general),Recommender systems,concept,0.006180469715698393,809
+software,Software engineer (general),Search and ranking,concept,0.012360939431396786,809
+software,Software engineer (general),Anomaly detection,concept,0.022249690976514216,809
+software,Software engineer (general),Mathematical optimization,concept,0.016069221260815822,809
+software,Software engineer (general),Linear algebra,concept,0.021013597033374538,809
+software,Software engineer (general),Classical ML methods,concept,0.06674907292954264,809
+software,Software engineer (general),Feature engineering,concept,0.007416563658838072,809
+software,Software engineer (general),Data mining,concept,0.0,809
+software,Software engineer (general),Large language models,concept,0.1161928306551298,809
+software,Software engineer (general),Generative AI,concept,0.023485784919653894,809
+software,Software engineer (general),Fine-tuning and post-training,concept,0.013597033374536464,809
+software,Software engineer (general),Retrieval-augmented generation,concept,0.013597033374536464,809
+software,Software engineer (general),Prompt engineering,concept,0.013597033374536464,809
+software,Software engineer (general),Embeddings and vector search,concept,0.014833127317676144,809
+software,Software engineer (general),AI agents,concept,0.16440049443757726,809
+software,Software engineer (general),LLM frameworks,tool,0.003708281829419036,809
+software,Software engineer (general),Model evaluation,concept,0.04326328800988875,809
+software,Software engineer (general),Transformers,concept,0.0012360939431396785,809
+software,Software engineer (general),Diffusion models,concept,0.0012360939431396785,809
+software,Software engineer (general),Multimodal models,concept,0.013597033374536464,809
+software,Software engineer (general),NLP,concept,0.0012360939431396785,809
+software,Software engineer (general),Inference optimization,concept,0.0173053152039555,809
+software,Software engineer (general),PyTorch,tool,0.007416563658838072,809
+software,Software engineer (general),TensorFlow,tool,0.003708281829419036,809
+software,Software engineer (general),JAX,tool,0.002472187886279357,809
+software,Software engineer (general),scikit-learn,tool,0.0,809
+software,Software engineer (general),Hugging Face,tool,0.0,809
+software,Software engineer (general),Gradient boosting libraries,tool,0.0,809
+software,Software engineer (general),GPU programming (CUDA),tool,0.021013597033374538,809
+software,Software engineer (general),Model serving,tool,0.021013597033374538,809
+software,Software engineer (general),MLOps,tool,0.0173053152039555,809
+software,Software engineer (general),Distributed training,concept,0.011124845488257108,809
+software,Software engineer (general),Spark,tool,0.04573547589616811,809
+software,Software engineer (general),Kafka and streaming,tool,0.09517923362175525,809
+software,Software engineer (general),Workflow orchestration,tool,0.016069221260815822,809
+software,Software engineer (general),dbt,tool,0.006180469715698393,809
+software,Software engineer (general),ETL / data pipelines,concept,0.09765142150803462,809
+software,Software engineer (general),Data warehousing,tool,0.032138442521631644,809
+software,Software engineer (general),Databricks and lakehouse,tool,0.05686032138442522,809
+software,Software engineer (general),Data modeling,concept,0.032138442521631644,809
+software,Software engineer (general),Hadoop ecosystem,tool,0.0173053152039555,809
+software,Software engineer (general),Distributed query engines,tool,0.009888751545117428,809
+software,Software engineer (general),Big data,concept,0.0519159456118665,809
+software,Software engineer (general),PostgreSQL,tool,0.1100123609394314,809
+software,Software engineer (general),MySQL,tool,0.030902348578491966,809
+software,Software engineer (general),NoSQL databases,tool,0.1100123609394314,809
+software,Software engineer (general),Redis,tool,0.03584672435105068,809
+software,Software engineer (general),Elasticsearch,tool,0.018541409147095178,809
+software,Software engineer (general),ClickHouse,tool,0.013597033374536464,809
+software,Software engineer (general),Relational databases,concept,0.04449938195302843,809
+software,Software engineer (general),Graph databases,concept,0.0,809
+software,Software engineer (general),AWS,tool,0.17676143386897405,809
+software,Software engineer (general),GCP,tool,0.08529048207663782,809
+software,Software engineer (general),Azure,tool,0.09270704573547589,809
+software,Software engineer (general),Kubernetes,tool,0.18788627935723115,809
+software,Software engineer (general),Docker and containers,tool,0.12978986402966625,809
+software,Software engineer (general),Infrastructure as code,tool,0.09517923362175525,809
+software,Software engineer (general),CI/CD,tool,0.19283065512978986,809
+software,Software engineer (general),Linux,tool,0.15698393077873918,809
+software,Software engineer (general),Observability,tool,0.2558714462299135,809
+software,Software engineer (general),Cloud computing,concept,0.14215080346106304,809
+software,Software engineer (general),High-performance computing,concept,0.042027194066749075,809
+software,Software engineer (general),Distributed systems,concept,0.3980222496909765,809
+software,Software engineer (general),System design,concept,0.14833127317676142,809
+software,Software engineer (general),Microservices,concept,0.06798516687268233,809
+software,Software engineer (general),APIs,concept,0.2941903584672435,809
+software,Software engineer (general),Concurrency,concept,0.08776266996291718,809
+software,Software engineer (general),Software testing,practice,0.103831891223733,809
+software,Software engineer (general),Version control (Git),tool,0.1161928306551298,809
+software,Software engineer (general),Code review,practice,0.173053152039555,809
+software,Software engineer (general),Debugging,practice,0.3065512978986403,809
+software,Software engineer (general),Performance optimization,concept,0.207663782447466,809
+software,Software engineer (general),Frontend development,concept,0.2595797280593325,809
+software,Software engineer (general),Backend development,concept,0.411619283065513,809
+software,Software engineer (general),Mobile development,concept,0.038318912237330034,809
+software,Software engineer (general),Security engineering,concept,0.08776266996291718,809
+software,Software engineer (general),Networking,concept,0.06551297898640297,809
+software,Software engineer (general),Compilers and programming languages,concept,0.011124845488257108,809
+software,Software engineer (general),Operating systems,concept,0.10259579728059333,809
+software,Software engineer (general),Agile practices,practice,0.04697156983930779,809
+software,Software engineer (general),Site reliability engineering,concept,0.17799752781211373,809
+software,Software engineer (general),Data visualization,concept,0.03955500618046971,809
+software,Software engineer (general),BI tools,tool,0.007416563658838072,809
+software,Software engineer (general),Dashboards,concept,0.059332509270704575,809
+software,Software engineer (general),Excel / spreadsheets,tool,0.007416563658838072,809
+software,Software engineer (general),Pandas / NumPy,tool,0.003708281829419036,809
+software,Software engineer (general),Data analysis,concept,0.1260815822002472,809
+software,Software engineer (general),Data science ethics and privacy,concept,0.02595797280593325,809
+software,Software engineer (general),ROS,tool,0.011124845488257108,809
+software,Software engineer (general),Robotics simulation,concept,0.1619283065512979,809
+software,Software engineer (general),SLAM and localization,concept,0.0,809
+software,Software engineer (general),State estimation,concept,0.023485784919653894,809
+software,Software engineer (general),Sensor fusion,concept,0.0580964153275649,809
+software,Software engineer (general),Perception,concept,0.02595797280593325,809
+software,Software engineer (general),Computer vision,concept,0.0173053152039555,809
+software,Software engineer (general),3D vision and point clouds,concept,0.002472187886279357,809
+software,Software engineer (general),Motion planning,concept,0.03337453646477132,809
+software,Software engineer (general),Control systems,concept,0.022249690976514216,809
+software,Software engineer (general),Kinematics and dynamics,concept,0.011124845488257108,809
+software,Software engineer (general),Robotic manipulation,concept,0.0,809
+software,Software engineer (general),Robot learning,concept,0.004944375772558714,809
+software,Software engineer (general),Embedded systems,concept,0.103831891223733,809
+software,Software engineer (general),Real-time systems,concept,0.05067985166872682,809
+software,Software engineer (general),"Robot sensors (LiDAR, radar, IMU)",concept,0.027194066749072928,809
+software,Software engineer (general),Hardware interfaces,tool,0.0407911001236094,809
+software,Software engineer (general),FPGA and hardware design,tool,0.00865265760197775,809
+software,Software engineer (general),Mechatronics and actuators,concept,0.024721878862793572,809
+software,Software engineer (general),"Guidance, navigation and control",concept,0.03584672435105068,809
+software,Software engineer (general),Safety-critical systems,concept,0.18912237330037082,809
+software,Software engineer (general),Hardware testing and validation,concept,0.07787391841779975,809
+software,Software engineer (general),Electrical engineering,concept,0.07787391841779975,809
+software,Software engineer (general),Autonomous vehicles,practice,0.1100123609394314,809

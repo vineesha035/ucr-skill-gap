@@ -1,31 +1,31 @@
 skill,surface_form,postings
-Python,python,1342
-C++,c++,776
+Python,python,1343
+C++,c++,778
 Backend development,backend,712
 Distributed systems,distributed systems,659
 APIs,apis,553
 Kubernetes,kubernetes,541
+Observability,observability,529
 Machine learning,ml,528
-Observability,observability,528
 Machine learning,machine learning,507
 Go,go,444
-AWS,aws,410
+AWS,aws,409
 Debugging,debugging,404
 Java,java,394
 Rust,rust,350
 Robotics simulation,simulation,341
 AI agents,agentic,331
 SQL,sql,316
-Linux,linux,314
-Frontend development,react,309
+Linux,linux,315
+Frontend development,react,310
 TypeScript,typescript,298
 Site reliability engineering,on-call,296
-CI/CD,ci/cd,291
+CI/CD,ci/cd,290
 Large language models,llm,287
 Experimentation and A/B testing,experimentation,261
-Debugging,debug,259
-Data analysis,analytics,257
-JavaScript,javascript,240
+Debugging,debug,258
+Data analysis,analytics,256
+JavaScript,javascript,241
 Frontend development,frontend,239
 Code review,code reviews,239
 Infrastructure as code,terraform,238
@@ -35,32 +35,32 @@ Docker and containers,docker,209
 ETL / data pipelines,data pipelines,205
 Safety-critical systems,mission-critical,199
 Site reliability engineering,incident response,198
-Electrical engineering,electrical engineering,194
+Electrical engineering,electrical engineering,195
 Large language models,llms,189
 Operating systems,operating systems,185
 Spark,spark,182
 GCP,gcp,181
 Kafka and streaming,kafka,177
-Azure,azure,176
-Embedded systems,firmware,173
-C,c,168
+Azure,azure,175
+Embedded systems,firmware,174
+C,c,169
 System design,system design,167
 Performance optimization,low-latency,159
 AI agents,ai agents,155
+Perception,perception,155
 Dashboards,dashboards,154
 PyTorch,pytorch,154
-Perception,perception,154
 CI/CD,continuous integration,143
 Frontend development,front-end,142
 Performance optimization,profiling,135
 Deep learning,deep learning,133
 Statistics,statistics,131
-Version control (Git),version control,129
-Security engineering,authentication,128
-PostgreSQL,postgresql,124
+Version control (Git),version control,128
+Security engineering,authentication,127
 Code review,code review,124
+PostgreSQL,postgresql,124
+Data analysis,data analysis,119
 Machine learning,ml systems,119
-Data analysis,data analysis,118
 Concurrency,concurrency,113
 Scala,scala,109
 Autonomous vehicles,autonomous driving,109
@@ -71,7 +71,7 @@ Statistics,statistical,106
 Reinforcement learning,reinforcement learning,106
 Site reliability engineering,site reliability,104
 Hardware testing and validation,hardware-in-the-loop,104
-C#,c#,103
+C#,c#,102
 Classical ML methods,regression,101
 Databricks and lakehouse,databricks,100
 Kotlin,kotlin,98
@@ -83,9 +83,9 @@ Model evaluation,evaluation frameworks,93
 Agile practices,agile,93
 Performance optimization,performance optimization,92
 Cloud computing,cloud platforms,89
-Hardware interfaces,can,89
 Go,golang,88
 Autonomous vehicles,autonomous vehicles,88
+Hardware interfaces,can,88
 PostgreSQL,postgres,87
 Workflow orchestration,airflow,87
 Safety-critical systems,mission critical,87
@@ -93,10 +93,10 @@ Model evaluation,evals,86
 Robotics simulation,simulations,86
 Docker and containers,containers,86
 Bash / shell,bash,86
+Computer vision,computer vision,85
 Version control (Git),git,85
 Safety-critical systems,safety-critical,85
 TensorFlow,tensorflow,84
-Computer vision,computer vision,84
 Control systems,control systems,84
 Generative AI,generative ai,83
 Microservices,microservices,81
@@ -104,9 +104,9 @@ Operating systems,kernel,80
 Infrastructure as code,infrastructure as code,79
 Version control (Git),github,78
 Redis,redis,78
+APIs,grpc,76
 AI agents,multi-agent,76
 MLOps,ml infrastructure,76
-APIs,grpc,75
 Site reliability engineering,sre,75
 Cloud computing,cloud-native,75
 Networking,tcp/ip,75
@@ -115,9 +115,9 @@ Large language models,foundation models,72
 Observability,grafana,72
 System design,scalable systems,71
 MySQL,mysql,70
-Embedded systems,embedded systems,69
 Docker and containers,containerized,68
 Multimodal models,multimodal,68
+Embedded systems,embedded systems,68
 Motion planning,motion planning,68
 Big data,large-scale data,67
 Infrastructure as code,infrastructure-as-code,67
@@ -135,30 +135,30 @@ Software testing,automated testing,63
 Electrical engineering,electronics,63
 Classical ML methods,classification,62
 Observability,prometheus,60
-Hardware interfaces,i2c,60
 AI agents,tool use,59
 Data science ethics and privacy,fairness,59
 MATLAB,matlab,59
-Hardware interfaces,spi,59
+Hardware interfaces,i2c,59
 Mobile development,ios,58
 Distributed systems,fault-tolerant,58
 JAX,jax,58
+Hardware interfaces,spi,58
 CI/CD,continuous delivery,57
 ETL / data pipelines,etl,56
 Retrieval-augmented generation,rag,56
 Fine-tuning and post-training,post-training,56
 Data warehousing,snowflake,56
 Operating systems,device drivers,56
-NoSQL databases,nosql,55
 Performance optimization,low latency,54
+NoSQL databases,nosql,54
 GPU programming (CUDA),cuda,54
 Reinforcement learning,rl,54
 Mechatronics and actuators,actuators,54
 Anomaly detection,anomaly detection,53
 APIs,graphql,52
-Software testing,test automation,52
 Linux,unix,52
 Ruby,ruby,51
+Software testing,test automation,51
 Embedded systems,embedded linux,51
 Model serving,model serving,49
 Performance optimization,performance tuning,49
@@ -187,22 +187,22 @@ State estimation,state estimation,42
 Feature engineering,feature engineering,41
 Model evaluation,model evaluation,41
 Data warehousing,bigquery,41
+Embedded systems,bare-metal,41
 Backend development,node.js,40
 Time series and forecasting,forecasting,40
 Elasticsearch,elasticsearch,40
+Debugging,root cause analysis,40
 NoSQL databases,dynamodb,40
-Embedded systems,bare-metal,40
 Linear algebra,linear algebra,40
-Debugging,root cause analysis,39
 Backend development,back-end,39
 NoSQL databases,mongodb,39
 "Guidance, navigation and control",gnc,39
 Data warehousing,data warehouse,38
 Big data,big data,37
 Security engineering,oauth,37
-Data analysis,data analytics,37
 Security engineering,encryption,37
 ClickHouse,clickhouse,37
+Data analysis,data analytics,36
 Databricks and lakehouse,iceberg,36
 Networking,networking protocols,36
 Networking,network protocols,36
@@ -218,8 +218,8 @@ Hardware interfaces,uart,34
 High-performance computing,high-performance computing,33
 Distributed training,ray,33
 Distributed systems,fault tolerance,33
-Recommender systems,recommendation systems,33
 Embeddings and vector search,embeddings,33
+Recommender systems,recommendation systems,33
 dbt,dbt,33
 Large language models,foundation model,32
 Mobile development,react native,32
@@ -256,7 +256,6 @@ Time series and forecasting,time-series,27
 NLP,nlp,27
 Inference optimization,distillation,27
 Autonomous vehicles,drones,27
-APIs,restful,27
 Embedded systems,microcontrollers,27
 Data visualization,data visualization,26
 Performance optimization,performance engineering,26
@@ -265,6 +264,7 @@ Dashboards,dashboard,26
 Backend development,server-side,26
 Inference optimization,quantization,26
 Multimodal models,multi-modal,26
+APIs,restful,26
 Embeddings and vector search,vector databases,25
 Transformers,transformers,25
 Kafka and streaming,streaming data,25
@@ -297,8 +297,8 @@ Backend development,fastapi,22
 Embedded systems,microcontroller,22
 Databricks and lakehouse,lakehouse,21
 Retrieval-augmented generation,retrieval-augmented generation,21
-Distributed query engines,trino,21
 Hadoop ecosystem,hive,21
+Distributed query engines,trino,21
 Networking,tcp,21
 Recommender systems,recommender systems,21
 Model serving,tensorrt,21
@@ -413,8 +413,8 @@ Distributed training,fsdp,10
 Relational databases,database internals,10
 AWS,amazon web services,10
 Motion planning,planning algorithms,10
-Search and ranking,ranking systems,10
 GPU programming (CUDA),gpu kernels,10
+Search and ranking,ranking systems,10
 Machine learning,machine-learning,10
 Multimodal models,vision-language models,10
 CI/CD,continuous deployment,10
@@ -428,7 +428,6 @@ MLOps,sagemaker,9
 Search and ranking,ranking models,9
 Anomaly detection,fraud detection,9
 Excel / spreadsheets,excel,9
-Relational databases,relational database,9
 Workflow orchestration,prefect,9
 Concurrency,asynchronous programming,9
 Inference optimization,pruning,9
@@ -447,6 +446,7 @@ AI agents,autonomous agents,8
 Embeddings and vector search,semantic search,8
 Backend development,nodejs,8
 Kafka and streaming,kinesis,8
+Relational databases,relational database,8
 Model serving,onnx,8
 ClickHouse,druid,8
 Security engineering,zero-trust,8
@@ -459,8 +459,8 @@ Autonomous vehicles,uav,8
 MLOps,kubeflow,8
 High-performance computing,high performance computing,8
 Kinematics and dynamics,flight dynamics,8
-Control systems,controls engineering,8
 Control systems,control loops,8
+Control systems,controls engineering,8
 Electrical engineering,oscilloscope,8
 Robotics simulation,mujoco,8
 Distributed training,deepspeed,7
@@ -477,13 +477,14 @@ Compilers and programming languages,static analysis,7
 Experimentation and A/B testing,experiment design,7
 AWS,lambda,7
 Observability,logging and monitoring,7
+Hardware testing and validation,hardware testing,7
 Deep learning,deep neural,7
 Robot learning,learning from demonstration,7
 Robot learning,vision-language-action,7
 Safety-critical systems,do-178,7
-Computer vision,object tracking,7
 Computer vision,semantic segmentation,7
 3D vision and point clouds,3d reconstruction,7
+Computer vision,object tracking,7
 Distributed systems,fault tolerant,7
 High-performance computing,parallel programming,7
 Distributed training,multi-node training,6
@@ -499,7 +500,6 @@ Generative AI,gen ai,6
 Statistics,statistical inference,6
 Backend development,back end,6
 Concurrency,multithreaded,6
-Hardware testing and validation,hardware testing,6
 Multimodal models,vision-language,6
 Statistics,hypothesis testing,6
 GCP,gke,6
@@ -565,8 +565,8 @@ State estimation,ekf,4
 3D vision and point clouds,point clouds,4
 Hardware testing and validation,test and validation,4
 Classical ML methods,unsupervised learning,4
-"Robot sensors (LiDAR, radar, IMU)",imus,4
 3D vision and point clouds,camera calibration,4
+"Robot sensors (LiDAR, radar, IMU)",imus,4
 Probability and Bayesian methods,markov,4
 Robot learning,robot learning,4
 Distributed query engines,duckdb,4
@@ -594,8 +594,8 @@ Control systems,optimal control,3
 Networking,computer networking,3
 3D vision and point clouds,gaussian splatting,3
 Embedded systems,embedded-software,3
-Data modeling,dimensional modeling,3
 BI tools,power bi,3
+Data modeling,dimensional modeling,3
 3D vision and point clouds,3d vision,3
 Frontend development,reactjs,3
 Kinematics and dynamics,inverse kinematics,3
@@ -667,8 +667,8 @@ Mathematical optimization,combinatorial optimization,1
 Recommender systems,recommender-systems,1
 Distributed training,distributed-training,1
 Generative AI,gen-ai,1
-Graph databases,graph databases,1
 Graph databases,neo4j,1
+Graph databases,graph databases,1
 Compilers and programming languages,program analysis,1
 Embeddings and vector search,faiss,1
 Workflow orchestration,luigi,1
@@ -684,17 +684,17 @@ Transformers,attention mechanisms,1
 Robotics simulation,physics engines,1
 Kafka and streaming,pub-sub,1
 Classical ML methods,svm,1
-SLAM and localization,localization algorithms,1
 State estimation,extended kalman,1
+SLAM and localization,localization algorithms,1
 Elasticsearch,solr,1
-Data mining,data-mining,1
 Model serving,torchserve,1
+Data mining,data-mining,1
 Debugging,root-cause-analysis,1
 Model evaluation,model/evaluation,1
 Data modeling,data modelling,1
 Software testing,tdd,1
-Control systems,nonlinear control,1
 "Robot sensors (LiDAR, radar, IMU)",inertial measurement,1
+Control systems,nonlinear control,1
 Pandas / NumPy,scipy,1
 Multimodal models,vision language,1
 Mathematical optimization,integer programming,1
@@ -711,8 +711,8 @@ Site reliability engineering,incident-management,1
 Diffusion models,diffusion model,1
 ETL / data pipelines,data-pipelines,1
 Deep learning,neural-network,1
-Robot learning,behavior cloning,1
 Robotic manipulation,dexterous manipulation,1
+Robot learning,behavior cloning,1
 Control systems,model predictive control,1
 Embeddings and vector search,weaviate,1
 Model serving,triton inference,1

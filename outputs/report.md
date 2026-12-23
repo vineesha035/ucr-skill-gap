@@ -1,6 +1,6 @@
 # Skill gap report (2026-12-23)
 
-Postings analyzed: **2,551** open company-board postings (689 data science, 1,555 software, 307 robotics) from 53 employers, after cleaning 3,157 open postings. Curriculum: 176 courses from the 2025-26 UCR catalog.
+Postings analyzed: **2,552** open company-board postings (689 data science, 1,556 software, 307 robotics) from 53 employers, after cleaning 3,159 open postings. Curriculum: 176 courses from the 2025-26 UCR catalog.
 
 **How to read this.** *Demand* is the share of a role family's postings that mention a skill. *Exposure* is the chance a typical graduate took at least one course whose catalog description covers it. A **critical gap** is a concept in at least 10% of postings that fewer than half of graduates are likely to have studied. Tools and practices are reported as demand only, because catalog descriptions do not list the tools a course uses.
 
@@ -132,7 +132,7 @@ Well covered: Robotics simulation, Mechatronics and actuators, Perception, Machi
 | M.S. CS | Full-stack / frontend | 156 | 14% |
 | M.S. CS | Backend engineer | 113 | 18% |
 | M.S. CS | Infrastructure / SRE | 418 | 22% |
-| M.S. CS | Software engineer (general) | 808 | 24% |
+| M.S. CS | Software engineer (general) | 809 | 24% |
 | M.S. CS | Security engineer | 60 | 28% |
 | M.S. Robotics | Embedded / firmware | 93 | 21% |
 | M.S. Robotics | Perception / computer vision | 41 | 36% |
