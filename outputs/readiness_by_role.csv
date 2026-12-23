@@ -1,18 +1,18 @@
 program,role,n_postings,readiness
-MS Computational Data Science,AI platform engineer,209,0.19956462905218567
-MS Computational Data Science,AI / LLM engineer,128,0.24088913365430878
-MS Computational Data Science,Data engineer,65,0.3722022125032159
-MS Computational Data Science,ML engineer,220,0.4056015899937984
-MS Computational Data Science,Research scientist,51,0.4806784550001314
-MS Computational Data Science,Data analyst,13,0.5269726247987119
-MS Computational Data Science,Data scientist,86,0.6628772640267733
-MS Computer Science,Full-stack / frontend,177,0.1443295986665728
-MS Computer Science,Backend engineer,124,0.20087513912104218
-MS Computer Science,Infrastructure / SRE,421,0.21724698457091074
-MS Computer Science,Software engineer (general),836,0.2310527326283671
-MS Computer Science,Security engineer,63,0.28089134348763095
-MS Robotics,Embedded / firmware,92,0.20755884793634471
-MS Robotics,Perception / computer vision,48,0.3866928152554861
-MS Robotics,Controls / GNC,65,0.3898765900611081
-MS Robotics,Robotics software (general),44,0.5128779107340243
-MS Robotics,Autonomy / planning,53,0.5656205786266932
+MS Computational Data Science,AI platform engineer,174,0.22040464916056823
+MS Computational Data Science,AI / LLM engineer,121,0.24956065541070294
+MS Computational Data Science,Data engineer,46,0.3429736024844722
+MS Computational Data Science,ML engineer,195,0.3943770185900538
+MS Computational Data Science,Research scientist,62,0.46305873755253374
+MS Computational Data Science,Data analyst,8,0.6171792152704136
+MS Computational Data Science,Data scientist,83,0.654255656400803
+MS Computer Science,Full-stack / frontend,156,0.14057666788395806
+MS Computer Science,Backend engineer,113,0.18402726186714072
+MS Computer Science,Infrastructure / SRE,418,0.21672681281870318
+MS Computer Science,Software engineer (general),808,0.23744937022418464
+MS Computer Science,Security engineer,60,0.28459481738856895
+MS Robotics,Embedded / firmware,93,0.21374347615890602
+MS Robotics,Perception / computer vision,41,0.36210029521249965
+MS Robotics,Controls / GNC,68,0.3731517616588512
+MS Robotics,Robotics software (general),46,0.48604289510685267
+MS Robotics,Autonomy / planning,59,0.5530485161719835

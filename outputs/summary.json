@@ -1,39 +1,39 @@
 {
-  "as_of": "2026-11-13",
-  "n_open": 3240,
-  "n_analyzed": 2695,
-  "n_ds": 772,
-  "n_sw": 1621,
-  "n_rob": 302,
-  "n_companies": 54,
+  "as_of": "2026-12-23",
+  "n_open": 3157,
+  "n_analyzed": 2551,
+  "n_ds": 689,
+  "n_sw": 1555,
+  "n_rob": 307,
+  "n_companies": 53,
   "n_courses": 176,
-  "collection_dates": 3,
-  "history_postings": 2959,
-  "trend_span_days": 6,
+  "collection_dates": 40,
+  "history_postings": 3767,
+  "trend_span_days": 46,
   "readiness": {
     "MS Computational Data Science": {
-      "all_levels": 0.372,
-      "entry_mid": 0.3595
+      "all_levels": 0.4042,
+      "entry_mid": 0.4023
     },
     "MS Computer Science": {
-      "all_levels": 0.2224,
-      "entry_mid": 0.2362
+      "all_levels": 0.2329,
+      "entry_mid": 0.2371
     },
     "MS Robotics": {
-      "all_levels": 0.4144,
-      "entry_mid": 0.3897
+      "all_levels": 0.4048,
+      "entry_mid": 0.3885
     }
   },
   "critical_gaps": {
     "MS Computational Data Science": [
       "Experimentation and A/B testing",
       "Model evaluation",
-      "Large language models",
       "APIs",
+      "Large language models",
       "ETL / data pipelines",
       "Distributed systems",
-      "Backend development",
       "Generative AI",
+      "Backend development",
       "Site reliability engineering",
       "Safety-critical systems"
     ],
@@ -49,15 +49,16 @@
       "Large language models"
     ],
     "MS Robotics": [
-      "Safety-critical systems",
       "Embedded systems",
+      "Safety-critical systems",
       "Hardware testing and validation",
-      "Robot sensors (LiDAR, radar, IMU)",
       "Electrical engineering",
+      "Robot sensors (LiDAR, radar, IMU)",
       "Guidance, navigation and control",
+      "System design",
       "Real-time systems",
       "Sensor fusion",
-      "System design"
+      "Control systems"
     ]
   }
 }

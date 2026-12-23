@@ -1,412 +1,412 @@
 program,skill,exposure,courses,role_family,category,kind,demand,n_postings,gap,quadrant
-MS Computational Data Science,Python,0.0,,data_science,Programming languages,tool,0.6812080536912751,298,0.6812080536912751,tool (demand only)
-MS Computational Data Science,Debugging,0.0,,data_science,Software engineering,practice,0.2651006711409396,298,0.2651006711409396,practice (demand only)
-MS Computational Data Science,SQL,0.0,,data_science,Programming languages,tool,0.24496644295302014,298,0.24496644295302014,tool (demand only)
-MS Computational Data Science,Model evaluation,0.0,,data_science,Generative AI and LLMs,concept,0.2181208053691275,298,0.2181208053691275,critical gap
-MS Computational Data Science,APIs,0.0,,data_science,Software engineering,concept,0.2080536912751678,298,0.2080536912751678,critical gap
-MS Computational Data Science,ETL / data pipelines,0.0,,data_science,Data engineering,concept,0.20134228187919462,298,0.20134228187919462,critical gap
-MS Computational Data Science,Experimentation and A/B testing,0.0,,data_science,Machine learning and statistics,concept,0.19463087248322147,298,0.19463087248322147,critical gap
-MS Computational Data Science,Observability,0.0,,data_science,Cloud and infrastructure,tool,0.1912751677852349,298,0.1912751677852349,tool (demand only)
-MS Computational Data Science,C++,0.0,,data_science,Programming languages,tool,0.18120805369127516,298,0.18120805369127516,tool (demand only)
-MS Computational Data Science,PyTorch,0.0,,data_science,ML frameworks and MLOps,tool,0.1610738255033557,298,0.1610738255033557,tool (demand only)
-MS Computational Data Science,Kubernetes,0.0,,data_science,Cloud and infrastructure,tool,0.15771812080536912,298,0.15771812080536912,tool (demand only)
-MS Computational Data Science,Backend development,0.0,,data_science,Software engineering,concept,0.15771812080536912,298,0.15771812080536912,critical gap
-MS Computational Data Science,Large language models,0.26086956521739135,EE 269,data_science,Generative AI and LLMs,concept,0.4161073825503356,298,0.15523781733294423,critical gap
-MS Computational Data Science,Distributed systems,0.0,,data_science,Software engineering,concept,0.1476510067114094,298,0.1476510067114094,critical gap
-MS Computational Data Science,Safety-critical systems,0.0,,data_science,Robotics and autonomy,concept,0.1342281879194631,298,0.1342281879194631,critical gap
-MS Computational Data Science,MLOps,0.0,,data_science,ML frameworks and MLOps,tool,0.12416107382550336,298,0.12416107382550336,tool (demand only)
-MS Computational Data Science,Site reliability engineering,0.0,,data_science,Software engineering,concept,0.11409395973154363,298,0.11409395973154363,critical gap
-MS Computational Data Science,Generative AI,0.0,,data_science,Generative AI and LLMs,concept,0.10738255033557047,298,0.10738255033557047,critical gap
-MS Computational Data Science,System design,0.0,,data_science,Software engineering,concept,0.10738255033557047,298,0.10738255033557047,critical gap
-MS Computational Data Science,Frontend development,0.0,,data_science,Software engineering,concept,0.10738255033557047,298,0.10738255033557047,critical gap
-MS Computational Data Science,AWS,0.0,,data_science,Cloud and infrastructure,tool,0.1040268456375839,298,0.1040268456375839,tool (demand only)
-MS Computational Data Science,Docker and containers,0.0,,data_science,Cloud and infrastructure,tool,0.1040268456375839,298,0.1040268456375839,tool (demand only)
-MS Computational Data Science,Dashboards,0.0,,data_science,Data analysis and visualization,concept,0.1040268456375839,298,0.1040268456375839,critical gap
-MS Computational Data Science,TypeScript,0.0,,data_science,Programming languages,tool,0.10067114093959731,298,0.10067114093959731,tool (demand only)
-MS Computational Data Science,Spark,0.0,,data_science,Data engineering,tool,0.09395973154362416,298,0.09395973154362416,tool (demand only)
-MS Computational Data Science,Go,0.0,,data_science,Programming languages,tool,0.09060402684563758,298,0.09060402684563758,tool (demand only)
-MS Computational Data Science,CI/CD,0.0,,data_science,Cloud and infrastructure,tool,0.09060402684563758,298,0.09060402684563758,tool (demand only)
-MS Computational Data Science,Prompt engineering,0.0,,data_science,Generative AI and LLMs,concept,0.087248322147651,298,0.087248322147651,low priority
-MS Computational Data Science,Version control (Git),0.0,,data_science,Software engineering,tool,0.087248322147651,298,0.087248322147651,tool (demand only)
-MS Computational Data Science,Data warehousing,0.0,,data_science,Data engineering,tool,0.08053691275167785,298,0.08053691275167785,tool (demand only)
-MS Computational Data Science,GCP,0.0,,data_science,Cloud and infrastructure,tool,0.08053691275167785,298,0.08053691275167785,tool (demand only)
-MS Computational Data Science,Java,0.0,,data_science,Programming languages,tool,0.0738255033557047,298,0.0738255033557047,tool (demand only)
-MS Computational Data Science,Retrieval-augmented generation,0.0,,data_science,Generative AI and LLMs,concept,0.07046979865771812,298,0.07046979865771812,low priority
-MS Computational Data Science,Infrastructure as code,0.0,,data_science,Cloud and infrastructure,tool,0.07046979865771812,298,0.07046979865771812,tool (demand only)
-MS Computational Data Science,Cloud computing,0.0,,data_science,Cloud and infrastructure,concept,0.07046979865771812,298,0.07046979865771812,low priority
-MS Computational Data Science,TensorFlow,0.0,,data_science,ML frameworks and MLOps,tool,0.06711409395973154,298,0.06711409395973154,tool (demand only)
-MS Computational Data Science,Linux,0.0,,data_science,Cloud and infrastructure,tool,0.06375838926174497,298,0.06375838926174497,tool (demand only)
-MS Computational Data Science,Electrical engineering,0.0,,data_science,Robotics and autonomy,concept,0.06375838926174497,298,0.06375838926174497,low priority
-MS Computational Data Science,PostgreSQL,0.0,,data_science,Databases,tool,0.06040268456375839,298,0.06040268456375839,tool (demand only)
-MS Computational Data Science,Security engineering,0.0,,data_science,Software engineering,concept,0.06040268456375839,298,0.06040268456375839,low priority
-MS Computational Data Science,JavaScript,0.0,,data_science,Programming languages,tool,0.05704697986577181,298,0.05704697986577181,tool (demand only)
-MS Computational Data Science,Kafka and streaming,0.0,,data_science,Data engineering,tool,0.050335570469798654,298,0.050335570469798654,tool (demand only)
-MS Computational Data Science,Workflow orchestration,0.0,,data_science,Data engineering,tool,0.050335570469798654,298,0.050335570469798654,tool (demand only)
-MS Computational Data Science,AI agents,0.26086956521739135,CS 258,data_science,Generative AI and LLMs,concept,0.3087248322147651,298,0.04785526699737375,critical gap
-MS Computational Data Science,JAX,0.0,,data_science,ML frameworks and MLOps,tool,0.04697986577181208,298,0.04697986577181208,tool (demand only)
-MS Computational Data Science,Azure,0.0,,data_science,Cloud and infrastructure,tool,0.04697986577181208,298,0.04697986577181208,tool (demand only)
-MS Computational Data Science,Code review,0.0,,data_science,Software engineering,practice,0.04697986577181208,298,0.04697986577181208,practice (demand only)
-MS Computational Data Science,Data science ethics and privacy,0.0,,data_science,Data analysis and visualization,concept,0.04697986577181208,298,0.04697986577181208,low priority
-MS Computational Data Science,Rust,0.0,,data_science,Programming languages,tool,0.0436241610738255,298,0.0436241610738255,tool (demand only)
-MS Computational Data Science,Embeddings and vector search,0.0,,data_science,Generative AI and LLMs,concept,0.0436241610738255,298,0.0436241610738255,low priority
-MS Computational Data Science,dbt,0.0,,data_science,Data engineering,tool,0.0436241610738255,298,0.0436241610738255,tool (demand only)
-MS Computational Data Science,Anomaly detection,0.0,,data_science,Machine learning and statistics,concept,0.040268456375838924,298,0.040268456375838924,low priority
-MS Computational Data Science,Model serving,0.0,,data_science,ML frameworks and MLOps,tool,0.040268456375838924,298,0.040268456375838924,tool (demand only)
-MS Computational Data Science,BI tools,0.0,,data_science,Data analysis and visualization,tool,0.040268456375838924,298,0.040268456375838924,tool (demand only)
-MS Computational Data Science,Embedded systems,0.0,,data_science,Robotics and autonomy,concept,0.040268456375838924,298,0.040268456375838924,low priority
-MS Computational Data Science,Scala,0.0,,data_science,Programming languages,tool,0.03691275167785235,298,0.03691275167785235,tool (demand only)
-MS Computational Data Science,Recommender systems,0.0,,data_science,Machine learning and statistics,concept,0.03691275167785235,298,0.03691275167785235,low priority
-MS Computational Data Science,Compilers and programming languages,0.0,,data_science,Software engineering,concept,0.03691275167785235,298,0.03691275167785235,low priority
-MS Computational Data Science,Networking,0.0,,data_science,Software engineering,concept,0.03355704697986577,298,0.03355704697986577,low priority
-MS Computational Data Science,R,0.0,,data_science,Programming languages,tool,0.030201342281879196,298,0.030201342281879196,tool (demand only)
-MS Computational Data Science,Bash / shell,0.0,,data_science,Programming languages,tool,0.030201342281879196,298,0.030201342281879196,tool (demand only)
-MS Computational Data Science,Databricks and lakehouse,0.0,,data_science,Data engineering,tool,0.030201342281879196,298,0.030201342281879196,tool (demand only)
-MS Computational Data Science,Pandas / NumPy,0.0,,data_science,Data analysis and visualization,tool,0.030201342281879196,298,0.030201342281879196,tool (demand only)
-MS Computational Data Science,Feature engineering,0.0,,data_science,Machine learning and statistics,concept,0.026845637583892617,298,0.026845637583892617,low priority
-MS Computational Data Science,scikit-learn,0.0,,data_science,ML frameworks and MLOps,tool,0.026845637583892617,298,0.026845637583892617,tool (demand only)
-MS Computational Data Science,Excel / spreadsheets,0.0,,data_science,Data analysis and visualization,tool,0.02348993288590604,298,0.02348993288590604,tool (demand only)
-MS Computational Data Science,C,0.0,,data_science,Programming languages,tool,0.020134228187919462,298,0.020134228187919462,tool (demand only)
-MS Computational Data Science,MATLAB,0.0,,data_science,Programming languages,tool,0.020134228187919462,298,0.020134228187919462,tool (demand only)
-MS Computational Data Science,Ruby,0.0,,data_science,Programming languages,tool,0.020134228187919462,298,0.020134228187919462,tool (demand only)
-MS Computational Data Science,LLM frameworks,0.0,,data_science,Generative AI and LLMs,tool,0.020134228187919462,298,0.020134228187919462,tool (demand only)
-MS Computational Data Science,Concurrency,0.0,,data_science,Software engineering,concept,0.020134228187919462,298,0.020134228187919462,low priority
-MS Computational Data Science,Agile practices,0.0,,data_science,Software engineering,practice,0.020134228187919462,298,0.020134228187919462,practice (demand only)
-MS Computational Data Science,Motion planning,0.0,,data_science,Robotics and autonomy,concept,0.020134228187919462,298,0.020134228187919462,low priority
-MS Computational Data Science,Control systems,0.0,,data_science,Robotics and autonomy,concept,0.020134228187919462,298,0.020134228187919462,low priority
-MS Computational Data Science,Diffusion models,0.0,,data_science,Generative AI and LLMs,concept,0.016778523489932886,298,0.016778523489932886,low priority
-MS Computational Data Science,Hugging Face,0.0,,data_science,ML frameworks and MLOps,tool,0.016778523489932886,298,0.016778523489932886,tool (demand only)
-MS Computational Data Science,ClickHouse,0.0,,data_science,Databases,tool,0.016778523489932886,298,0.016778523489932886,tool (demand only)
-MS Computational Data Science,Hardware interfaces,0.0,,data_science,Robotics and autonomy,tool,0.016778523489932886,298,0.016778523489932886,tool (demand only)
-MS Computational Data Science,Linear algebra,0.0,,data_science,Machine learning and statistics,concept,0.013422818791946308,298,0.013422818791946308,low priority
-MS Computational Data Science,Gradient boosting libraries,0.0,,data_science,ML frameworks and MLOps,tool,0.013422818791946308,298,0.013422818791946308,tool (demand only)
-MS Computational Data Science,Distributed query engines,0.0,,data_science,Data engineering,tool,0.013422818791946308,298,0.013422818791946308,tool (demand only)
-MS Computational Data Science,Software testing,0.0,,data_science,Software engineering,practice,0.013422818791946308,298,0.013422818791946308,practice (demand only)
-MS Computational Data Science,FPGA and hardware design,0.0,,data_science,Robotics and autonomy,tool,0.013422818791946308,298,0.013422818791946308,tool (demand only)
-MS Computational Data Science,Redis,0.0,,data_science,Databases,tool,0.010067114093959731,298,0.010067114093959731,tool (demand only)
-MS Computational Data Science,3D vision and point clouds,0.0,,data_science,Robotics and autonomy,concept,0.010067114093959731,298,0.010067114093959731,low priority
-MS Computational Data Science,"Robot sensors (LiDAR, radar, IMU)",0.0,,data_science,Robotics and autonomy,concept,0.010067114093959731,298,0.010067114093959731,low priority
-MS Computational Data Science,Hardware testing and validation,0.0,,data_science,Robotics and autonomy,concept,0.010067114093959731,298,0.010067114093959731,low priority
-MS Computational Data Science,Kotlin,0.0,,data_science,Programming languages,tool,0.006711409395973154,298,0.006711409395973154,tool (demand only)
-MS Computational Data Science,C#,0.0,,data_science,Programming languages,tool,0.006711409395973154,298,0.006711409395973154,tool (demand only)
-MS Computational Data Science,MySQL,0.0,,data_science,Databases,tool,0.006711409395973154,298,0.006711409395973154,tool (demand only)
-MS Computational Data Science,NoSQL databases,0.0,,data_science,Databases,tool,0.006711409395973154,298,0.006711409395973154,tool (demand only)
-MS Computational Data Science,Elasticsearch,0.0,,data_science,Databases,tool,0.006711409395973154,298,0.006711409395973154,tool (demand only)
-MS Computational Data Science,Microservices,0.0,,data_science,Software engineering,concept,0.006711409395973154,298,0.006711409395973154,low priority
-MS Computational Data Science,Mobile development,0.0,,data_science,Software engineering,concept,0.006711409395973154,298,0.006711409395973154,low priority
-MS Computational Data Science,ROS,0.0,,data_science,Robotics and autonomy,tool,0.006711409395973154,298,0.006711409395973154,tool (demand only)
-MS Computational Data Science,Robotic manipulation,0.0,,data_science,Robotics and autonomy,concept,0.006711409395973154,298,0.006711409395973154,low priority
-MS Computational Data Science,Real-time systems,0.0,,data_science,Robotics and autonomy,concept,0.006711409395973154,298,0.006711409395973154,low priority
-MS Computational Data Science,Sensor fusion,0.0,,data_science,Robotics and autonomy,concept,0.003355704697986577,298,0.003355704697986577,low priority
-MS Computational Data Science,Kinematics and dynamics,0.0,,data_science,Robotics and autonomy,concept,0.003355704697986577,298,0.003355704697986577,low priority
-MS Computational Data Science,Mechatronics and actuators,0.0,,data_science,Robotics and autonomy,concept,0.003355704697986577,298,0.003355704697986577,low priority
-MS Computational Data Science,"Guidance, navigation and control",0.0,,data_science,Robotics and autonomy,concept,0.003355704697986577,298,0.003355704697986577,low priority
-MS Computational Data Science,Swift,0.0,,data_science,Programming languages,tool,0.0,298,0.0,tool (demand only)
-MS Computational Data Science,Graph databases,0.0,,data_science,Databases,concept,0.0,298,0.0,low priority
-MS Computational Data Science,SLAM and localization,0.0,,data_science,Robotics and autonomy,concept,0.0,298,0.0,low priority
-MS Computational Data Science,Fine-tuning and post-training,0.26086956521739135,EE 269,data_science,Generative AI and LLMs,concept,0.1644295302013423,298,-0.09644003501604906,partially covered
-MS Computational Data Science,Robotics simulation,0.26086956521739135,EE 267,data_science,Robotics and autonomy,concept,0.12416107382550336,298,-0.136708491391888,partially covered
-MS Computational Data Science,Performance optimization,0.26086956521739135,CS 211,data_science,Software engineering,concept,0.1040268456375839,298,-0.15684271957980744,partially covered
-MS Computational Data Science,Operating systems,0.26086956521739135,CS 229,data_science,Software engineering,concept,0.0738255033557047,298,-0.18704406186168665,low priority
-MS Computational Data Science,Data modeling,0.26086956521739135,CS 225,data_science,Data engineering,concept,0.06711409395973154,298,-0.1937554712576598,low priority
-MS Computational Data Science,Multimodal models,0.26086956521739135,EE 269,data_science,Generative AI and LLMs,concept,0.06375838926174497,298,-0.19711117595564637,low priority
-MS Computational Data Science,Distributed training,0.26086956521739135,CS 217,data_science,ML frameworks and MLOps,concept,0.06375838926174497,298,-0.19711117595564637,low priority
-MS Computational Data Science,Inference optimization,0.26086956521739135,EE 241,data_science,Generative AI and LLMs,concept,0.053691275167785234,298,-0.2071782900496061,low priority
-MS Computational Data Science,Search and ranking,0.26086956521739135,CS 242,data_science,Machine learning and statistics,concept,0.026845637583892617,298,-0.23402392763349875,low priority
-MS Computational Data Science,GPU programming (CUDA),0.26086956521739135,CS 217,data_science,ML frameworks and MLOps,tool,0.026845637583892617,298,-0.23402392763349875,tool (demand only)
-MS Computational Data Science,Robot learning,0.26086956521739135,CS 258,data_science,Robotics and autonomy,concept,0.026845637583892617,298,-0.23402392763349875,low priority
-MS Computational Data Science,State estimation,0.26086956521739135,EE 236,data_science,Robotics and autonomy,concept,0.0,298,-0.26086956521739135,low priority
-MS Computational Data Science,Autonomous vehicles,0.45368620037807195,"EE 268, EE 267",data_science,Robotics and autonomy,practice,0.087248322147651,298,-0.36643787823042095,practice (demand only)
-MS Computational Data Science,Transformers,0.45368620037807195,"CS 222, EE 269",data_science,Generative AI and LLMs,concept,0.04697986577181208,298,-0.4067063346062599,low priority
-MS Computational Data Science,Mathematical optimization,0.45368620037807195,"CS 248, EE 231",data_science,Machine learning and statistics,concept,0.026845637583892617,298,-0.4268405627941793,low priority
-MS Computational Data Science,NLP,0.45368620037807195,"CS 205, CS 222",data_science,Generative AI and LLMs,concept,0.026845637583892617,298,-0.4268405627941793,low priority
-MS Computational Data Science,Machine learning,1.0,"CS 212, CS 224, CS 228, CS 229, CS 248, EE 236, EE 268",data_science,Machine learning and statistics,concept,0.5604026845637584,298,-0.4395973154362416,well covered
-MS Computational Data Science,High-performance computing,0.45368620037807195,"CS 211, CS 217",data_science,Cloud and infrastructure,concept,0.013422818791946308,298,-0.44026338158612566,low priority
-MS Computational Data Science,Reinforcement learning,0.5962028437577054,"CS 258, EE 244, EE 269",data_science,Machine learning and statistics,concept,0.14429530201342283,298,-0.45190754174428255,well covered
-MS Computational Data Science,Hadoop ecosystem,0.5,CS 226,data_science,Data engineering,tool,0.030201342281879196,298,-0.4697986577181208,tool (demand only)
-MS Computational Data Science,Deep learning,0.5962028437577054,"CS 222, CS 228, CS 229",data_science,Machine learning and statistics,concept,0.12416107382550336,298,-0.47204176993220204,well covered
-MS Computational Data Science,Perception,0.5962028437577054,"CS 205, CS 228, EE 267",data_science,Robotics and autonomy,concept,0.03691275167785235,298,-0.559290092079853,"taught, low demand"
-MS Computational Data Science,Computer vision,0.5962028437577054,"CS 228, EE 241, EE 243",data_science,Robotics and autonomy,concept,0.030201342281879196,298,-0.5660015014758262,"taught, low demand"
-MS Computational Data Science,Relational databases,0.6304347826086957,"CS 236, CS 225",data_science,Databases,concept,0.016778523489932886,298,-0.6136562591187628,"taught, low demand"
-MS Computational Data Science,Data analysis,1.0,"CS 252A, CS 252B, CS 225",data_science,Data analysis and visualization,concept,0.2651006711409396,298,-0.7348993288590604,well covered
-MS Computational Data Science,Probability and Bayesian methods,0.8507706161713259,"CS 224, CS 227, CS 228, CS 258, CS 234",data_science,Machine learning and statistics,concept,0.03691275167785235,298,-0.8138578644934735,"taught, low demand"
-MS Computational Data Science,Statistics,1.0,"CS 252A, CS 212, CS 252B, CS 248, EE 236, EE 240, CS 234",data_science,Machine learning and statistics,concept,0.18456375838926176,298,-0.8154362416107382,well covered
-MS Computational Data Science,Classical ML methods,1.0,"CS 235, CS 222, CS 229, EE 240, CS 234",data_science,Machine learning and statistics,concept,0.08389261744966443,298,-0.9161073825503355,"taught, low demand"
-MS Computational Data Science,Big data,1.0,"CS 226, CS 279",data_science,Data engineering,concept,0.08053691275167785,298,-0.9194630872483222,"taught, low demand"
-MS Computational Data Science,Causal inference,1.0,CS 212,data_science,Machine learning and statistics,concept,0.06711409395973154,298,-0.9328859060402684,"taught, low demand"
-MS Computational Data Science,Data visualization,1.0,CS 252A,data_science,Data analysis and visualization,concept,0.06040268456375839,298,-0.9395973154362416,"taught, low demand"
-MS Computational Data Science,Time series and forecasting,1.0,CS 235,data_science,Machine learning and statistics,concept,0.04697986577181208,298,-0.9530201342281879,"taught, low demand"
-MS Computational Data Science,Data mining,1.0,"CS 252A, CS 235",data_science,Machine learning and statistics,concept,0.003355704697986577,298,-0.9966442953020134,"taught, low demand"
-MS Computer Science,Python,0.20144861928474433,"MATH 135A, MATH 135B",software,Programming languages,tool,0.5838509316770186,644,0.3824023123922743,tool (demand only)
-MS Computer Science,Backend development,0.1063829787234043,CS 110,software,Software engineering,concept,0.41304347826086957,644,0.30666049953746527,critical gap
-MS Computer Science,Kubernetes,0.0,,software,Cloud and infrastructure,tool,0.296583850931677,644,0.296583850931677,tool (demand only)
-MS Computer Science,Go,0.0,,software,Programming languages,tool,0.281055900621118,644,0.281055900621118,tool (demand only)
-MS Computer Science,Observability,0.0,,software,Cloud and infrastructure,tool,0.265527950310559,644,0.265527950310559,tool (demand only)
-MS Computer Science,C++,0.1063829787234043,CS 177,software,Programming languages,tool,0.36490683229813664,644,0.25852385357473234,tool (demand only)
-MS Computer Science,Java,0.0,,software,Programming languages,tool,0.2484472049689441,644,0.2484472049689441,tool (demand only)
-MS Computer Science,Frontend development,0.1063829787234043,CS 110,software,Software engineering,concept,0.3416149068322981,644,0.23523192810889382,critical gap
-MS Computer Science,CI/CD,0.0,,software,Cloud and infrastructure,tool,0.22981366459627328,644,0.22981366459627328,tool (demand only)
-MS Computer Science,TypeScript,0.0,,software,Programming languages,tool,0.2204968944099379,644,0.2204968944099379,tool (demand only)
-MS Computer Science,JavaScript,0.0,,software,Programming languages,tool,0.21583850931677018,644,0.21583850931677018,tool (demand only)
-MS Computer Science,APIs,0.1063829787234043,CS 167,software,Software engineering,concept,0.32142857142857145,644,0.21504559270516715,critical gap
-MS Computer Science,Docker and containers,0.0,,software,Cloud and infrastructure,tool,0.2096273291925466,644,0.2096273291925466,tool (demand only)
-MS Computer Science,Site reliability engineering,0.0,,software,Software engineering,concept,0.2080745341614907,644,0.2080745341614907,critical gap
-MS Computer Science,Rust,0.0,,software,Programming languages,tool,0.19254658385093168,644,0.19254658385093168,tool (demand only)
-MS Computer Science,Version control (Git),0.0,,software,Software engineering,tool,0.19099378881987578,644,0.19099378881987578,tool (demand only)
-MS Computer Science,Safety-critical systems,0.0,,software,Robotics and autonomy,concept,0.18633540372670807,644,0.18633540372670807,critical gap
-MS Computer Science,AWS,0.0,,software,Cloud and infrastructure,tool,0.17701863354037267,644,0.17701863354037267,tool (demand only)
-MS Computer Science,Code review,0.0,,software,Software engineering,practice,0.17701863354037267,644,0.17701863354037267,practice (demand only)
-MS Computer Science,Infrastructure as code,0.0,,software,Cloud and infrastructure,tool,0.17391304347826086,644,0.17391304347826086,tool (demand only)
-MS Computer Science,PostgreSQL,0.0,,software,Databases,tool,0.15217391304347827,644,0.15217391304347827,tool (demand only)
-MS Computer Science,Kafka and streaming,0.0,,software,Data engineering,tool,0.09937888198757763,644,0.09937888198757763,tool (demand only)
-MS Computer Science,Performance optimization,0.1063829787234043,CS 211,software,Software engineering,concept,0.20496894409937888,644,0.09858596537597458,critical gap
-MS Computer Science,Software testing,0.0,,software,Software engineering,practice,0.09161490683229814,644,0.09161490683229814,practice (demand only)
-MS Computer Science,Azure,0.0,,software,Cloud and infrastructure,tool,0.08695652173913043,644,0.08695652173913043,tool (demand only)
-MS Computer Science,C,0.0,,software,Programming languages,tool,0.08385093167701864,644,0.08385093167701864,tool (demand only)
-MS Computer Science,ETL / data pipelines,0.0,,software,Data engineering,concept,0.08385093167701864,644,0.08385093167701864,low priority
-MS Computer Science,Cloud computing,0.1063829787234043,CS 208,software,Cloud and infrastructure,concept,0.17857142857142858,644,0.07218844984802428,critical gap
-MS Computer Science,GCP,0.0,,software,Cloud and infrastructure,tool,0.07142857142857142,644,0.07142857142857142,tool (demand only)
-MS Computer Science,Debugging,0.28640089382892053,"CS 206, CS 122A, CS 180",software,Software engineering,practice,0.3555900621118012,644,0.06918916828288069,practice (demand only)
-MS Computer Science,Electrical engineering,0.0,,software,Robotics and autonomy,concept,0.06832298136645963,644,0.06832298136645963,low priority
-MS Computer Science,Scala,0.0,,software,Programming languages,tool,0.06521739130434782,644,0.06521739130434782,tool (demand only)
-MS Computer Science,Experimentation and A/B testing,0.0,,software,Machine learning and statistics,concept,0.06521739130434782,644,0.06521739130434782,low priority
-MS Computer Science,Spark,0.0,,software,Data engineering,tool,0.062111801242236024,644,0.062111801242236024,tool (demand only)
-MS Computer Science,Ruby,0.0,,software,Programming languages,tool,0.06055900621118013,644,0.06055900621118013,tool (demand only)
-MS Computer Science,Hardware testing and validation,0.0,,software,Robotics and autonomy,concept,0.06055900621118013,644,0.06055900621118013,low priority
-MS Computer Science,Microservices,0.0,,software,Software engineering,concept,0.05745341614906832,644,0.05745341614906832,low priority
-MS Computer Science,Data science ethics and privacy,0.0,,software,Data analysis and visualization,concept,0.05434782608695652,644,0.05434782608695652,low priority
-MS Computer Science,Bash / shell,0.0,,software,Programming languages,tool,0.052795031055900624,644,0.052795031055900624,tool (demand only)
-MS Computer Science,Dashboards,0.0,,software,Data analysis and visualization,concept,0.05124223602484472,644,0.05124223602484472,low priority
-MS Computer Science,C#,0.0,,software,Programming languages,tool,0.049689440993788817,644,0.049689440993788817,tool (demand only)
-MS Computer Science,Agile practices,0.0,,software,Software engineering,practice,0.04813664596273292,644,0.04813664596273292,practice (demand only)
-MS Computer Science,Sensor fusion,0.0,,software,Robotics and autonomy,concept,0.04192546583850932,644,0.04192546583850932,low priority
-MS Computer Science,"Guidance, navigation and control",0.0,,software,Robotics and autonomy,concept,0.04192546583850932,644,0.04192546583850932,low priority
-MS Computer Science,Mobile development,0.0,,software,Software engineering,concept,0.037267080745341616,644,0.037267080745341616,low priority
-MS Computer Science,Kotlin,0.0,,software,Programming languages,tool,0.034161490683229816,644,0.034161490683229816,tool (demand only)
-MS Computer Science,Data warehousing,0.0,,software,Data engineering,tool,0.034161490683229816,644,0.034161490683229816,tool (demand only)
-MS Computer Science,Elasticsearch,0.0,,software,Databases,tool,0.03260869565217391,644,0.03260869565217391,tool (demand only)
-MS Computer Science,Hardware interfaces,0.0,,software,Robotics and autonomy,tool,0.03260869565217391,644,0.03260869565217391,tool (demand only)
-MS Computer Science,"Robot sensors (LiDAR, radar, IMU)",0.0,,software,Robotics and autonomy,concept,0.031055900621118012,644,0.031055900621118012,low priority
-MS Computer Science,SQL,0.1063829787234043,CS 166,software,Programming languages,tool,0.13509316770186336,644,0.02871018897845906,tool (demand only)
-MS Computer Science,MySQL,0.0,,software,Databases,tool,0.027950310559006212,644,0.027950310559006212,tool (demand only)
-MS Computer Science,Redis,0.0,,software,Databases,tool,0.024844720496894408,644,0.024844720496894408,tool (demand only)
-MS Computer Science,Databricks and lakehouse,0.0,,software,Data engineering,tool,0.023291925465838508,644,0.023291925465838508,tool (demand only)
-MS Computer Science,Generative AI,0.0,,software,Generative AI and LLMs,concept,0.020186335403726708,644,0.020186335403726708,low priority
-MS Computer Science,Fine-tuning and post-training,0.0,,software,Generative AI and LLMs,concept,0.020186335403726708,644,0.020186335403726708,low priority
-MS Computer Science,Workflow orchestration,0.0,,software,Data engineering,tool,0.020186335403726708,644,0.020186335403726708,tool (demand only)
-MS Computer Science,ClickHouse,0.0,,software,Databases,tool,0.018633540372670808,644,0.018633540372670808,tool (demand only)
-MS Computer Science,MLOps,0.0,,software,ML frameworks and MLOps,tool,0.017080745341614908,644,0.017080745341614908,tool (demand only)
-MS Computer Science,Linux,0.20144861928474433,"CS 164, CS 183",software,Cloud and infrastructure,tool,0.21739130434782608,644,0.015942685063081746,tool (demand only)
-MS Computer Science,Model evaluation,0.0,,software,Generative AI and LLMs,concept,0.015527950310559006,644,0.015527950310559006,low priority
-MS Computer Science,Anomaly detection,0.0,,software,Machine learning and statistics,concept,0.012422360248447204,644,0.012422360248447204,low priority
-MS Computer Science,FPGA and hardware design,0.0,,software,Robotics and autonomy,tool,0.012422360248447204,644,0.012422360248447204,tool (demand only)
-MS Computer Science,Mechatronics and actuators,0.0,,software,Robotics and autonomy,concept,0.012422360248447204,644,0.012422360248447204,low priority
-MS Computer Science,Embeddings and vector search,0.0,,software,Generative AI and LLMs,concept,0.010869565217391304,644,0.010869565217391304,low priority
-MS Computer Science,Multimodal models,0.0,,software,Generative AI and LLMs,concept,0.010869565217391304,644,0.010869565217391304,low priority
-MS Computer Science,Model serving,0.0,,software,ML frameworks and MLOps,tool,0.010869565217391304,644,0.010869565217391304,tool (demand only)
-MS Computer Science,BI tools,0.0,,software,Data analysis and visualization,tool,0.010869565217391304,644,0.010869565217391304,tool (demand only)
-MS Computer Science,PyTorch,0.0,,software,ML frameworks and MLOps,tool,0.009316770186335404,644,0.009316770186335404,tool (demand only)
-MS Computer Science,dbt,0.0,,software,Data engineering,tool,0.009316770186335404,644,0.009316770186335404,tool (demand only)
-MS Computer Science,Excel / spreadsheets,0.0,,software,Data analysis and visualization,tool,0.009316770186335404,644,0.009316770186335404,tool (demand only)
-MS Computer Science,Swift,0.0,,software,Programming languages,tool,0.007763975155279503,644,0.007763975155279503,tool (demand only)
-MS Computer Science,Retrieval-augmented generation,0.0,,software,Generative AI and LLMs,concept,0.007763975155279503,644,0.007763975155279503,low priority
-MS Computer Science,Inference optimization,0.0,,software,Generative AI and LLMs,concept,0.007763975155279503,644,0.007763975155279503,low priority
-MS Computer Science,Pandas / NumPy,0.0,,software,Data analysis and visualization,tool,0.007763975155279503,644,0.007763975155279503,tool (demand only)
-MS Computer Science,AI agents,0.1063829787234043,CS 258,software,Generative AI and LLMs,concept,0.11335403726708075,644,0.006971058543676453,critical gap
-MS Computer Science,Feature engineering,0.0,,software,Machine learning and statistics,concept,0.006211180124223602,644,0.006211180124223602,low priority
-MS Computer Science,Distributed query engines,0.0,,software,Data engineering,tool,0.006211180124223602,644,0.006211180124223602,tool (demand only)
-MS Computer Science,Prompt engineering,0.0,,software,Generative AI and LLMs,concept,0.004658385093167702,644,0.004658385093167702,low priority
-MS Computer Science,LLM frameworks,0.0,,software,Generative AI and LLMs,tool,0.003105590062111801,644,0.003105590062111801,tool (demand only)
-MS Computer Science,TensorFlow,0.0,,software,ML frameworks and MLOps,tool,0.003105590062111801,644,0.003105590062111801,tool (demand only)
-MS Computer Science,scikit-learn,0.0,,software,ML frameworks and MLOps,tool,0.003105590062111801,644,0.003105590062111801,tool (demand only)
-MS Computer Science,Graph databases,0.0,,software,Databases,concept,0.003105590062111801,644,0.003105590062111801,low priority
-MS Computer Science,Recommender systems,0.0,,software,Machine learning and statistics,concept,0.0015527950310559005,644,0.0015527950310559005,low priority
-MS Computer Science,R,0.0,,software,Programming languages,tool,0.0,644,0.0,tool (demand only)
-MS Computer Science,Diffusion models,0.0,,software,Generative AI and LLMs,concept,0.0,644,0.0,low priority
-MS Computer Science,JAX,0.0,,software,ML frameworks and MLOps,tool,0.0,644,0.0,tool (demand only)
-MS Computer Science,Hugging Face,0.0,,software,ML frameworks and MLOps,tool,0.0,644,0.0,tool (demand only)
-MS Computer Science,Gradient boosting libraries,0.0,,software,ML frameworks and MLOps,tool,0.0,644,0.0,tool (demand only)
-MS Computer Science,3D vision and point clouds,0.0,,software,Robotics and autonomy,concept,0.0,644,0.0,low priority
-MS Computer Science,Robotic manipulation,0.0,,software,Robotics and autonomy,concept,0.0,644,0.0,low priority
-MS Computer Science,Large language models,0.1063829787234043,CS 256,software,Generative AI and LLMs,concept,0.09627329192546584,644,-0.010109686797938458,low priority
-MS Computer Science,NoSQL databases,0.1063829787234043,CS 167,software,Databases,tool,0.09161490683229814,644,-0.014768071891106155,tool (demand only)
-MS Computer Science,System design,0.20144861928474433,"CS 255, CS 180",software,Software engineering,concept,0.17546583850931677,644,-0.025982780775427566,partially covered
-MS Computer Science,Data modeling,0.1063829787234043,CS 225,software,Data engineering,concept,0.04813664596273292,644,-0.05824633276067138,low priority
-MS Computer Science,Time series and forecasting,0.1063829787234043,CS 235,software,Machine learning and statistics,concept,0.026397515527950312,644,-0.07998546319545399,low priority
-MS Computer Science,Hadoop ecosystem,0.1063829787234043,CS 226,software,Data engineering,tool,0.024844720496894408,644,-0.0815382582265099,tool (demand only)
-MS Computer Science,State estimation,0.1063829787234043,CS 265A,software,Robotics and autonomy,concept,0.018633540372670808,644,-0.08774943835073348,low priority
-MS Computer Science,Motion planning,0.1063829787234043,CS 265A,software,Robotics and autonomy,concept,0.018633540372670808,644,-0.08774943835073348,low priority
-MS Computer Science,GPU programming (CUDA),0.1063829787234043,CS 217,software,ML frameworks and MLOps,tool,0.017080745341614908,644,-0.08930223338178939,tool (demand only)
-MS Computer Science,Reinforcement learning,0.1063829787234043,CS 258,software,Machine learning and statistics,concept,0.012422360248447204,644,-0.0939606184749571,low priority
-MS Computer Science,Control systems,0.1063829787234043,CS 122A,software,Robotics and autonomy,concept,0.007763975155279503,644,-0.0986190035681248,low priority
-MS Computer Science,Embedded systems,0.20144861928474433,"CS 120B, CS 122A",software,Robotics and autonomy,concept,0.10248447204968944,644,-0.0989641472350549,partially covered
-MS Computer Science,ROS,0.1063829787234043,CS 265A,software,Robotics and autonomy,tool,0.004658385093167702,644,-0.1017245936302366,tool (demand only)
-MS Computer Science,Transformers,0.1063829787234043,CS 222,software,Generative AI and LLMs,concept,0.0,644,-0.1063829787234043,low priority
-MS Computer Science,SLAM and localization,0.1063829787234043,CS 265B,software,Robotics and autonomy,concept,0.0,644,-0.1063829787234043,low priority
-MS Computer Science,Robot learning,0.1063829787234043,CS 258,software,Robotics and autonomy,concept,0.0,644,-0.1063829787234043,low priority
-MS Computer Science,Distributed systems,0.49077631567183644,"CS 253, CS 204, CS 247, CS 256, CS 110, CS 167",software,Software engineering,concept,0.35248447204968947,644,-0.13829184362214697,partially covered
-MS Computer Science,Big data,0.20144861928474433,"CS 226, CS 167",software,Data engineering,concept,0.059006211180124224,644,-0.1424424081046201,low priority
-MS Computer Science,MATLAB,0.20144861928474433,"MATH 135A, MATH 135B",software,Programming languages,tool,0.023291925465838508,644,-0.17815669381890584,tool (demand only)
-MS Computer Science,Computer vision,0.20144861928474433,"CS 228, EE 243",software,Robotics and autonomy,concept,0.017080745341614908,644,-0.18436787394312942,low priority
-MS Computer Science,Distributed training,0.20144861928474433,"CS 217, CS 147",software,ML frameworks and MLOps,concept,0.010869565217391304,644,-0.19057905406735304,low priority
-MS Computer Science,Search and ranking,0.20144861928474433,"CS 242, CS 172",software,Machine learning and statistics,concept,0.009316770186335404,644,-0.19213184909840894,low priority
-MS Computer Science,Kinematics and dynamics,0.20144861928474433,"CS 231, CS 265A",software,Robotics and autonomy,concept,0.004658385093167702,644,-0.19679023419157662,low priority
-MS Computer Science,Causal inference,0.20144861928474433,"CS 212, CS 108",software,Machine learning and statistics,concept,0.0,644,-0.20144861928474433,low priority
-MS Computer Science,Networking,0.28640089382892053,"CS 254, CS 160, CS 169",software,Software engineering,concept,0.07763975155279502,644,-0.20876114227612552,low priority
-MS Computer Science,Concurrency,0.28640089382892053,"CS 214, CS 207, CS 160",software,Software engineering,concept,0.07453416149068323,644,-0.2118667323382373,low priority
-MS Computer Science,Autonomous vehicles,0.28640089382892053,"EE 267, EE 268, CS 256",software,Robotics and autonomy,practice,0.06677018633540373,644,-0.21963070749351682,practice (demand only)
-MS Computer Science,Data visualization,0.28640089382892053,"CS 252A, CS 206, CS 105",software,Data analysis and visualization,concept,0.05124223602484472,644,-0.2351586578040758,low priority
-MS Computer Science,Data analysis,0.36231569235775885,"CS 225, CS 252A, CS 252B, CS 105",software,Data analysis and visualization,concept,0.11335403726708075,644,-0.24896165509067808,partially covered
-MS Computer Science,Real-time systems,0.28640089382892053,"CS 251, CS 122A, CS 122B",software,Robotics and autonomy,concept,0.034161490683229816,644,-0.2522394031456907,low priority
-MS Computer Science,Deep learning,0.28640089382892053,"CS 222, CS 229, CS 228",software,Machine learning and statistics,concept,0.003105590062111801,644,-0.2832953037668087,low priority
-MS Computer Science,Data mining,0.28640089382892053,"CS 235, CS 252A, CS 171",software,Machine learning and statistics,concept,0.0015527950310559005,644,-0.28484809879786466,low priority
-MS Computer Science,NLP,0.28640089382892053,"CS 205, CS 222, CS 173",software,Generative AI and LLMs,concept,0.0015527950310559005,644,-0.28484809879786466,low priority
-MS Computer Science,Relational databases,0.36231569235775885,"CS 225, CS 236, CS 166, CS 167",software,Databases,concept,0.06366459627329192,644,-0.29865109608446694,low priority
-MS Computer Science,Security engineering,0.43015444848991213,"CS 255, CS 254, CS 216, CS 250, CS 165",software,Software engineering,concept,0.08540372670807453,644,-0.34475072178183763,low priority
-MS Computer Science,Probability and Bayesian methods,0.43015444848991213,"CS 234, CS 224, CS 227, CS 228, CS 258",software,Machine learning and statistics,concept,0.024844720496894408,644,-0.40530972799301773,low priority
-MS Computer Science,Perception,0.43015444848991213,"CS 205, CS 228, EE 267, CS 265B, CS 135",software,Robotics and autonomy,concept,0.013975155279503106,644,-0.41617929321040903,low priority
-MS Computer Science,Classical ML methods,0.49077631567183644,"CS 234, CS 222, CS 229, CS 235, CS 206, CS 171",software,Machine learning and statistics,concept,0.06366459627329192,644,-0.42711171939854453,low priority
-MS Computer Science,Machine learning,0.5933587237868355,"CS 224, CS 229, CS 228, CS 248, EE 268, CS 212, CS 108, CS 171",software,Machine learning and statistics,concept,0.15217391304347827,644,-0.44118481074335725,well covered
-MS Computer Science,Linear algebra,0.5,CS 218,software,Machine learning and statistics,concept,0.018633540372670808,644,-0.4813664596273292,"taught, low demand"
-MS Computer Science,Statistics,0.544949048047173,"CS 234, CS 248, CS 252A, CS 241, CS 212, CS 252B, CS 108",software,Machine learning and statistics,concept,0.04503105590062112,644,-0.4999179921465519,"taught, low demand"
-MS Computer Science,Operating systems,0.7150772242449561,"CS 202, CS 251, CS 229, CS 208, CS 122A, CS 160",software,Software engineering,concept,0.17236024844720496,644,-0.5427169757977511,well covered
-MS Computer Science,High-performance computing,0.6811578461788794,"CS 202, CS 223, CS 217, CS 211, CS 147",software,Cloud and infrastructure,concept,0.06366459627329192,644,-0.6174932499055875,"taught, low demand"
-MS Computer Science,Compilers and programming languages,0.6432004469144603,"CS 201, CS 223, CS 207, CS 249",software,Software engineering,concept,0.010869565217391304,644,-0.632330881697069,"taught, low demand"
-MS Computer Science,Robotics simulation,0.8183092170111392,"CS 220, EE 213, EE 267, CS 237, CS 231, ME 230, CS 265A, CS 122A, CS 168, CS 177",software,Robotics and autonomy,concept,0.12732919254658384,644,-0.6909800244645554,well covered
-MS Computer Science,Mathematical optimization,0.7150772242449561,"CS 218, CS 219, CS 248, CS 142, CS 145, MATH 120",software,Machine learning and statistics,concept,0.013975155279503106,644,-0.701102068965453,"taught, low demand"
-MS Robotics,Debugging,0.0,,robotics,Software engineering,practice,0.5789473684210527,152,0.5789473684210527,practice (demand only)
-MS Robotics,C++,0.0,,robotics,Programming languages,tool,0.5328947368421053,152,0.5328947368421053,tool (demand only)
-MS Robotics,Python,0.0,,robotics,Programming languages,tool,0.5263157894736842,152,0.5263157894736842,tool (demand only)
-MS Robotics,Embedded systems,0.0815972222222221,"EE 128, ME 133",robotics,Robotics and autonomy,concept,0.375,152,0.2934027777777779,critical gap
-MS Robotics,Hardware interfaces,0.0,,robotics,Robotics and autonomy,tool,0.2631578947368421,152,0.2631578947368421,tool (demand only)
-MS Robotics,Safety-critical systems,0.0,,robotics,Robotics and autonomy,concept,0.23026315789473684,152,0.23026315789473684,critical gap
-MS Robotics,C,0.0,,robotics,Programming languages,tool,0.21710526315789475,152,0.21710526315789475,tool (demand only)
-MS Robotics,Hardware testing and validation,0.0,,robotics,Robotics and autonomy,concept,0.17763157894736842,152,0.17763157894736842,critical gap
-MS Robotics,Linux,0.0,,robotics,Cloud and infrastructure,tool,0.15789473684210525,152,0.15789473684210525,tool (demand only)
-MS Robotics,Software testing,0.0,,robotics,Software engineering,practice,0.15789473684210525,152,0.15789473684210525,practice (demand only)
-MS Robotics,Autonomous vehicles,0.11986400462962943,"EE 267, EE 268, CS 256",robotics,Robotics and autonomy,practice,0.27631578947368424,152,0.1564517848440548,practice (demand only)
-MS Robotics,Rust,0.0,,robotics,Programming languages,tool,0.14473684210526316,152,0.14473684210526316,tool (demand only)
-MS Robotics,CI/CD,0.0,,robotics,Cloud and infrastructure,tool,0.14473684210526316,152,0.14473684210526316,tool (demand only)
-MS Robotics,"Robot sensors (LiDAR, radar, IMU)",0.0,,robotics,Robotics and autonomy,concept,0.14473684210526316,152,0.14473684210526316,critical gap
-MS Robotics,"Guidance, navigation and control",0.0,,robotics,Robotics and autonomy,concept,0.14473684210526316,152,0.14473684210526316,critical gap
-MS Robotics,Electrical engineering,0.22536062965340709,"ME 133, EE 230, EE 286C, EE 221, EE 118, EE 135",robotics,Robotics and autonomy,concept,0.3684210526315789,152,0.14306042297817184,critical gap
-MS Robotics,Version control (Git),0.0,,robotics,Software engineering,tool,0.09210526315789473,152,0.09210526315789473,tool (demand only)
-MS Robotics,Bash / shell,0.0,,robotics,Programming languages,tool,0.07894736842105263,152,0.07894736842105263,tool (demand only)
-MS Robotics,SQL,0.0,,robotics,Programming languages,tool,0.07236842105263158,152,0.07236842105263158,tool (demand only)
-MS Robotics,Backend development,0.0,,robotics,Software engineering,concept,0.07236842105263158,152,0.07236842105263158,low priority
-MS Robotics,Networking,0.04166666666666663,CS 254,robotics,Software engineering,concept,0.1118421052631579,152,0.07017543859649127,critical gap
-MS Robotics,Real-time systems,0.0815972222222221,"EE 128, CS 251",robotics,Robotics and autonomy,concept,0.1513157894736842,152,0.06971856725146211,critical gap
-MS Robotics,Code review,0.0,,robotics,Software engineering,practice,0.06578947368421052,152,0.06578947368421052,practice (demand only)
-MS Robotics,Frontend development,0.0,,robotics,Software engineering,concept,0.06578947368421052,152,0.06578947368421052,low priority
-MS Robotics,Site reliability engineering,0.0,,robotics,Software engineering,concept,0.06578947368421052,152,0.06578947368421052,low priority
-MS Robotics,Dashboards,0.0,,robotics,Data analysis and visualization,concept,0.06578947368421052,152,0.06578947368421052,low priority
-MS Robotics,System design,0.0815972222222221,"EE 128, CS 255",robotics,Software engineering,concept,0.14473684210526316,152,0.06313961988304106,critical gap
-MS Robotics,Model evaluation,0.0,,robotics,Generative AI and LLMs,concept,0.05921052631578947,152,0.05921052631578947,low priority
-MS Robotics,PyTorch,0.0,,robotics,ML frameworks and MLOps,tool,0.05263157894736842,152,0.05263157894736842,tool (demand only)
-MS Robotics,ETL / data pipelines,0.0,,robotics,Data engineering,concept,0.05263157894736842,152,0.05263157894736842,low priority
-MS Robotics,APIs,0.0,,robotics,Software engineering,concept,0.05263157894736842,152,0.05263157894736842,low priority
-MS Robotics,Go,0.0,,robotics,Programming languages,tool,0.046052631578947366,152,0.046052631578947366,tool (demand only)
-MS Robotics,C#,0.0,,robotics,Programming languages,tool,0.046052631578947366,152,0.046052631578947366,tool (demand only)
-MS Robotics,Experimentation and A/B testing,0.0,,robotics,Machine learning and statistics,concept,0.046052631578947366,152,0.046052631578947366,low priority
-MS Robotics,Concurrency,0.0,,robotics,Software engineering,concept,0.046052631578947366,152,0.046052631578947366,low priority
-MS Robotics,Sensor fusion,0.04166666666666663,EE 247,robotics,Robotics and autonomy,concept,0.08552631578947369,152,0.04385964912280706,low priority
-MS Robotics,Docker and containers,0.0,,robotics,Cloud and infrastructure,tool,0.03289473684210526,152,0.03289473684210526,tool (demand only)
-MS Robotics,FPGA and hardware design,0.0,,robotics,Robotics and autonomy,tool,0.03289473684210526,152,0.03289473684210526,tool (demand only)
-MS Robotics,Performance optimization,0.04166666666666663,CS 211,robotics,Software engineering,concept,0.07236842105263158,152,0.030701754385964952,low priority
-MS Robotics,Model serving,0.0,,robotics,ML frameworks and MLOps,tool,0.019736842105263157,152,0.019736842105263157,tool (demand only)
-MS Robotics,AWS,0.0,,robotics,Cloud and infrastructure,tool,0.019736842105263157,152,0.019736842105263157,tool (demand only)
-MS Robotics,Compilers and programming languages,0.0,,robotics,Software engineering,concept,0.019736842105263157,152,0.019736842105263157,low priority
-MS Robotics,Control systems,0.2576372700845151,"ME 121, EE 151, EE 239, ME 220, ME 223, ME 133, EE 106",robotics,Robotics and autonomy,concept,0.27631578947368424,152,0.018678519389169146,critical gap
-MS Robotics,3D vision and point clouds,0.04166666666666663,EE 247,robotics,Robotics and autonomy,concept,0.05921052631578947,152,0.01754385964912284,low priority
-MS Robotics,Robotic manipulation,0.04166666666666663,ME 221,robotics,Robotics and autonomy,concept,0.05921052631578947,152,0.01754385964912284,low priority
-MS Robotics,Java,0.0,,robotics,Programming languages,tool,0.013157894736842105,152,0.013157894736842105,tool (demand only)
-MS Robotics,JAX,0.0,,robotics,ML frameworks and MLOps,tool,0.013157894736842105,152,0.013157894736842105,tool (demand only)
-MS Robotics,Spark,0.0,,robotics,Data engineering,tool,0.013157894736842105,152,0.013157894736842105,tool (demand only)
-MS Robotics,PostgreSQL,0.0,,robotics,Databases,tool,0.013157894736842105,152,0.013157894736842105,tool (demand only)
-MS Robotics,Kubernetes,0.0,,robotics,Cloud and infrastructure,tool,0.013157894736842105,152,0.013157894736842105,tool (demand only)
-MS Robotics,Mobile development,0.0,,robotics,Software engineering,concept,0.013157894736842105,152,0.013157894736842105,low priority
-MS Robotics,TypeScript,0.0,,robotics,Programming languages,tool,0.006578947368421052,152,0.006578947368421052,tool (demand only)
-MS Robotics,Prompt engineering,0.0,,robotics,Generative AI and LLMs,concept,0.006578947368421052,152,0.006578947368421052,low priority
-MS Robotics,Diffusion models,0.0,,robotics,Generative AI and LLMs,concept,0.006578947368421052,152,0.006578947368421052,low priority
-MS Robotics,TensorFlow,0.0,,robotics,ML frameworks and MLOps,tool,0.006578947368421052,152,0.006578947368421052,tool (demand only)
-MS Robotics,MLOps,0.0,,robotics,ML frameworks and MLOps,tool,0.006578947368421052,152,0.006578947368421052,tool (demand only)
-MS Robotics,Databricks and lakehouse,0.0,,robotics,Data engineering,tool,0.006578947368421052,152,0.006578947368421052,tool (demand only)
-MS Robotics,MySQL,0.0,,robotics,Databases,tool,0.006578947368421052,152,0.006578947368421052,tool (demand only)
-MS Robotics,NoSQL databases,0.0,,robotics,Databases,tool,0.006578947368421052,152,0.006578947368421052,tool (demand only)
-MS Robotics,GCP,0.0,,robotics,Cloud and infrastructure,tool,0.006578947368421052,152,0.006578947368421052,tool (demand only)
-MS Robotics,Azure,0.0,,robotics,Cloud and infrastructure,tool,0.006578947368421052,152,0.006578947368421052,tool (demand only)
-MS Robotics,Agile practices,0.0,,robotics,Software engineering,practice,0.006578947368421052,152,0.006578947368421052,practice (demand only)
-MS Robotics,Data science ethics and privacy,0.0,,robotics,Data analysis and visualization,concept,0.006578947368421052,152,0.006578947368421052,low priority
-MS Robotics,Scala,0.0,,robotics,Programming languages,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Kotlin,0.0,,robotics,Programming languages,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,JavaScript,0.0,,robotics,Programming languages,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,R,0.0,,robotics,Programming languages,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Ruby,0.0,,robotics,Programming languages,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Swift,0.0,,robotics,Programming languages,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Causal inference,0.0,,robotics,Machine learning and statistics,concept,0.0,152,0.0,low priority
-MS Robotics,Recommender systems,0.0,,robotics,Machine learning and statistics,concept,0.0,152,0.0,low priority
-MS Robotics,Anomaly detection,0.0,,robotics,Machine learning and statistics,concept,0.0,152,0.0,low priority
-MS Robotics,Feature engineering,0.0,,robotics,Machine learning and statistics,concept,0.0,152,0.0,low priority
-MS Robotics,Generative AI,0.0,,robotics,Generative AI and LLMs,concept,0.0,152,0.0,low priority
-MS Robotics,Retrieval-augmented generation,0.0,,robotics,Generative AI and LLMs,concept,0.0,152,0.0,low priority
-MS Robotics,Embeddings and vector search,0.0,,robotics,Generative AI and LLMs,concept,0.0,152,0.0,low priority
-MS Robotics,LLM frameworks,0.0,,robotics,Generative AI and LLMs,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,scikit-learn,0.0,,robotics,ML frameworks and MLOps,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Hugging Face,0.0,,robotics,ML frameworks and MLOps,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Gradient boosting libraries,0.0,,robotics,ML frameworks and MLOps,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Kafka and streaming,0.0,,robotics,Data engineering,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Workflow orchestration,0.0,,robotics,Data engineering,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,dbt,0.0,,robotics,Data engineering,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Data warehousing,0.0,,robotics,Data engineering,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Distributed query engines,0.0,,robotics,Data engineering,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Redis,0.0,,robotics,Databases,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Elasticsearch,0.0,,robotics,Databases,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,ClickHouse,0.0,,robotics,Databases,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Graph databases,0.0,,robotics,Databases,concept,0.0,152,0.0,low priority
-MS Robotics,Infrastructure as code,0.0,,robotics,Cloud and infrastructure,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Microservices,0.0,,robotics,Software engineering,concept,0.0,152,0.0,low priority
-MS Robotics,BI tools,0.0,,robotics,Data analysis and visualization,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Excel / spreadsheets,0.0,,robotics,Data analysis and visualization,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Pandas / NumPy,0.0,,robotics,Data analysis and visualization,tool,0.0,152,0.0,tool (demand only)
-MS Robotics,Data visualization,0.0815972222222221,"ME 153, CS 252A",robotics,Data analysis and visualization,concept,0.07894736842105263,152,-0.0026498538011694717,low priority
-MS Robotics,Operating systems,0.1916806570296422,"CS 229, EE 252, CS 251, CS 208, CS 202",robotics,Software engineering,concept,0.18421052631578946,152,-0.007470130713852746,partially covered
-MS Robotics,Fine-tuning and post-training,0.04166666666666663,EE 269,robotics,Generative AI and LLMs,concept,0.03289473684210526,152,-0.008771929824561368,low priority
-MS Robotics,GPU programming (CUDA),0.04166666666666663,CS 217,robotics,ML frameworks and MLOps,tool,0.03289473684210526,152,-0.008771929824561368,tool (demand only)
-MS Robotics,AI agents,0.04166666666666663,CS 258,robotics,Generative AI and LLMs,concept,0.02631578947368421,152,-0.01535087719298242,low priority
-MS Robotics,Cloud computing,0.04166666666666663,CS 208,robotics,Cloud and infrastructure,concept,0.02631578947368421,152,-0.01535087719298242,low priority
-MS Robotics,Big data,0.04166666666666663,CS 226,robotics,Data engineering,concept,0.019736842105263157,152,-0.021929824561403473,low priority
-MS Robotics,Robot learning,0.04166666666666663,CS 258,robotics,Robotics and autonomy,concept,0.019736842105263157,152,-0.021929824561403473,low priority
-MS Robotics,Time series and forecasting,0.04166666666666663,CS 235,robotics,Machine learning and statistics,concept,0.006578947368421052,152,-0.03508771929824558,low priority
-MS Robotics,Large language models,0.0815972222222221,"EE 269, CS 256",robotics,Generative AI and LLMs,concept,0.046052631578947366,152,-0.03554459064327473,low priority
-MS Robotics,Multimodal models,0.0815972222222221,"EE 247, EE 269",robotics,Generative AI and LLMs,concept,0.046052631578947366,152,-0.03554459064327473,low priority
-MS Robotics,Observability,0.11986400462962943,"EE 132, EE 151, EE 235",robotics,Cloud and infrastructure,tool,0.07894736842105263,152,-0.0409166362085768,tool (demand only)
-MS Robotics,Data modeling,0.04166666666666663,CS 225,robotics,Data engineering,concept,0.0,152,-0.04166666666666663,low priority
-MS Robotics,Hadoop ecosystem,0.04166666666666663,CS 226,robotics,Data engineering,tool,0.0,152,-0.04166666666666663,tool (demand only)
-MS Robotics,Distributed systems,0.15653633777006148,"ME 223, CS 256, CS 253, CS 204",robotics,Software engineering,concept,0.1118421052631579,152,-0.04469423250690359,partially covered
-MS Robotics,MATLAB,0.11986400462962943,"ME 118, ME 133, ENGR 160",robotics,Programming languages,tool,0.07236842105263158,152,-0.047495583576997846,tool (demand only)
-MS Robotics,Inference optimization,0.0815972222222221,"EE 241, EE 141",robotics,Generative AI and LLMs,concept,0.03289473684210526,152,-0.04870248538011684,low priority
-MS Robotics,Distributed training,0.0815972222222221,"CS 217, CS 147",robotics,ML frameworks and MLOps,concept,0.02631578947368421,152,-0.05528143274853789,low priority
-MS Robotics,Deep learning,0.11986400462962943,"CS 222, CS 228, CS 229",robotics,Machine learning and statistics,concept,0.05921052631578947,152,-0.06065347831383996,low priority
-MS Robotics,Relational databases,0.0815972222222221,"CS 236, CS 225",robotics,Databases,concept,0.013157894736842105,152,-0.06843932748538,low priority
-MS Robotics,Security engineering,0.15653633777006148,"CS 255, CS 254, EE 201, EE 214",robotics,Software engineering,concept,0.07894736842105263,152,-0.07758896934900886,low priority
-MS Robotics,Reinforcement learning,0.11986400462962943,"CS 258, EE 244, EE 269",robotics,Machine learning and statistics,concept,0.039473684210526314,152,-0.08039032041910311,low priority
-MS Robotics,Search and ranking,0.0815972222222221,"CS 242, CS 172",robotics,Machine learning and statistics,concept,0.0,152,-0.0815972222222221,low priority
-MS Robotics,Data analysis,0.1916806570296422,"ME 202, ME 118, ME 203, CS 252A, CS 225",robotics,Data analysis and visualization,concept,0.09868421052631579,152,-0.09299644650332642,low priority
-MS Robotics,Data mining,0.11986400462962943,"CS 171, CS 235, CS 252A",robotics,Machine learning and statistics,concept,0.006578947368421052,152,-0.11328505726120838,low priority
-MS Robotics,Transformers,0.11986400462962943,"CS 222, EE 269, EE 253",robotics,Generative AI and LLMs,concept,0.006578947368421052,152,-0.11328505726120838,low priority
-MS Robotics,Computer vision,0.2576372700845151,"CS 228, EE 146, EE 241, EE 243, EE 247, EE 152, EE 106",robotics,Robotics and autonomy,concept,0.13815789473684212,152,-0.11947937534767297,partially covered
-MS Robotics,NLP,0.11986400462962943,"CS 173, CS 205, CS 222",robotics,Generative AI and LLMs,concept,0.0,152,-0.11986400462962943,low priority
-MS Robotics,Linear algebra,0.15653633777006148,"EE 235, EE 238, ME 200, CS 218",robotics,Machine learning and statistics,concept,0.03289473684210526,152,-0.12364160092795623,low priority
-MS Robotics,High-performance computing,0.15653633777006148,"CS 217, CS 211, CS 202, CS 147",robotics,Cloud and infrastructure,concept,0.013157894736842105,152,-0.1433784430332194,low priority
-MS Robotics,Classical ML methods,0.2576372700845151,"CS 171, CS 222, CS 229, CS 235, EE 247, ME 114, EE 240",robotics,Machine learning and statistics,concept,0.09868421052631579,152,-0.1589530595581993,low priority
-MS Robotics,Mathematical optimization,0.22536062965340709,"CS 248, EE 231, ME 232, EE 230, ENGR 160, CS 218",robotics,Machine learning and statistics,concept,0.006578947368421052,152,-0.21878168228498604,low priority
-MS Robotics,Statistics,0.3182120067269244,"CS 248, EE 236, ME 223, ME 118, ME 201, ME 203, CS 252A, CS 241, EE 240",robotics,Machine learning and statistics,concept,0.03289473684210526,152,-0.28531726988481915,low priority
-MS Robotics,Robotics simulation,1.0,"CS 265A, ME 224, EE 267, EE 132, EE 144, EE 151, ME 230, CS 237, EE 249, EE 213, CS 220, CS 168, EE 105, EE 106",robotics,Robotics and autonomy,concept,0.3157894736842105,152,-0.6842105263157895,well covered
-MS Robotics,Mechatronics and actuators,1.0,"ME 225, ME 120, ME 133, ME 270, EE 105, EE 106",robotics,Robotics and autonomy,concept,0.29605263157894735,152,-0.7039473684210527,well covered
-MS Robotics,Machine learning,1.0,"CS 224, CS 171, CS 228, CS 229, CS 248, EE 236, EE 247, EE 268, ME 233, ME 203",robotics,Machine learning and statistics,concept,0.19078947368421054,152,-0.8092105263157895,well covered
-MS Robotics,Perception,1.0,"CS 265B, CS 205, CS 228, EE 267, CS 135",robotics,Robotics and autonomy,concept,0.13815789473684212,152,-0.8618421052631579,well covered
-MS Robotics,State estimation,1.0,"CS 265A, EE 236, ME 220",robotics,Robotics and autonomy,concept,0.125,152,-0.875,well covered
-MS Robotics,Motion planning,1.0,"CS 265A, EE 144, ME 145",robotics,Robotics and autonomy,concept,0.10526315789473684,152,-0.8947368421052632,well covered
-MS Robotics,Kinematics and dynamics,1.0,"CS 265A, ME 224, EE 144, ME 145, ME 221, ME 130",robotics,Robotics and autonomy,concept,0.08552631578947369,152,-0.9144736842105263,"taught, low demand"
-MS Robotics,SLAM and localization,1.0,"CS 265B, EE 144",robotics,Robotics and autonomy,concept,0.06578947368421052,152,-0.9342105263157895,"taught, low demand"
-MS Robotics,Probability and Bayesian methods,1.0,"CS 224, CS 228, CS 258, CS 227, EE 215, EE 150",robotics,Machine learning and statistics,concept,0.046052631578947366,152,-0.9539473684210527,"taught, low demand"
-MS Robotics,ROS,1.0,"CS 265A, EE 106",robotics,Robotics and autonomy,tool,0.039473684210526314,152,-0.9605263157894737,tool (demand only)
+MS Computational Data Science,Python,0.0,,data_science,Programming languages,tool,0.685823754789272,261,0.685823754789272,tool (demand only)
+MS Computational Data Science,Debugging,0.0,,data_science,Software engineering,practice,0.25287356321839083,261,0.25287356321839083,practice (demand only)
+MS Computational Data Science,SQL,0.0,,data_science,Programming languages,tool,0.20306513409961685,261,0.20306513409961685,tool (demand only)
+MS Computational Data Science,C++,0.0,,data_science,Programming languages,tool,0.19540229885057472,261,0.19540229885057472,tool (demand only)
+MS Computational Data Science,Experimentation and A/B testing,0.0,,data_science,Machine learning and statistics,concept,0.19157088122605365,261,0.19157088122605365,critical gap
+MS Computational Data Science,ETL / data pipelines,0.0,,data_science,Data engineering,concept,0.18773946360153257,261,0.18773946360153257,critical gap
+MS Computational Data Science,Model evaluation,0.0,,data_science,Generative AI and LLMs,concept,0.18007662835249041,261,0.18007662835249041,critical gap
+MS Computational Data Science,PyTorch,0.0,,data_science,ML frameworks and MLOps,tool,0.1685823754789272,261,0.1685823754789272,tool (demand only)
+MS Computational Data Science,Observability,0.0,,data_science,Cloud and infrastructure,tool,0.15708812260536398,261,0.15708812260536398,tool (demand only)
+MS Computational Data Science,APIs,0.0,,data_science,Software engineering,concept,0.15708812260536398,261,0.15708812260536398,critical gap
+MS Computational Data Science,Generative AI,0.0,,data_science,Generative AI and LLMs,concept,0.14942528735632185,261,0.14942528735632185,critical gap
+MS Computational Data Science,Distributed systems,0.0,,data_science,Software engineering,concept,0.1417624521072797,261,0.1417624521072797,critical gap
+MS Computational Data Science,Kubernetes,0.0,,data_science,Cloud and infrastructure,tool,0.13409961685823754,261,0.13409961685823754,tool (demand only)
+MS Computational Data Science,Large language models,0.26086956521739135,EE 269,data_science,Generative AI and LLMs,concept,0.3946360153256705,261,0.13376645010827914,critical gap
+MS Computational Data Science,Backend development,0.0,,data_science,Software engineering,concept,0.13026819923371646,261,0.13026819923371646,critical gap
+MS Computational Data Science,MLOps,0.0,,data_science,ML frameworks and MLOps,tool,0.12643678160919541,261,0.12643678160919541,tool (demand only)
+MS Computational Data Science,AWS,0.0,,data_science,Cloud and infrastructure,tool,0.12260536398467432,261,0.12260536398467432,tool (demand only)
+MS Computational Data Science,Safety-critical systems,0.0,,data_science,Robotics and autonomy,concept,0.12260536398467432,261,0.12260536398467432,critical gap
+MS Computational Data Science,Spark,0.0,,data_science,Data engineering,tool,0.11877394636015326,261,0.11877394636015326,tool (demand only)
+MS Computational Data Science,CI/CD,0.0,,data_science,Cloud and infrastructure,tool,0.10727969348659004,261,0.10727969348659004,tool (demand only)
+MS Computational Data Science,Site reliability engineering,0.0,,data_science,Software engineering,concept,0.10344827586206896,261,0.10344827586206896,critical gap
+MS Computational Data Science,Dashboards,0.0,,data_science,Data analysis and visualization,concept,0.09578544061302682,261,0.09578544061302682,low priority
+MS Computational Data Science,TypeScript,0.0,,data_science,Programming languages,tool,0.09195402298850575,261,0.09195402298850575,tool (demand only)
+MS Computational Data Science,Data warehousing,0.0,,data_science,Data engineering,tool,0.09195402298850575,261,0.09195402298850575,tool (demand only)
+MS Computational Data Science,Electrical engineering,0.0,,data_science,Robotics and autonomy,concept,0.09195402298850575,261,0.09195402298850575,low priority
+MS Computational Data Science,Frontend development,0.0,,data_science,Software engineering,concept,0.08812260536398467,261,0.08812260536398467,low priority
+MS Computational Data Science,GCP,0.0,,data_science,Cloud and infrastructure,tool,0.0842911877394636,261,0.0842911877394636,tool (demand only)
+MS Computational Data Science,Docker and containers,0.0,,data_science,Cloud and infrastructure,tool,0.0842911877394636,261,0.0842911877394636,tool (demand only)
+MS Computational Data Science,Retrieval-augmented generation,0.0,,data_science,Generative AI and LLMs,concept,0.07662835249042145,261,0.07662835249042145,low priority
+MS Computational Data Science,System design,0.0,,data_science,Software engineering,concept,0.07662835249042145,261,0.07662835249042145,low priority
+MS Computational Data Science,Prompt engineering,0.0,,data_science,Generative AI and LLMs,concept,0.07279693486590039,261,0.07279693486590039,low priority
+MS Computational Data Science,Version control (Git),0.0,,data_science,Software engineering,tool,0.07279693486590039,261,0.07279693486590039,tool (demand only)
+MS Computational Data Science,Security engineering,0.0,,data_science,Software engineering,concept,0.07279693486590039,261,0.07279693486590039,low priority
+MS Computational Data Science,TensorFlow,0.0,,data_science,ML frameworks and MLOps,tool,0.06896551724137931,261,0.06896551724137931,tool (demand only)
+MS Computational Data Science,Java,0.0,,data_science,Programming languages,tool,0.06513409961685823,261,0.06513409961685823,tool (demand only)
+MS Computational Data Science,Infrastructure as code,0.0,,data_science,Cloud and infrastructure,tool,0.06513409961685823,261,0.06513409961685823,tool (demand only)
+MS Computational Data Science,Linux,0.0,,data_science,Cloud and infrastructure,tool,0.06513409961685823,261,0.06513409961685823,tool (demand only)
+MS Computational Data Science,AI agents,0.26086956521739135,CS 258,data_science,Generative AI and LLMs,concept,0.32567049808429116,261,0.06480093286689981,critical gap
+MS Computational Data Science,Rust,0.0,,data_science,Programming languages,tool,0.06130268199233716,261,0.06130268199233716,tool (demand only)
+MS Computational Data Science,JavaScript,0.0,,data_science,Programming languages,tool,0.06130268199233716,261,0.06130268199233716,tool (demand only)
+MS Computational Data Science,JAX,0.0,,data_science,ML frameworks and MLOps,tool,0.06130268199233716,261,0.06130268199233716,tool (demand only)
+MS Computational Data Science,Workflow orchestration,0.0,,data_science,Data engineering,tool,0.05747126436781609,261,0.05747126436781609,tool (demand only)
+MS Computational Data Science,Cloud computing,0.0,,data_science,Cloud and infrastructure,concept,0.05747126436781609,261,0.05747126436781609,low priority
+MS Computational Data Science,Embeddings and vector search,0.0,,data_science,Generative AI and LLMs,concept,0.05363984674329502,261,0.05363984674329502,low priority
+MS Computational Data Science,Go,0.0,,data_science,Programming languages,tool,0.04980842911877394,261,0.04980842911877394,tool (demand only)
+MS Computational Data Science,Model serving,0.0,,data_science,ML frameworks and MLOps,tool,0.04980842911877394,261,0.04980842911877394,tool (demand only)
+MS Computational Data Science,Kafka and streaming,0.0,,data_science,Data engineering,tool,0.04980842911877394,261,0.04980842911877394,tool (demand only)
+MS Computational Data Science,Databricks and lakehouse,0.0,,data_science,Data engineering,tool,0.04980842911877394,261,0.04980842911877394,tool (demand only)
+MS Computational Data Science,Azure,0.0,,data_science,Cloud and infrastructure,tool,0.04980842911877394,261,0.04980842911877394,tool (demand only)
+MS Computational Data Science,Code review,0.0,,data_science,Software engineering,practice,0.04980842911877394,261,0.04980842911877394,practice (demand only)
+MS Computational Data Science,Anomaly detection,0.0,,data_science,Machine learning and statistics,concept,0.0421455938697318,261,0.0421455938697318,low priority
+MS Computational Data Science,Embedded systems,0.0,,data_science,Robotics and autonomy,concept,0.0421455938697318,261,0.0421455938697318,low priority
+MS Computational Data Science,Feature engineering,0.0,,data_science,Machine learning and statistics,concept,0.038314176245210725,261,0.038314176245210725,low priority
+MS Computational Data Science,Networking,0.0,,data_science,Software engineering,concept,0.038314176245210725,261,0.038314176245210725,low priority
+MS Computational Data Science,Agile practices,0.0,,data_science,Software engineering,practice,0.038314176245210725,261,0.038314176245210725,practice (demand only)
+MS Computational Data Science,Linear algebra,0.0,,data_science,Machine learning and statistics,concept,0.034482758620689655,261,0.034482758620689655,low priority
+MS Computational Data Science,PostgreSQL,0.0,,data_science,Databases,tool,0.034482758620689655,261,0.034482758620689655,tool (demand only)
+MS Computational Data Science,Software testing,0.0,,data_science,Software engineering,practice,0.034482758620689655,261,0.034482758620689655,practice (demand only)
+MS Computational Data Science,Pandas / NumPy,0.0,,data_science,Data analysis and visualization,tool,0.034482758620689655,261,0.034482758620689655,tool (demand only)
+MS Computational Data Science,Motion planning,0.0,,data_science,Robotics and autonomy,concept,0.034482758620689655,261,0.034482758620689655,low priority
+MS Computational Data Science,Bash / shell,0.0,,data_science,Programming languages,tool,0.03065134099616858,261,0.03065134099616858,tool (demand only)
+MS Computational Data Science,Compilers and programming languages,0.0,,data_science,Software engineering,concept,0.03065134099616858,261,0.03065134099616858,low priority
+MS Computational Data Science,Data science ethics and privacy,0.0,,data_science,Data analysis and visualization,concept,0.03065134099616858,261,0.03065134099616858,low priority
+MS Computational Data Science,scikit-learn,0.0,,data_science,ML frameworks and MLOps,tool,0.02681992337164751,261,0.02681992337164751,tool (demand only)
+MS Computational Data Science,Distributed query engines,0.0,,data_science,Data engineering,tool,0.02681992337164751,261,0.02681992337164751,tool (demand only)
+MS Computational Data Science,C,0.0,,data_science,Programming languages,tool,0.022988505747126436,261,0.022988505747126436,tool (demand only)
+MS Computational Data Science,Scala,0.0,,data_science,Programming languages,tool,0.022988505747126436,261,0.022988505747126436,tool (demand only)
+MS Computational Data Science,MATLAB,0.0,,data_science,Programming languages,tool,0.022988505747126436,261,0.022988505747126436,tool (demand only)
+MS Computational Data Science,Recommender systems,0.0,,data_science,Machine learning and statistics,concept,0.022988505747126436,261,0.022988505747126436,low priority
+MS Computational Data Science,LLM frameworks,0.0,,data_science,Generative AI and LLMs,tool,0.022988505747126436,261,0.022988505747126436,tool (demand only)
+MS Computational Data Science,BI tools,0.0,,data_science,Data analysis and visualization,tool,0.022988505747126436,261,0.022988505747126436,tool (demand only)
+MS Computational Data Science,Control systems,0.0,,data_science,Robotics and autonomy,concept,0.022988505747126436,261,0.022988505747126436,low priority
+MS Computational Data Science,Diffusion models,0.0,,data_science,Generative AI and LLMs,concept,0.019157088122605363,261,0.019157088122605363,low priority
+MS Computational Data Science,dbt,0.0,,data_science,Data engineering,tool,0.019157088122605363,261,0.019157088122605363,tool (demand only)
+MS Computational Data Science,NoSQL databases,0.0,,data_science,Databases,tool,0.019157088122605363,261,0.019157088122605363,tool (demand only)
+MS Computational Data Science,ClickHouse,0.0,,data_science,Databases,tool,0.019157088122605363,261,0.019157088122605363,tool (demand only)
+MS Computational Data Science,"Robot sensors (LiDAR, radar, IMU)",0.0,,data_science,Robotics and autonomy,concept,0.019157088122605363,261,0.019157088122605363,low priority
+MS Computational Data Science,Hardware interfaces,0.0,,data_science,Robotics and autonomy,tool,0.019157088122605363,261,0.019157088122605363,tool (demand only)
+MS Computational Data Science,Ruby,0.0,,data_science,Programming languages,tool,0.01532567049808429,261,0.01532567049808429,tool (demand only)
+MS Computational Data Science,Hugging Face,0.0,,data_science,ML frameworks and MLOps,tool,0.01532567049808429,261,0.01532567049808429,tool (demand only)
+MS Computational Data Science,Gradient boosting libraries,0.0,,data_science,ML frameworks and MLOps,tool,0.01532567049808429,261,0.01532567049808429,tool (demand only)
+MS Computational Data Science,Elasticsearch,0.0,,data_science,Databases,tool,0.01532567049808429,261,0.01532567049808429,tool (demand only)
+MS Computational Data Science,Concurrency,0.0,,data_science,Software engineering,concept,0.01532567049808429,261,0.01532567049808429,low priority
+MS Computational Data Science,FPGA and hardware design,0.0,,data_science,Robotics and autonomy,tool,0.01532567049808429,261,0.01532567049808429,tool (demand only)
+MS Computational Data Science,Hardware testing and validation,0.0,,data_science,Robotics and autonomy,concept,0.01532567049808429,261,0.01532567049808429,low priority
+MS Computational Data Science,Redis,0.0,,data_science,Databases,tool,0.011494252873563218,261,0.011494252873563218,tool (demand only)
+MS Computational Data Science,3D vision and point clouds,0.0,,data_science,Robotics and autonomy,concept,0.011494252873563218,261,0.011494252873563218,low priority
+MS Computational Data Science,Kinematics and dynamics,0.0,,data_science,Robotics and autonomy,concept,0.011494252873563218,261,0.011494252873563218,low priority
+MS Computational Data Science,R,0.0,,data_science,Programming languages,tool,0.007662835249042145,261,0.007662835249042145,tool (demand only)
+MS Computational Data Science,MySQL,0.0,,data_science,Databases,tool,0.007662835249042145,261,0.007662835249042145,tool (demand only)
+MS Computational Data Science,Excel / spreadsheets,0.0,,data_science,Data analysis and visualization,tool,0.007662835249042145,261,0.007662835249042145,tool (demand only)
+MS Computational Data Science,Sensor fusion,0.0,,data_science,Robotics and autonomy,concept,0.007662835249042145,261,0.007662835249042145,low priority
+MS Computational Data Science,Robotic manipulation,0.0,,data_science,Robotics and autonomy,concept,0.007662835249042145,261,0.007662835249042145,low priority
+MS Computational Data Science,Real-time systems,0.0,,data_science,Robotics and autonomy,concept,0.007662835249042145,261,0.007662835249042145,low priority
+MS Computational Data Science,Mechatronics and actuators,0.0,,data_science,Robotics and autonomy,concept,0.007662835249042145,261,0.007662835249042145,low priority
+MS Computational Data Science,"Guidance, navigation and control",0.0,,data_science,Robotics and autonomy,concept,0.007662835249042145,261,0.007662835249042145,low priority
+MS Computational Data Science,Microservices,0.0,,data_science,Software engineering,concept,0.0038314176245210726,261,0.0038314176245210726,low priority
+MS Computational Data Science,Mobile development,0.0,,data_science,Software engineering,concept,0.0038314176245210726,261,0.0038314176245210726,low priority
+MS Computational Data Science,ROS,0.0,,data_science,Robotics and autonomy,tool,0.0038314176245210726,261,0.0038314176245210726,tool (demand only)
+MS Computational Data Science,Kotlin,0.0,,data_science,Programming languages,tool,0.0,261,0.0,tool (demand only)
+MS Computational Data Science,C#,0.0,,data_science,Programming languages,tool,0.0,261,0.0,tool (demand only)
+MS Computational Data Science,Swift,0.0,,data_science,Programming languages,tool,0.0,261,0.0,tool (demand only)
+MS Computational Data Science,Graph databases,0.0,,data_science,Databases,concept,0.0,261,0.0,low priority
+MS Computational Data Science,SLAM and localization,0.0,,data_science,Robotics and autonomy,concept,0.0,261,0.0,low priority
+MS Computational Data Science,Fine-tuning and post-training,0.26086956521739135,EE 269,data_science,Generative AI and LLMs,concept,0.20306513409961685,261,-0.0578044311177745,partially covered
+MS Computational Data Science,Robotics simulation,0.26086956521739135,EE 267,data_science,Robotics and autonomy,concept,0.16475095785440613,261,-0.09611860736298522,partially covered
+MS Computational Data Science,Performance optimization,0.26086956521739135,CS 211,data_science,Software engineering,concept,0.0842911877394636,261,-0.17657837747792776,low priority
+MS Computational Data Science,Multimodal models,0.26086956521739135,EE 269,data_science,Generative AI and LLMs,concept,0.07662835249042145,261,-0.18424121272696992,low priority
+MS Computational Data Science,Data modeling,0.26086956521739135,CS 225,data_science,Data engineering,concept,0.07279693486590039,261,-0.18807263035149097,low priority
+MS Computational Data Science,Operating systems,0.26086956521739135,CS 229,data_science,Software engineering,concept,0.07279693486590039,261,-0.18807263035149097,low priority
+MS Computational Data Science,Distributed training,0.26086956521739135,CS 217,data_science,ML frameworks and MLOps,concept,0.06513409961685823,261,-0.19573546560053312,low priority
+MS Computational Data Science,Inference optimization,0.26086956521739135,EE 241,data_science,Generative AI and LLMs,concept,0.05747126436781609,261,-0.20339830084957528,low priority
+MS Computational Data Science,GPU programming (CUDA),0.26086956521739135,CS 217,data_science,ML frameworks and MLOps,tool,0.034482758620689655,261,-0.22638680659670168,tool (demand only)
+MS Computational Data Science,Robot learning,0.26086956521739135,CS 258,data_science,Robotics and autonomy,concept,0.03065134099616858,261,-0.23021822422122276,low priority
+MS Computational Data Science,Search and ranking,0.26086956521739135,CS 242,data_science,Machine learning and statistics,concept,0.02681992337164751,261,-0.23404964184574384,low priority
+MS Computational Data Science,State estimation,0.26086956521739135,EE 236,data_science,Robotics and autonomy,concept,0.0038314176245210726,261,-0.2570381475928703,low priority
+MS Computational Data Science,Autonomous vehicles,0.45368620037807195,"EE 268, EE 267",data_science,Robotics and autonomy,practice,0.09961685823754789,261,-0.35406934214052405,practice (demand only)
+MS Computational Data Science,Machine learning,1.0,"CS 212, CS 224, CS 228, CS 229, CS 248, EE 236, EE 268",data_science,Machine learning and statistics,concept,0.5938697318007663,261,-0.4061302681992337,well covered
+MS Computational Data Science,Mathematical optimization,0.45368620037807195,"CS 248, EE 231",data_science,Machine learning and statistics,concept,0.038314176245210725,261,-0.41537202413286123,low priority
+MS Computational Data Science,Transformers,0.45368620037807195,"CS 222, EE 269",data_science,Generative AI and LLMs,concept,0.034482758620689655,261,-0.4192034417573823,low priority
+MS Computational Data Science,NLP,0.45368620037807195,"CS 205, CS 222",data_science,Generative AI and LLMs,concept,0.03065134099616858,261,-0.4230348593819034,low priority
+MS Computational Data Science,Reinforcement learning,0.5962028437577054,"CS 258, EE 244, EE 269",data_science,Machine learning and statistics,concept,0.1724137931034483,261,-0.4237890506542571,well covered
+MS Computational Data Science,High-performance computing,0.45368620037807195,"CS 211, CS 217",data_science,Cloud and infrastructure,concept,0.011494252873563218,261,-0.44219194750450874,low priority
+MS Computational Data Science,Deep learning,0.5962028437577054,"CS 222, CS 228, CS 229",data_science,Machine learning and statistics,concept,0.1532567049808429,261,-0.4429461387768625,well covered
+MS Computational Data Science,Hadoop ecosystem,0.5,CS 226,data_science,Data engineering,tool,0.034482758620689655,261,-0.46551724137931033,tool (demand only)
+MS Computational Data Science,Perception,0.5962028437577054,"CS 205, CS 228, EE 267",data_science,Robotics and autonomy,concept,0.04597701149425287,261,-0.5502258322634526,"taught, low demand"
+MS Computational Data Science,Computer vision,0.5962028437577054,"CS 228, EE 241, EE 243",data_science,Robotics and autonomy,concept,0.03065134099616858,261,-0.5655515027615368,"taught, low demand"
+MS Computational Data Science,Relational databases,0.6304347826086957,"CS 236, CS 225",data_science,Databases,concept,0.007662835249042145,261,-0.6227719473596536,"taught, low demand"
+MS Computational Data Science,Data analysis,1.0,"CS 252A, CS 252B, CS 225",data_science,Data analysis and visualization,concept,0.23754789272030652,261,-0.7624521072796935,well covered
+MS Computational Data Science,Probability and Bayesian methods,0.8507706161713259,"CS 224, CS 227, CS 228, CS 258, CS 234",data_science,Machine learning and statistics,concept,0.06513409961685823,261,-0.7856365165544676,"taught, low demand"
+MS Computational Data Science,Statistics,1.0,"CS 252A, CS 212, CS 252B, CS 248, EE 236, EE 240, CS 234",data_science,Machine learning and statistics,concept,0.19923371647509577,261,-0.8007662835249042,well covered
+MS Computational Data Science,Classical ML methods,1.0,"CS 235, CS 222, CS 229, EE 240, CS 234",data_science,Machine learning and statistics,concept,0.10344827586206896,261,-0.896551724137931,well covered
+MS Computational Data Science,Causal inference,1.0,CS 212,data_science,Machine learning and statistics,concept,0.08812260536398467,261,-0.9118773946360154,"taught, low demand"
+MS Computational Data Science,Time series and forecasting,1.0,CS 235,data_science,Machine learning and statistics,concept,0.05363984674329502,261,-0.946360153256705,"taught, low demand"
+MS Computational Data Science,Big data,1.0,"CS 226, CS 279",data_science,Data engineering,concept,0.04980842911877394,261,-0.9501915708812261,"taught, low demand"
+MS Computational Data Science,Data visualization,1.0,CS 252A,data_science,Data analysis and visualization,concept,0.04597701149425287,261,-0.9540229885057472,"taught, low demand"
+MS Computational Data Science,Data mining,1.0,"CS 252A, CS 235",data_science,Machine learning and statistics,concept,0.0038314176245210726,261,-0.9961685823754789,"taught, low demand"
+MS Computer Science,Python,0.20144861928474433,"MATH 135A, MATH 135B",software,Programming languages,tool,0.5714285714285714,623,0.36997995214382706,tool (demand only)
+MS Computer Science,Backend development,0.1063829787234043,CS 110,software,Software engineering,concept,0.4189406099518459,623,0.3125576312284416,critical gap
+MS Computer Science,Kubernetes,0.0,,software,Cloud and infrastructure,tool,0.3017656500802568,623,0.3017656500802568,tool (demand only)
+MS Computer Science,Observability,0.0,,software,Cloud and infrastructure,tool,0.28731942215088285,623,0.28731942215088285,tool (demand only)
+MS Computer Science,Go,0.0,,software,Programming languages,tool,0.2841091492776886,623,0.2841091492776886,tool (demand only)
+MS Computer Science,C++,0.1063829787234043,CS 177,software,Programming languages,tool,0.3611556982343499,623,0.2547727195109456,tool (demand only)
+MS Computer Science,Java,0.0,,software,Programming languages,tool,0.23595505617977527,623,0.23595505617977527,tool (demand only)
+MS Computer Science,CI/CD,0.0,,software,Cloud and infrastructure,tool,0.23274478330658105,623,0.23274478330658105,tool (demand only)
+MS Computer Science,APIs,0.1063829787234043,CS 167,software,Software engineering,concept,0.3290529695024077,623,0.2226699907790034,critical gap
+MS Computer Science,Docker and containers,0.0,,software,Cloud and infrastructure,tool,0.21990369181380418,623,0.21990369181380418,tool (demand only)
+MS Computer Science,Site reliability engineering,0.0,,software,Software engineering,concept,0.21829855537720708,623,0.21829855537720708,critical gap
+MS Computer Science,Frontend development,0.1063829787234043,CS 110,software,Software engineering,concept,0.32102728731942215,623,0.21464430859601785,critical gap
+MS Computer Science,TypeScript,0.0,,software,Programming languages,tool,0.19743178170144463,623,0.19743178170144463,tool (demand only)
+MS Computer Science,Rust,0.0,,software,Programming languages,tool,0.1958266452648475,623,0.1958266452648475,tool (demand only)
+MS Computer Science,JavaScript,0.0,,software,Programming languages,tool,0.19101123595505617,623,0.19101123595505617,tool (demand only)
+MS Computer Science,Infrastructure as code,0.0,,software,Cloud and infrastructure,tool,0.17656500802568217,623,0.17656500802568217,tool (demand only)
+MS Computer Science,Version control (Git),0.0,,software,Software engineering,tool,0.17656500802568217,623,0.17656500802568217,tool (demand only)
+MS Computer Science,Safety-critical systems,0.0,,software,Robotics and autonomy,concept,0.17656500802568217,623,0.17656500802568217,critical gap
+MS Computer Science,AWS,0.0,,software,Cloud and infrastructure,tool,0.17014446227929375,623,0.17014446227929375,tool (demand only)
+MS Computer Science,Code review,0.0,,software,Software engineering,practice,0.16693418940609953,623,0.16693418940609953,practice (demand only)
+MS Computer Science,PostgreSQL,0.0,,software,Databases,tool,0.14606741573033707,623,0.14606741573033707,tool (demand only)
+MS Computer Science,Debugging,0.28640089382892053,"CS 206, CS 122A, CS 180",software,Software engineering,practice,0.3868378812199037,623,0.10043698739098317,practice (demand only)
+MS Computer Science,Azure,0.0,,software,Cloud and infrastructure,tool,0.09470304975922954,623,0.09470304975922954,tool (demand only)
+MS Computer Science,Kafka and streaming,0.0,,software,Data engineering,tool,0.09149277688603531,623,0.09149277688603531,tool (demand only)
+MS Computer Science,Software testing,0.0,,software,Software engineering,practice,0.09149277688603531,623,0.09149277688603531,practice (demand only)
+MS Computer Science,C,0.0,,software,Programming languages,tool,0.08828250401284109,623,0.08828250401284109,tool (demand only)
+MS Computer Science,Performance optimization,0.1063829787234043,CS 211,software,Software engineering,concept,0.1926163723916533,623,0.086233393668249,critical gap
+MS Computer Science,ETL / data pipelines,0.0,,software,Data engineering,concept,0.07865168539325842,623,0.07865168539325842,low priority
+MS Computer Science,Cloud computing,0.1063829787234043,CS 208,software,Cloud and infrastructure,concept,0.1781701444622793,623,0.071787165738875,critical gap
+MS Computer Science,Electrical engineering,0.0,,software,Robotics and autonomy,concept,0.06902086677367576,623,0.06902086677367576,low priority
+MS Computer Science,Experimentation and A/B testing,0.0,,software,Machine learning and statistics,concept,0.06741573033707865,623,0.06741573033707865,low priority
+MS Computer Science,GCP,0.0,,software,Cloud and infrastructure,tool,0.06741573033707865,623,0.06741573033707865,tool (demand only)
+MS Computer Science,Microservices,0.0,,software,Software engineering,concept,0.06741573033707865,623,0.06741573033707865,low priority
+MS Computer Science,Scala,0.0,,software,Programming languages,tool,0.06420545746388442,623,0.06420545746388442,tool (demand only)
+MS Computer Science,Hardware testing and validation,0.0,,software,Robotics and autonomy,concept,0.06420545746388442,623,0.06420545746388442,low priority
+MS Computer Science,C#,0.0,,software,Programming languages,tool,0.06260032102728733,623,0.06260032102728733,tool (demand only)
+MS Computer Science,Spark,0.0,,software,Data engineering,tool,0.06260032102728733,623,0.06260032102728733,tool (demand only)
+MS Computer Science,Dashboards,0.0,,software,Data analysis and visualization,concept,0.056179775280898875,623,0.056179775280898875,low priority
+MS Computer Science,Bash / shell,0.0,,software,Programming languages,tool,0.051364365971107544,623,0.051364365971107544,tool (demand only)
+MS Computer Science,Data science ethics and privacy,0.0,,software,Data analysis and visualization,concept,0.04975922953451043,623,0.04975922953451043,low priority
+MS Computer Science,Agile practices,0.0,,software,Software engineering,practice,0.04333868378812199,623,0.04333868378812199,practice (demand only)
+MS Computer Science,"Guidance, navigation and control",0.0,,software,Robotics and autonomy,concept,0.04333868378812199,623,0.04333868378812199,low priority
+MS Computer Science,Ruby,0.0,,software,Programming languages,tool,0.04173354735152488,623,0.04173354735152488,tool (demand only)
+MS Computer Science,Sensor fusion,0.0,,software,Robotics and autonomy,concept,0.04173354735152488,623,0.04173354735152488,low priority
+MS Computer Science,Mobile development,0.0,,software,Software engineering,concept,0.038523274478330656,623,0.038523274478330656,low priority
+MS Computer Science,Kotlin,0.0,,software,Programming languages,tool,0.03531300160513644,623,0.03531300160513644,tool (demand only)
+MS Computer Science,Hardware interfaces,0.0,,software,Robotics and autonomy,tool,0.03531300160513644,623,0.03531300160513644,tool (demand only)
+MS Computer Science,Redis,0.0,,software,Databases,tool,0.033707865168539325,623,0.033707865168539325,tool (demand only)
+MS Computer Science,MySQL,0.0,,software,Databases,tool,0.03210272873194221,623,0.03210272873194221,tool (demand only)
+MS Computer Science,Elasticsearch,0.0,,software,Databases,tool,0.03210272873194221,623,0.03210272873194221,tool (demand only)
+MS Computer Science,Fine-tuning and post-training,0.0,,software,Generative AI and LLMs,concept,0.025682182985553772,623,0.025682182985553772,low priority
+MS Computer Science,Workflow orchestration,0.0,,software,Data engineering,tool,0.025682182985553772,623,0.025682182985553772,tool (demand only)
+MS Computer Science,Data warehousing,0.0,,software,Data engineering,tool,0.024077046548956663,623,0.024077046548956663,tool (demand only)
+MS Computer Science,Linux,0.20144861928474433,"CS 164, CS 183",software,Cloud and infrastructure,tool,0.2247191011235955,623,0.023270481838851165,tool (demand only)
+MS Computer Science,"Robot sensors (LiDAR, radar, IMU)",0.0,,software,Robotics and autonomy,concept,0.02247191011235955,623,0.02247191011235955,low priority
+MS Computer Science,AI agents,0.1063829787234043,CS 258,software,Generative AI and LLMs,concept,0.12841091492776885,623,0.02202793620436455,critical gap
+MS Computer Science,ClickHouse,0.0,,software,Databases,tool,0.019261637239165328,623,0.019261637239165328,tool (demand only)
+MS Computer Science,Generative AI,0.0,,software,Generative AI and LLMs,concept,0.01765650080256822,623,0.01765650080256822,low priority
+MS Computer Science,Model evaluation,0.0,,software,Generative AI and LLMs,concept,0.01765650080256822,623,0.01765650080256822,low priority
+MS Computer Science,Databricks and lakehouse,0.0,,software,Data engineering,tool,0.01765650080256822,623,0.01765650080256822,tool (demand only)
+MS Computer Science,Multimodal models,0.0,,software,Generative AI and LLMs,concept,0.014446227929373997,623,0.014446227929373997,low priority
+MS Computer Science,Model serving,0.0,,software,ML frameworks and MLOps,tool,0.014446227929373997,623,0.014446227929373997,tool (demand only)
+MS Computer Science,MLOps,0.0,,software,ML frameworks and MLOps,tool,0.014446227929373997,623,0.014446227929373997,tool (demand only)
+MS Computer Science,Mechatronics and actuators,0.0,,software,Robotics and autonomy,concept,0.012841091492776886,623,0.012841091492776886,low priority
+MS Computer Science,Swift,0.0,,software,Programming languages,tool,0.011235955056179775,623,0.011235955056179775,tool (demand only)
+MS Computer Science,Anomaly detection,0.0,,software,Machine learning and statistics,concept,0.011235955056179775,623,0.011235955056179775,low priority
+MS Computer Science,Embeddings and vector search,0.0,,software,Generative AI and LLMs,concept,0.011235955056179775,623,0.011235955056179775,low priority
+MS Computer Science,BI tools,0.0,,software,Data analysis and visualization,tool,0.011235955056179775,623,0.011235955056179775,tool (demand only)
+MS Computer Science,Inference optimization,0.0,,software,Generative AI and LLMs,concept,0.009630818619582664,623,0.009630818619582664,low priority
+MS Computer Science,PyTorch,0.0,,software,ML frameworks and MLOps,tool,0.009630818619582664,623,0.009630818619582664,tool (demand only)
+MS Computer Science,dbt,0.0,,software,Data engineering,tool,0.009630818619582664,623,0.009630818619582664,tool (demand only)
+MS Computer Science,FPGA and hardware design,0.0,,software,Robotics and autonomy,tool,0.009630818619582664,623,0.009630818619582664,tool (demand only)
+MS Computer Science,Retrieval-augmented generation,0.0,,software,Generative AI and LLMs,concept,0.008025682182985553,623,0.008025682182985553,low priority
+MS Computer Science,Distributed query engines,0.0,,software,Data engineering,tool,0.008025682182985553,623,0.008025682182985553,tool (demand only)
+MS Computer Science,Excel / spreadsheets,0.0,,software,Data analysis and visualization,tool,0.008025682182985553,623,0.008025682182985553,tool (demand only)
+MS Computer Science,Pandas / NumPy,0.0,,software,Data analysis and visualization,tool,0.008025682182985553,623,0.008025682182985553,tool (demand only)
+MS Computer Science,Feature engineering,0.0,,software,Machine learning and statistics,concept,0.004815409309791332,623,0.004815409309791332,low priority
+MS Computer Science,Prompt engineering,0.0,,software,Generative AI and LLMs,concept,0.004815409309791332,623,0.004815409309791332,low priority
+MS Computer Science,LLM frameworks,0.0,,software,Generative AI and LLMs,tool,0.004815409309791332,623,0.004815409309791332,tool (demand only)
+MS Computer Science,TensorFlow,0.0,,software,ML frameworks and MLOps,tool,0.0032102728731942215,623,0.0032102728731942215,tool (demand only)
+MS Computer Science,scikit-learn,0.0,,software,ML frameworks and MLOps,tool,0.0032102728731942215,623,0.0032102728731942215,tool (demand only)
+MS Computer Science,SQL,0.1063829787234043,CS 166,software,Programming languages,tool,0.10914927768860354,623,0.0027662989651992403,tool (demand only)
+MS Computer Science,JAX,0.0,,software,ML frameworks and MLOps,tool,0.0016051364365971107,623,0.0016051364365971107,tool (demand only)
+MS Computer Science,R,0.0,,software,Programming languages,tool,0.0,623,0.0,tool (demand only)
+MS Computer Science,Recommender systems,0.0,,software,Machine learning and statistics,concept,0.0,623,0.0,low priority
+MS Computer Science,Diffusion models,0.0,,software,Generative AI and LLMs,concept,0.0,623,0.0,low priority
+MS Computer Science,Hugging Face,0.0,,software,ML frameworks and MLOps,tool,0.0,623,0.0,tool (demand only)
+MS Computer Science,Gradient boosting libraries,0.0,,software,ML frameworks and MLOps,tool,0.0,623,0.0,tool (demand only)
+MS Computer Science,Graph databases,0.0,,software,Databases,concept,0.0,623,0.0,low priority
+MS Computer Science,3D vision and point clouds,0.0,,software,Robotics and autonomy,concept,0.0,623,0.0,low priority
+MS Computer Science,Robotic manipulation,0.0,,software,Robotics and autonomy,concept,0.0,623,0.0,low priority
+MS Computer Science,NoSQL databases,0.1063829787234043,CS 167,software,Databases,tool,0.10593900481540931,623,-0.00044397390799498504,tool (demand only)
+MS Computer Science,Large language models,0.1063829787234043,CS 256,software,Generative AI and LLMs,concept,0.08507223113964688,623,-0.021310747583757422,low priority
+MS Computer Science,System design,0.20144861928474433,"CS 255, CS 180",software,Software engineering,concept,0.1781701444622793,623,-0.023278474822465034,partially covered
+MS Computer Science,Data modeling,0.1063829787234043,CS 225,software,Data engineering,concept,0.048154093097913325,623,-0.05822888562549097,low priority
+MS Computer Science,Hadoop ecosystem,0.1063829787234043,CS 226,software,Data engineering,tool,0.024077046548956663,623,-0.08230593217444764,tool (demand only)
+MS Computer Science,Motion planning,0.1063829787234043,CS 265A,software,Robotics and autonomy,concept,0.024077046548956663,623,-0.08230593217444764,low priority
+MS Computer Science,Time series and forecasting,0.1063829787234043,CS 235,software,Machine learning and statistics,concept,0.01765650080256822,623,-0.08872647792083607,low priority
+MS Computer Science,State estimation,0.1063829787234043,CS 265A,software,Robotics and autonomy,concept,0.014446227929373997,623,-0.0919367507940303,low priority
+MS Computer Science,Reinforcement learning,0.1063829787234043,CS 258,software,Machine learning and statistics,concept,0.012841091492776886,623,-0.09354188723062741,low priority
+MS Computer Science,GPU programming (CUDA),0.1063829787234043,CS 217,software,ML frameworks and MLOps,tool,0.012841091492776886,623,-0.09354188723062741,tool (demand only)
+MS Computer Science,Embedded systems,0.20144861928474433,"CS 120B, CS 122A",software,Robotics and autonomy,concept,0.10593900481540931,623,-0.09550961446933502,partially covered
+MS Computer Science,Control systems,0.1063829787234043,CS 122A,software,Robotics and autonomy,concept,0.008025682182985553,623,-0.09835729654041875,low priority
+MS Computer Science,ROS,0.1063829787234043,CS 265A,software,Robotics and autonomy,tool,0.004815409309791332,623,-0.10156756941361296,tool (demand only)
+MS Computer Science,Transformers,0.1063829787234043,CS 222,software,Generative AI and LLMs,concept,0.0,623,-0.1063829787234043,low priority
+MS Computer Science,SLAM and localization,0.1063829787234043,CS 265B,software,Robotics and autonomy,concept,0.0,623,-0.1063829787234043,low priority
+MS Computer Science,Robot learning,0.1063829787234043,CS 258,software,Robotics and autonomy,concept,0.0,623,-0.1063829787234043,low priority
+MS Computer Science,Distributed systems,0.49077631567183644,"CS 253, CS 204, CS 247, CS 256, CS 110, CS 167",software,Software engineering,concept,0.3547351524879615,623,-0.13604116318387494,partially covered
+MS Computer Science,Big data,0.20144861928474433,"CS 226, CS 167",software,Data engineering,concept,0.05457463884430177,623,-0.14687398044044256,low priority
+MS Computer Science,MATLAB,0.20144861928474433,"MATH 135A, MATH 135B",software,Programming languages,tool,0.01765650080256822,623,-0.1837921184821761,tool (demand only)
+MS Computer Science,Computer vision,0.20144861928474433,"CS 228, EE 243",software,Robotics and autonomy,concept,0.014446227929373997,623,-0.18700239135537033,low priority
+MS Computer Science,Networking,0.28640089382892053,"CS 254, CS 160, CS 169",software,Software engineering,concept,0.09630818619582665,623,-0.19009270763309388,low priority
+MS Computer Science,Distributed training,0.20144861928474433,"CS 217, CS 147",software,ML frameworks and MLOps,concept,0.009630818619582664,623,-0.19181780066516166,low priority
+MS Computer Science,Search and ranking,0.20144861928474433,"CS 242, CS 172",software,Machine learning and statistics,concept,0.008025682182985553,623,-0.19342293710175879,low priority
+MS Computer Science,Kinematics and dynamics,0.20144861928474433,"CS 231, CS 265A",software,Robotics and autonomy,concept,0.004815409309791332,623,-0.196633209974953,low priority
+MS Computer Science,Causal inference,0.20144861928474433,"CS 212, CS 108",software,Machine learning and statistics,concept,0.0,623,-0.20144861928474433,low priority
+MS Computer Science,Concurrency,0.28640089382892053,"CS 214, CS 207, CS 160",software,Software engineering,concept,0.0738362760834671,623,-0.21256461774545343,low priority
+MS Computer Science,Autonomous vehicles,0.28640089382892053,"EE 267, EE 268, CS 256",software,Robotics and autonomy,practice,0.07223113964686999,623,-0.21416975418205053,practice (demand only)
+MS Computer Science,Real-time systems,0.28640089382892053,"CS 251, CS 122A, CS 122B",software,Robotics and autonomy,concept,0.04975922953451043,623,-0.2366416642944101,low priority
+MS Computer Science,Data analysis,0.36231569235775885,"CS 225, CS 252A, CS 252B, CS 105",software,Data analysis and visualization,concept,0.12199036918138041,623,-0.24032532317637845,partially covered
+MS Computer Science,Data visualization,0.28640089382892053,"CS 252A, CS 206, CS 105",software,Data analysis and visualization,concept,0.04333868378812199,623,-0.24306221004079853,low priority
+MS Computer Science,Deep learning,0.28640089382892053,"CS 222, CS 229, CS 228",software,Machine learning and statistics,concept,0.0032102728731942215,623,-0.28319062095572634,low priority
+MS Computer Science,NLP,0.28640089382892053,"CS 205, CS 222, CS 173",software,Generative AI and LLMs,concept,0.0032102728731942215,623,-0.28319062095572634,low priority
+MS Computer Science,Data mining,0.28640089382892053,"CS 235, CS 252A, CS 171",software,Machine learning and statistics,concept,0.0016051364365971107,623,-0.28479575739232343,low priority
+MS Computer Science,Relational databases,0.36231569235775885,"CS 225, CS 236, CS 166, CS 167",software,Databases,concept,0.06260032102728733,623,-0.29971537133047155,low priority
+MS Computer Science,Security engineering,0.43015444848991213,"CS 255, CS 254, CS 216, CS 250, CS 165",software,Software engineering,concept,0.09470304975922954,623,-0.3354513987306826,low priority
+MS Computer Science,Probability and Bayesian methods,0.43015444848991213,"CS 234, CS 224, CS 227, CS 228, CS 258",software,Machine learning and statistics,concept,0.016051364365971106,623,-0.41410308412394103,low priority
+MS Computer Science,Perception,0.43015444848991213,"CS 205, CS 228, EE 267, CS 265B, CS 135",software,Robotics and autonomy,concept,0.012841091492776886,623,-0.41731335699713523,low priority
+MS Computer Science,Classical ML methods,0.49077631567183644,"CS 234, CS 222, CS 229, CS 235, CS 206, CS 171",software,Machine learning and statistics,concept,0.05778491171749599,623,-0.43299140395434044,low priority
+MS Computer Science,Machine learning,0.5933587237868355,"CS 224, CS 229, CS 228, CS 248, EE 268, CS 212, CS 108, CS 171",software,Machine learning and statistics,concept,0.13804173354735153,623,-0.455316990239484,well covered
+MS Computer Science,Linear algebra,0.5,CS 218,software,Machine learning and statistics,concept,0.012841091492776886,623,-0.4871589085072231,"taught, low demand"
+MS Computer Science,Statistics,0.544949048047173,"CS 234, CS 248, CS 252A, CS 241, CS 212, CS 252B, CS 108",software,Machine learning and statistics,concept,0.0449438202247191,623,-0.5000052278224539,"taught, low demand"
+MS Computer Science,Operating systems,0.7150772242449561,"CS 202, CS 251, CS 229, CS 208, CS 122A, CS 160",software,Software engineering,concept,0.18298555377207062,623,-0.5320916704728855,well covered
+MS Computer Science,High-performance computing,0.6811578461788794,"CS 202, CS 223, CS 217, CS 211, CS 147",software,Cloud and infrastructure,concept,0.05778491171749599,623,-0.6233729344613834,"taught, low demand"
+MS Computer Science,Compilers and programming languages,0.6432004469144603,"CS 201, CS 223, CS 207, CS 249",software,Software engineering,concept,0.011235955056179775,623,-0.6319644918582805,"taught, low demand"
+MS Computer Science,Robotics simulation,0.8183092170111392,"CS 220, EE 213, EE 267, CS 237, CS 231, ME 230, CS 265A, CS 122A, CS 168, CS 177",software,Robotics and autonomy,concept,0.12038523274478331,623,-0.6979239842663559,well covered
+MS Computer Science,Mathematical optimization,0.7150772242449561,"CS 218, CS 219, CS 248, CS 142, CS 145, MATH 120",software,Machine learning and statistics,concept,0.008025682182985553,623,-0.7070515420619705,"taught, low demand"
+MS Robotics,Debugging,0.0,,robotics,Software engineering,practice,0.5666666666666667,150,0.5666666666666667,practice (demand only)
+MS Robotics,C++,0.0,,robotics,Programming languages,tool,0.52,150,0.52,tool (demand only)
+MS Robotics,Python,0.0,,robotics,Programming languages,tool,0.5,150,0.5,tool (demand only)
+MS Robotics,Embedded systems,0.0815972222222221,"EE 128, ME 133",robotics,Robotics and autonomy,concept,0.38666666666666666,150,0.30506944444444456,critical gap
+MS Robotics,Hardware interfaces,0.0,,robotics,Robotics and autonomy,tool,0.26666666666666666,150,0.26666666666666666,tool (demand only)
+MS Robotics,Safety-critical systems,0.0,,robotics,Robotics and autonomy,concept,0.22,150,0.22,critical gap
+MS Robotics,C,0.0,,robotics,Programming languages,tool,0.21333333333333335,150,0.21333333333333335,tool (demand only)
+MS Robotics,Linux,0.0,,robotics,Cloud and infrastructure,tool,0.2,150,0.2,tool (demand only)
+MS Robotics,Hardware testing and validation,0.0,,robotics,Robotics and autonomy,concept,0.2,150,0.2,critical gap
+MS Robotics,Electrical engineering,0.22536062965340709,"ME 133, EE 230, EE 286C, EE 221, EE 118, EE 135",robotics,Robotics and autonomy,concept,0.42,150,0.1946393703465929,critical gap
+MS Robotics,"Robot sensors (LiDAR, radar, IMU)",0.0,,robotics,Robotics and autonomy,concept,0.15333333333333332,150,0.15333333333333332,critical gap
+MS Robotics,Autonomous vehicles,0.11986400462962943,"EE 267, EE 268, CS 256",robotics,Robotics and autonomy,practice,0.26666666666666666,150,0.14680266203703723,practice (demand only)
+MS Robotics,CI/CD,0.0,,robotics,Cloud and infrastructure,tool,0.14666666666666667,150,0.14666666666666667,tool (demand only)
+MS Robotics,Rust,0.0,,robotics,Programming languages,tool,0.14,150,0.14,tool (demand only)
+MS Robotics,Software testing,0.0,,robotics,Software engineering,practice,0.14,150,0.14,practice (demand only)
+MS Robotics,"Guidance, navigation and control",0.0,,robotics,Robotics and autonomy,concept,0.14,150,0.14,critical gap
+MS Robotics,Version control (Git),0.0,,robotics,Software engineering,tool,0.10666666666666667,150,0.10666666666666667,tool (demand only)
+MS Robotics,System design,0.0815972222222221,"EE 128, CS 255",robotics,Software engineering,concept,0.16,150,0.0784027777777779,critical gap
+MS Robotics,Bash / shell,0.0,,robotics,Programming languages,tool,0.07333333333333333,150,0.07333333333333333,tool (demand only)
+MS Robotics,Frontend development,0.0,,robotics,Software engineering,concept,0.07333333333333333,150,0.07333333333333333,low priority
+MS Robotics,Backend development,0.0,,robotics,Software engineering,concept,0.07333333333333333,150,0.07333333333333333,low priority
+MS Robotics,Concurrency,0.0,,robotics,Software engineering,concept,0.06666666666666667,150,0.06666666666666667,low priority
+MS Robotics,Sensor fusion,0.04166666666666663,EE 247,robotics,Robotics and autonomy,concept,0.10666666666666667,150,0.06500000000000004,critical gap
+MS Robotics,Experimentation and A/B testing,0.0,,robotics,Machine learning and statistics,concept,0.06,150,0.06,low priority
+MS Robotics,Model evaluation,0.0,,robotics,Generative AI and LLMs,concept,0.06,150,0.06,low priority
+MS Robotics,ETL / data pipelines,0.0,,robotics,Data engineering,concept,0.06,150,0.06,low priority
+MS Robotics,Code review,0.0,,robotics,Software engineering,practice,0.06,150,0.06,practice (demand only)
+MS Robotics,Real-time systems,0.0815972222222221,"EE 128, CS 251",robotics,Robotics and autonomy,concept,0.14,150,0.058402777777777914,critical gap
+MS Robotics,APIs,0.0,,robotics,Software engineering,concept,0.05333333333333334,150,0.05333333333333334,low priority
+MS Robotics,Networking,0.04166666666666663,CS 254,robotics,Software engineering,concept,0.09333333333333334,150,0.05166666666666671,low priority
+MS Robotics,SQL,0.0,,robotics,Programming languages,tool,0.04666666666666667,150,0.04666666666666667,tool (demand only)
+MS Robotics,Dashboards,0.0,,robotics,Data analysis and visualization,concept,0.04666666666666667,150,0.04666666666666667,low priority
+MS Robotics,Go,0.0,,robotics,Programming languages,tool,0.04,150,0.04,tool (demand only)
+MS Robotics,C#,0.0,,robotics,Programming languages,tool,0.04,150,0.04,tool (demand only)
+MS Robotics,Agile practices,0.0,,robotics,Software engineering,practice,0.04,150,0.04,practice (demand only)
+MS Robotics,Site reliability engineering,0.0,,robotics,Software engineering,concept,0.04,150,0.04,low priority
+MS Robotics,FPGA and hardware design,0.0,,robotics,Robotics and autonomy,tool,0.04,150,0.04,tool (demand only)
+MS Robotics,PyTorch,0.0,,robotics,ML frameworks and MLOps,tool,0.03333333333333333,150,0.03333333333333333,tool (demand only)
+MS Robotics,Docker and containers,0.0,,robotics,Cloud and infrastructure,tool,0.02666666666666667,150,0.02666666666666667,tool (demand only)
+MS Robotics,Performance optimization,0.04166666666666663,CS 211,robotics,Software engineering,concept,0.06666666666666667,150,0.025000000000000036,low priority
+MS Robotics,Control systems,0.2576372700845151,"ME 121, EE 151, EE 239, ME 220, ME 223, ME 133, EE 106",robotics,Robotics and autonomy,concept,0.28,150,0.022362729915484936,critical gap
+MS Robotics,Java,0.0,,robotics,Programming languages,tool,0.02,150,0.02,tool (demand only)
+MS Robotics,Model serving,0.0,,robotics,ML frameworks and MLOps,tool,0.02,150,0.02,tool (demand only)
+MS Robotics,Databricks and lakehouse,0.0,,robotics,Data engineering,tool,0.02,150,0.02,tool (demand only)
+MS Robotics,Kubernetes,0.0,,robotics,Cloud and infrastructure,tool,0.02,150,0.02,tool (demand only)
+MS Robotics,Robotic manipulation,0.04166666666666663,ME 221,robotics,Robotics and autonomy,concept,0.06,150,0.018333333333333368,low priority
+MS Robotics,JavaScript,0.0,,robotics,Programming languages,tool,0.013333333333333334,150,0.013333333333333334,tool (demand only)
+MS Robotics,MLOps,0.0,,robotics,ML frameworks and MLOps,tool,0.013333333333333334,150,0.013333333333333334,tool (demand only)
+MS Robotics,Spark,0.0,,robotics,Data engineering,tool,0.013333333333333334,150,0.013333333333333334,tool (demand only)
+MS Robotics,PostgreSQL,0.0,,robotics,Databases,tool,0.013333333333333334,150,0.013333333333333334,tool (demand only)
+MS Robotics,AWS,0.0,,robotics,Cloud and infrastructure,tool,0.013333333333333334,150,0.013333333333333334,tool (demand only)
+MS Robotics,Mobile development,0.0,,robotics,Software engineering,concept,0.013333333333333334,150,0.013333333333333334,low priority
+MS Robotics,Compilers and programming languages,0.0,,robotics,Software engineering,concept,0.013333333333333334,150,0.013333333333333334,low priority
+MS Robotics,Data science ethics and privacy,0.0,,robotics,Data analysis and visualization,concept,0.013333333333333334,150,0.013333333333333334,low priority
+MS Robotics,TypeScript,0.0,,robotics,Programming languages,tool,0.006666666666666667,150,0.006666666666666667,tool (demand only)
+MS Robotics,Anomaly detection,0.0,,robotics,Machine learning and statistics,concept,0.006666666666666667,150,0.006666666666666667,low priority
+MS Robotics,Prompt engineering,0.0,,robotics,Generative AI and LLMs,concept,0.006666666666666667,150,0.006666666666666667,low priority
+MS Robotics,TensorFlow,0.0,,robotics,ML frameworks and MLOps,tool,0.006666666666666667,150,0.006666666666666667,tool (demand only)
+MS Robotics,JAX,0.0,,robotics,ML frameworks and MLOps,tool,0.006666666666666667,150,0.006666666666666667,tool (demand only)
+MS Robotics,Kafka and streaming,0.0,,robotics,Data engineering,tool,0.006666666666666667,150,0.006666666666666667,tool (demand only)
+MS Robotics,MySQL,0.0,,robotics,Databases,tool,0.006666666666666667,150,0.006666666666666667,tool (demand only)
+MS Robotics,NoSQL databases,0.0,,robotics,Databases,tool,0.006666666666666667,150,0.006666666666666667,tool (demand only)
+MS Robotics,Redis,0.0,,robotics,Databases,tool,0.006666666666666667,150,0.006666666666666667,tool (demand only)
+MS Robotics,GCP,0.0,,robotics,Cloud and infrastructure,tool,0.006666666666666667,150,0.006666666666666667,tool (demand only)
+MS Robotics,Data visualization,0.0815972222222221,"ME 153, CS 252A",robotics,Data analysis and visualization,concept,0.08666666666666667,150,0.005069444444444571,low priority
+MS Robotics,3D vision and point clouds,0.04166666666666663,EE 247,robotics,Robotics and autonomy,concept,0.04666666666666667,150,0.005000000000000039,low priority
+MS Robotics,Scala,0.0,,robotics,Programming languages,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Kotlin,0.0,,robotics,Programming languages,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,R,0.0,,robotics,Programming languages,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Ruby,0.0,,robotics,Programming languages,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Swift,0.0,,robotics,Programming languages,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Causal inference,0.0,,robotics,Machine learning and statistics,concept,0.0,150,0.0,low priority
+MS Robotics,Recommender systems,0.0,,robotics,Machine learning and statistics,concept,0.0,150,0.0,low priority
+MS Robotics,Feature engineering,0.0,,robotics,Machine learning and statistics,concept,0.0,150,0.0,low priority
+MS Robotics,Generative AI,0.0,,robotics,Generative AI and LLMs,concept,0.0,150,0.0,low priority
+MS Robotics,Retrieval-augmented generation,0.0,,robotics,Generative AI and LLMs,concept,0.0,150,0.0,low priority
+MS Robotics,Embeddings and vector search,0.0,,robotics,Generative AI and LLMs,concept,0.0,150,0.0,low priority
+MS Robotics,LLM frameworks,0.0,,robotics,Generative AI and LLMs,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Diffusion models,0.0,,robotics,Generative AI and LLMs,concept,0.0,150,0.0,low priority
+MS Robotics,scikit-learn,0.0,,robotics,ML frameworks and MLOps,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Hugging Face,0.0,,robotics,ML frameworks and MLOps,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Gradient boosting libraries,0.0,,robotics,ML frameworks and MLOps,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Workflow orchestration,0.0,,robotics,Data engineering,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,dbt,0.0,,robotics,Data engineering,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Data warehousing,0.0,,robotics,Data engineering,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Distributed query engines,0.0,,robotics,Data engineering,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Elasticsearch,0.0,,robotics,Databases,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,ClickHouse,0.0,,robotics,Databases,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Graph databases,0.0,,robotics,Databases,concept,0.0,150,0.0,low priority
+MS Robotics,Azure,0.0,,robotics,Cloud and infrastructure,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Infrastructure as code,0.0,,robotics,Cloud and infrastructure,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Microservices,0.0,,robotics,Software engineering,concept,0.0,150,0.0,low priority
+MS Robotics,BI tools,0.0,,robotics,Data analysis and visualization,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Excel / spreadsheets,0.0,,robotics,Data analysis and visualization,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,Pandas / NumPy,0.0,,robotics,Data analysis and visualization,tool,0.0,150,0.0,tool (demand only)
+MS Robotics,AI agents,0.04166666666666663,CS 258,robotics,Generative AI and LLMs,concept,0.04,150,-0.0016666666666666288,low priority
+MS Robotics,GPU programming (CUDA),0.04166666666666663,CS 217,robotics,ML frameworks and MLOps,tool,0.03333333333333333,150,-0.008333333333333297,tool (demand only)
+MS Robotics,Big data,0.04166666666666663,CS 226,robotics,Data engineering,concept,0.03333333333333333,150,-0.008333333333333297,low priority
+MS Robotics,Fine-tuning and post-training,0.04166666666666663,EE 269,robotics,Generative AI and LLMs,concept,0.02666666666666667,150,-0.014999999999999961,low priority
+MS Robotics,Cloud computing,0.04166666666666663,CS 208,robotics,Cloud and infrastructure,concept,0.02666666666666667,150,-0.014999999999999961,low priority
+MS Robotics,Robot learning,0.04166666666666663,CS 258,robotics,Robotics and autonomy,concept,0.02666666666666667,150,-0.014999999999999961,low priority
+MS Robotics,MATLAB,0.11986400462962943,"ME 118, ME 133, ENGR 160",robotics,Programming languages,tool,0.09333333333333334,150,-0.02653067129629609,tool (demand only)
+MS Robotics,Large language models,0.0815972222222221,"EE 269, CS 256",robotics,Generative AI and LLMs,concept,0.05333333333333334,150,-0.028263888888888762,low priority
+MS Robotics,Operating systems,0.1916806570296422,"CS 229, EE 252, CS 251, CS 208, CS 202",robotics,Software engineering,concept,0.15333333333333332,150,-0.03834732369630889,partially covered
+MS Robotics,Observability,0.11986400462962943,"EE 132, EE 151, EE 235",robotics,Cloud and infrastructure,tool,0.08,150,-0.039864004629629426,tool (demand only)
+MS Robotics,Time series and forecasting,0.04166666666666663,CS 235,robotics,Machine learning and statistics,concept,0.0,150,-0.04166666666666663,low priority
+MS Robotics,Data modeling,0.04166666666666663,CS 225,robotics,Data engineering,concept,0.0,150,-0.04166666666666663,low priority
+MS Robotics,Hadoop ecosystem,0.04166666666666663,CS 226,robotics,Data engineering,tool,0.0,150,-0.04166666666666663,tool (demand only)
+MS Robotics,Multimodal models,0.0815972222222221,"EE 247, EE 269",robotics,Generative AI and LLMs,concept,0.02666666666666667,150,-0.05493055555555543,low priority
+MS Robotics,Distributed systems,0.15653633777006148,"ME 223, CS 256, CS 253, CS 204",robotics,Software engineering,concept,0.1,150,-0.05653633777006148,partially covered
+MS Robotics,Deep learning,0.11986400462962943,"CS 222, CS 228, CS 229",robotics,Machine learning and statistics,concept,0.06,150,-0.05986400462962943,low priority
+MS Robotics,Inference optimization,0.0815972222222221,"EE 241, EE 141",robotics,Generative AI and LLMs,concept,0.02,150,-0.061597222222222095,low priority
+MS Robotics,Distributed training,0.0815972222222221,"CS 217, CS 147",robotics,ML frameworks and MLOps,concept,0.013333333333333334,150,-0.06826388888888876,low priority
+MS Robotics,Relational databases,0.0815972222222221,"CS 236, CS 225",robotics,Databases,concept,0.006666666666666667,150,-0.07493055555555543,low priority
+MS Robotics,Search and ranking,0.0815972222222221,"CS 242, CS 172",robotics,Machine learning and statistics,concept,0.0,150,-0.0815972222222221,low priority
+MS Robotics,Reinforcement learning,0.11986400462962943,"CS 258, EE 244, EE 269",robotics,Machine learning and statistics,concept,0.02666666666666667,150,-0.09319733796296276,low priority
+MS Robotics,Data mining,0.11986400462962943,"CS 171, CS 235, CS 252A",robotics,Machine learning and statistics,concept,0.013333333333333334,150,-0.10653067129629609,low priority
+MS Robotics,Transformers,0.11986400462962943,"CS 222, EE 269, EE 253",robotics,Generative AI and LLMs,concept,0.006666666666666667,150,-0.11319733796296276,low priority
+MS Robotics,Security engineering,0.15653633777006148,"CS 255, CS 254, EE 201, EE 214",robotics,Software engineering,concept,0.04,150,-0.11653633777006148,low priority
+MS Robotics,Computer vision,0.2576372700845151,"CS 228, EE 146, EE 241, EE 243, EE 247, EE 152, EE 106",robotics,Robotics and autonomy,concept,0.14,150,-0.11763727008451508,partially covered
+MS Robotics,Data analysis,0.1916806570296422,"ME 202, ME 118, ME 203, CS 252A, CS 225",robotics,Data analysis and visualization,concept,0.07333333333333333,150,-0.11834732369630888,low priority
+MS Robotics,NLP,0.11986400462962943,"CS 173, CS 205, CS 222",robotics,Generative AI and LLMs,concept,0.0,150,-0.11986400462962943,low priority
+MS Robotics,Linear algebra,0.15653633777006148,"EE 235, EE 238, ME 200, CS 218",robotics,Machine learning and statistics,concept,0.02,150,-0.1365363377700615,low priority
+MS Robotics,Classical ML methods,0.2576372700845151,"CS 171, CS 222, CS 229, CS 235, EE 247, ME 114, EE 240",robotics,Machine learning and statistics,concept,0.12,150,-0.1376372700845151,partially covered
+MS Robotics,High-performance computing,0.15653633777006148,"CS 217, CS 211, CS 202, CS 147",robotics,Cloud and infrastructure,concept,0.006666666666666667,150,-0.14986967110339483,low priority
+MS Robotics,Mathematical optimization,0.22536062965340709,"CS 248, EE 231, ME 232, EE 230, ENGR 160, CS 218",robotics,Machine learning and statistics,concept,0.0,150,-0.22536062965340709,low priority
+MS Robotics,Statistics,0.3182120067269244,"CS 248, EE 236, ME 223, ME 118, ME 201, ME 203, CS 252A, CS 241, EE 240",robotics,Machine learning and statistics,concept,0.02666666666666667,150,-0.29154534006025773,low priority
+MS Robotics,Robotics simulation,1.0,"CS 265A, ME 224, EE 267, EE 132, EE 144, EE 151, ME 230, CS 237, EE 249, EE 213, CS 220, CS 168, EE 105, EE 106",robotics,Robotics and autonomy,concept,0.32,150,-0.6799999999999999,well covered
+MS Robotics,Mechatronics and actuators,1.0,"ME 225, ME 120, ME 133, ME 270, EE 105, EE 106",robotics,Robotics and autonomy,concept,0.31333333333333335,150,-0.6866666666666666,well covered
+MS Robotics,Machine learning,1.0,"CS 224, CS 171, CS 228, CS 229, CS 248, EE 236, EE 247, EE 268, ME 233, ME 203",robotics,Machine learning and statistics,concept,0.17333333333333334,150,-0.8266666666666667,well covered
+MS Robotics,Perception,1.0,"CS 265B, CS 205, CS 228, EE 267, CS 135",robotics,Robotics and autonomy,concept,0.14,150,-0.86,well covered
+MS Robotics,State estimation,1.0,"CS 265A, EE 236, ME 220",robotics,Robotics and autonomy,concept,0.12666666666666668,150,-0.8733333333333333,well covered
+MS Robotics,Motion planning,1.0,"CS 265A, EE 144, ME 145",robotics,Robotics and autonomy,concept,0.1,150,-0.9,well covered
+MS Robotics,Kinematics and dynamics,1.0,"CS 265A, ME 224, EE 144, ME 145, ME 221, ME 130",robotics,Robotics and autonomy,concept,0.08,150,-0.92,"taught, low demand"
+MS Robotics,SLAM and localization,1.0,"CS 265B, EE 144",robotics,Robotics and autonomy,concept,0.07333333333333333,150,-0.9266666666666666,"taught, low demand"
+MS Robotics,ROS,1.0,"CS 265A, EE 106",robotics,Robotics and autonomy,tool,0.05333333333333334,150,-0.9466666666666667,tool (demand only)
+MS Robotics,Probability and Bayesian methods,1.0,"CS 224, CS 228, CS 258, CS 227, EE 215, EE 150",robotics,Machine learning and statistics,concept,0.04,150,-0.96,"taught, low demand"
