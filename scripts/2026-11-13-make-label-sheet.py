@@ -1,8 +1,8 @@
 """Create the hand-labeling workbook used to measure extraction precision and recall.
 
-Samples 30 analyzed postings (10 per role family, fixed seed) and writes
+Samples 12 analyzed postings (4 per role family, fixed seed) and writes
 data/labels/2026-11-13-label-sheet.xlsx with three sheets:
-  precision  one row per extracted skill: mark is_correct Y or N
+  precision  one row per extracted skill, prefilled Y: change wrong matches to N
   recall     one row per posting: list taxonomy skills the extractor MISSED
   taxonomy   reference list of every skill name and its category
 """
@@ -23,7 +23,7 @@ from skillgap.io import load_postings
 from skillgap.taxonomy import SKILLS
 
 OUT = Path(__file__).resolve().parents[1] / "data/labels/2026-11-13-label-sheet.xlsx"
-SEED, PER_FAMILY = 13, 10
+SEED, PER_FAMILY = 13, 4
 
 
 def main() -> None:
@@ -38,7 +38,7 @@ def main() -> None:
 
     ws = wb.active
     ws.title = "precision"
-    ws.append(["posting_no", "history_id", "role_family", "title", "skill", "matched_text", "context", "is_correct (Y/N)"])
+    ws.append(["posting_no", "history_id", "role_family", "title", "skill", "matched_text", "context", "is_correct (Y/N, prefilled Y)"])
     for i, r in sample.iterrows():
         seen = set()
         for mt in m.find(r.description):
@@ -46,7 +46,7 @@ def main() -> None:
                 continue
             seen.add(mt.skill)
             ctx = r.description[max(0, mt.start - 90): mt.end + 90]
-            ws.append([i + 1, r.history_id, r.role_family, r.title, mt.skill, mt.text, f"...{ctx}...", ""])
+            ws.append([i + 1, r.history_id, r.role_family, r.title, mt.skill, mt.text, f"...{ctx}...", "Y"])
     dv = DataValidation(type="list", formula1='"Y,N"', allow_blank=True)
     ws.add_data_validation(dv)
     dv.add(f"H2:H{ws.max_row}")

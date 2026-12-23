@@ -76,3 +76,17 @@ def test_clean_postings_columns():
     out = clean_postings(df, max_share=1.0)
     assert list(out.excluded) == ["", "non_engineering", "too_short"]
     assert {"level", "capped"} <= set(out.columns)
+
+
+@pytest.mark.parametrize("title,family,role", [
+    ("Senior Perception Engineer", "robotics", "Perception / computer vision"),
+    ("Embedded Software Engineer - Access Control", "robotics", "Embedded / firmware"),
+    ("GNC Engineer", "robotics", "Controls / GNC"),
+    ("Staff Data Engineer, Payments", "data_science", "Data engineer"),
+    ("Applied AI Engineer, Agents", "data_science", "AI / LLM engineer"),
+    ("Senior Software Engineer - Backend", "software", "Backend engineer"),
+    ("Site Reliability Engineer", "software", "Infrastructure / SRE"),
+])
+def test_job_role(title, family, role):
+    from skillgap.clean import job_role
+    assert job_role(title, family) == role

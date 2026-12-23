@@ -144,3 +144,17 @@ def skill_frequencies(texts: list[str], matcher: SkillMatcher | None = None) -> 
     for t in texts:
         c.update(matcher.skills_in(t))
     return c
+
+
+def surface_form_counts(texts: list[str], matcher: SkillMatcher | None = None):
+    """Which surface form actually fired for each skill, counted once per posting.
+
+    Audits the taxonomy: a skill driven mostly by one vague alias deserves a second look.
+    """
+    import pandas as pd
+
+    matcher = matcher or SkillMatcher()
+    c: Counter = Counter()
+    for t in texts:
+        c.update({(m.skill, m.text.lower()) for m in matcher.find(t)})
+    return pd.DataFrame([{"skill": k[0], "surface_form": k[1], "postings": v} for k, v in c.most_common()])

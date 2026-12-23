@@ -42,7 +42,7 @@ NON_ENGINEERING_ROLE = re.compile(
 # ("Data Scientist, Finance" is kept, "Finance & Strategy Lead" is not).
 NON_ENGINEERING_DOMAIN = re.compile(
     r"sales|customer|enablement|finance|financial|accounting|brand|marketing|legal|policy|"
-    r"communications|business development|community|partnerships?", re.I)
+    r"communications|business development|community|partnerships?|operations|specialist|technician", re.I)
 ENGINEERING_ROLE = re.compile(r"engineer|scientist|developer|programmer|analyst|researcher|"
                               r"\bml\b|\bsre\b|devops", re.I)
 STUDENT = re.compile(r"\bstudent\b|\bintern(ship)?\b|co-?op\b|apprentice|fellow(ship)?\b|"
@@ -62,6 +62,43 @@ def seniority(title: str) -> str:
         if pat.search(title):
             return level
     return "mid"
+
+
+# Job roles within each family (first match wins). Mirrors the per-role view of the original project.
+ROLES: dict[str, list[tuple[str, re.Pattern]]] = {
+    "data_science": [
+        ("AI / LLM engineer", re.compile(r"\bllm|\bgenai|generative|\bai engineer|applied ai|ai/ml engineer|agent", re.I)),
+        ("Research scientist", re.compile(r"research (scientist|engineer)|scientist, research", re.I)),
+        ("ML engineer", re.compile(r"machine learning|\bml\b|deep learning", re.I)),
+        ("Data engineer", re.compile(r"data engineer|analytics engineer|data platform|data infra", re.I)),
+        ("Data analyst", re.compile(r"analyst|analytics", re.I)),
+        ("Data scientist", re.compile(r"data scien|scientist|quantitative", re.I)),
+        ("AI platform engineer", re.compile(r".", re.I)),
+    ],
+    "software": [
+        ("Security engineer", re.compile(r"security|offensive|detection", re.I)),
+        ("Infrastructure / SRE", re.compile(r"infrastructure|platform|reliability|\bsre\b|devops|cloud|systems engineer|"
+                                            r"kernel|networking|storage|compute", re.I)),
+        ("Full-stack / frontend", re.compile(r"full[ -]?stack|front[ -]?end|web|mobile|ios|android|product engineer", re.I)),
+        ("Backend engineer", re.compile(r"back[ -]?end|distributed|api|payments|billing", re.I)),
+        ("Software engineer (general)", re.compile(r".", re.I)),
+    ],
+    "robotics": [
+        ("Embedded / firmware", re.compile(r"embedded|firmware|hardware|electrical|fpga|avionics", re.I)),
+        ("Perception / computer vision", re.compile(r"perception|vision|\bcv\b|camera|lidar|sensor", re.I)),
+        ("Controls / GNC", re.compile(r"controls\b|control (systems|engineer)|motion control|\bgnc\b|guidance|"
+                                      r"navigation|flight software|dynamics", re.I)),
+        ("Autonomy / planning", re.compile(r"autonom|planning|behavior|prediction|localization|slam|mapping", re.I)),
+        ("Robotics software (general)", re.compile(r".", re.I)),
+    ],
+}
+
+
+def job_role(title: str, family: str) -> str:
+    for role, pat in ROLES.get(family, []):
+        if pat.search(title):
+            return role
+    return "Other"
 
 
 def exclusion_reason(title: str) -> str | None:
@@ -139,6 +176,7 @@ def clean_postings(df: pd.DataFrame, max_share: float = 0.10) -> pd.DataFrame:
     out["description_full"] = out["description"]
     out["description"] = strip_company_boilerplate(out)
     out["level"] = out["title"].map(seniority)
+    out["role"] = [job_role(t, f) for t, f in zip(out["title"], out["role_family"])]
     out["excluded"] = out["title"].map(exclusion_reason).fillna("")
     out.loc[(out["excluded"] == "") & (out["description"].str.len() < 300), "excluded"] = "too_short"
     kept = out["excluded"] == ""

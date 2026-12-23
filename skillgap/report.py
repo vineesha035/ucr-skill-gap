@@ -7,6 +7,7 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
+import matplotlib.dates  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 import pandas as pd  # noqa: E402
 
@@ -103,6 +104,65 @@ def readiness_bars(ready_all: pd.DataFrame, ready_early: pd.DataFrame, path: Pat
     plt.close(fig)
 
 
+def readiness_role_bars(ready_role: pd.DataFrame, path: Path) -> None:
+    progs = [p for p in SHORT if p in set(ready_role.program)]
+    fig, axes = plt.subplots(1, len(progs), figsize=(15, 4.2))
+    for ax, prog in zip(axes, progs):
+        g = ready_role[ready_role.program == prog].sort_values("readiness")
+        bars = ax.barh(g.role, g.readiness, color=BLUE, height=0.6)
+        ax.bar_label(bars, labels=[f"{v:.0%}  (n={n})" for v, n in zip(g.readiness, g.n_postings)],
+                     padding=3, fontsize=8, color=INK2)
+        ax.set_xlim(0, 1)
+        _pct(ax)
+        ax.grid(axis="y", visible=False)
+        ax.set_title(SHORT[prog], loc="left")
+    fig.suptitle("Readiness by job role", x=0.01, ha="left", fontweight="bold")
+    fig.tight_layout()
+    fig.savefig(path, dpi=160)
+    plt.close(fig)
+
+
+def role_mix(postings: pd.DataFrame, path: Path) -> None:
+    fams = ["data_science", "software", "robotics"]
+    fig, axes = plt.subplots(1, 3, figsize=(15, 3.8))
+    for ax, fam in zip(axes, fams):
+        c = postings[postings.role_family == fam].role.value_counts().iloc[::-1]
+        bars = ax.barh(c.index, c.values, color=BLUE, height=0.6)
+        ax.bar_label(bars, labels=[f"{v:,}" for v in c.values], padding=3, fontsize=8, color=INK2)
+        ax.set_xlim(0, c.max() * 1.2)
+        ax.grid(axis="y", visible=False)
+        ax.set_title(f"{FAMILY[fam]} ({c.sum():,} postings)", loc="left")
+    fig.suptitle("Analyzed postings by job role", x=0.01, ha="left", fontweight="bold")
+    fig.tight_layout()
+    fig.savefig(path, dpi=160)
+    plt.close(fig)
+
+
+def trend_lines(over_time: pd.DataFrame, path: Path, k: int = 5) -> None:
+    """Demand for each family's top-k concept skills on every collection date."""
+    fams = ["data_science", "software", "robotics"]
+    colors = [BLUE, ORANGE, AQUA, "#9b59c9", "#c7a20a"]
+    fig, axes = plt.subplots(1, 3, figsize=(15, 5.2), sharey=True)
+    ot = over_time.assign(date=pd.to_datetime(over_time.date))
+    for ax, fam in zip(axes, fams):
+        g = ot[(ot.role_family == fam) & (ot.kind == "concept")]
+        top = g[g.date == g.date.max()].nlargest(k, "demand").skill.tolist()
+        for skill, color in zip(top, colors):
+            sg = g[g.skill == skill].sort_values("date")
+            ax.plot(sg.date, sg.demand, color=color, linewidth=2, marker="o", markersize=5,
+                    markeredgecolor=SURFACE, label=skill)
+        ax.set_title(f"{FAMILY[fam]} postings", loc="left")
+        _pct(ax, "y")
+        ax.legend(fontsize=8, loc="upper center", bbox_to_anchor=(0.5, -0.2), ncol=2)
+        ax.tick_params(axis="x", labelrotation=30, labelsize=8)
+        ax.xaxis.set_major_locator(matplotlib.dates.AutoDateLocator(maxticks=6))
+    axes[0].set_ylim(0, 1)
+    fig.suptitle("Demand for top concept skills on each collection date", x=0.01, ha="left", fontweight="bold")
+    fig.tight_layout()
+    fig.savefig(path, dpi=160)
+    plt.close(fig)
+
+
 def demand_only_bars(scores: pd.DataFrame, path: Path, n: int = 12) -> None:
     fams = ["data_science", "software", "robotics"]
     fig, axes = plt.subplots(1, 3, figsize=(15, 0.36 * n + 1.6))
@@ -179,7 +239,8 @@ def _table(df: pd.DataFrame) -> str:
 
 
 def write_markdown(path: Path, scores_all: pd.DataFrame, scores_early: pd.DataFrame, ready_all: pd.DataFrame,
-                   ready_early: pd.DataFrame, meta: dict) -> None:
+                   ready_early: pd.DataFrame, meta: dict, ready_role: pd.DataFrame | None = None,
+                   trends: pd.DataFrame | None = None) -> None:
     out = [f"# Skill gap report ({meta['as_of']})", "",
            f"Postings analyzed: **{meta['n_analyzed']:,}** open company-board postings "
            f"({meta['n_ds']:,} data science, {meta['n_sw']:,} software, {meta['n_rob']:,} robotics) "
@@ -205,6 +266,24 @@ def write_markdown(path: Path, scores_all: pd.DataFrame, scores_early: pd.DataFr
                 "Exposure": g.exposure.map("{:.0%}".format), "Covering courses": g.courses.replace("", "none")})), ""]
         wc = scores_all[(scores_all.program == prog) & (scores_all.quadrant == "well covered")].skill
         out += [f"Well covered: {', '.join(wc) or 'none'}.", ""]
+    if ready_role is not None and len(ready_role):
+        out += ["## Readiness by job role", "", "![roles](figures/readiness_by_role.png)", "",
+                "![role mix](figures/roles.png)", "",
+                _table(pd.DataFrame({"Program": ready_role.program.map(SHORT), "Role": ready_role.role,
+                                     "Postings": ready_role.n_postings,
+                                     "Readiness": ready_role.readiness.map("{:.0%}".format)})), ""]
+    if trends is not None and len(trends):
+        span = int(trends.span_days.iloc[0])
+        out += ["## Trends", "", "![trends](figures/trends.png)", "",
+                f"History covers {meta['collection_dates']} collection dates over {span} days "
+                f"({meta['history_postings']:,} cleaned postings ever seen). "
+                + ("Emerging and declining flags need at least 14 days of history, so none are reported yet."
+                   if span < 14 else "Skills with demand up or down at least 25% since the first date:"), ""]
+        if span >= 14:
+            mv = trends[trends.trend.isin(["emerging", "declining"])].head(12)
+            out += [_table(pd.DataFrame({"Family": mv.role_family.map(FAMILY), "Skill": mv.skill,
+                                         "First": mv.demand_first.map("{:.0%}".format),
+                                         "Latest": mv.demand_last.map("{:.0%}".format), "Trend": mv.trend})), ""]
     out += ["## Tools and practices in demand", "", "![tools](figures/tools_demand.png)", "",
             "## Skill categories by role family", "", "![categories](figures/category_heatmap.png)", "",
             "## Collection over time", "", "![time](figures/postings_over_time.png)", "",

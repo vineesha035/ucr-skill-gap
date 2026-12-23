@@ -52,3 +52,14 @@ def test_demand_share_and_early_career_filter():
     early = gap.demand(postings, early_career=True).set_index("skill").demand
     assert all_lv["Embedded systems"] == 0.75
     assert early["Embedded systems"] == 0.5
+
+
+def test_trend_flags_need_enough_history():
+    ot = pd.DataFrame({"date": ["2026-01-01", "2026-01-20"] * 2, "role_family": "robotics",
+                       "skill": ["ROS", "ROS", "SLAM and localization", "SLAM and localization"],
+                       "kind": "tool", "demand": [0.10, 0.20, 0.30, 0.10], "n_postings": 50})
+    t = gap.trend_table(ot).set_index("skill")
+    assert t.loc["ROS", "trend"] == "emerging"
+    assert t.loc["SLAM and localization", "trend"] == "declining"
+    short = gap.trend_table(ot.assign(date=ot.date.replace("2026-01-20", "2026-01-05")))
+    assert set(short.trend) == {"insufficient history"}

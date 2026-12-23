@@ -80,14 +80,14 @@ def exposure(cur: pd.DataFrame) -> pd.DataFrame:
 def demand(postings: pd.DataFrame, early_career: bool = False) -> pd.DataFrame:
     """family x skill table of the share of postings that mention the skill."""
     df = postings[postings.level.isin(EARLY_CAREER)] if early_career else postings
-    rows = []
+    rows: list[dict] = []
     for fam, g in df.groupby("role_family"):
         n = len(g)
         for s in SKILLS:
             rows.append({"role_family": fam, "skill": s.name, "category": s.category,
                          "kind": kind(s),
                          "demand": g.skills.map(lambda x: s.name in x).sum() / n, "n_postings": n})
-    return pd.DataFrame(rows)
+    return pd.DataFrame(rows, columns=["role_family", "skill", "category", "kind", "demand", "n_postings"])
 
 
 def quadrant(row, cfg: GapConfig) -> str:
@@ -123,3 +123,94 @@ def readiness(scores: pd.DataFrame, top_n: int = 20) -> pd.DataFrame:
         rows.append({"program": prog, "readiness": (top.demand * top.exposure).sum() / top.demand.sum(),
                      "top_skills_considered": top_n})
     return pd.DataFrame(rows)
+
+
+def category_rollup(scores: pd.DataFrame) -> pd.DataFrame:
+    """Per program and skill category: mean demand, mean exposure, count of critical gaps."""
+    c = scores[scores.kind == "concept"]
+    g = c.groupby(["program", "category"]).agg(
+        skills=("skill", "count"), avg_demand=("demand", "mean"), avg_exposure=("exposure", "mean"),
+        critical_gaps=("quadrant", lambda q: int((q == "critical gap").sum())),
+        taught_low_demand=("quadrant", lambda q: int((q == "taught, low demand").sum())),
+    ).reset_index()
+    g["avg_gap"] = g.avg_demand - g.avg_exposure
+    return g.sort_values(["program", "avg_gap"], ascending=[True, False]).reset_index(drop=True)
+
+
+def role_demand(postings: pd.DataFrame) -> pd.DataFrame:
+    """Share of each job role's postings that mention each skill."""
+    rows = []
+    for (fam, role), g in postings.groupby(["role_family", "role"]):
+        for s in SKILLS:
+            rows.append({"role_family": fam, "role": role, "skill": s.name, "kind": kind(s),
+                         "demand": g.skills.map(lambda x: s.name in x).mean(), "n_postings": len(g)})
+    return pd.DataFrame(rows)
+
+
+def role_gaps(postings: pd.DataFrame, scores: pd.DataFrame, top_k: int = 5) -> pd.DataFrame:
+    """For each role, the top_k concept skills its postings want most beyond what its program teaches."""
+    rd = role_demand(postings)
+    rd = rd[rd.kind == "concept"]
+    exp = scores[["program", "role_family", "skill", "exposure", "courses"]]
+    m = rd.merge(exp, on=["role_family", "skill"])
+    m["role_gap"] = m.demand - m.exposure
+    m = m[(m.role_gap > 0) & (m.demand >= 0.10)]
+    return (m.sort_values(["role_family", "role", "role_gap"], ascending=[True, True, False])
+            .groupby(["role_family", "role"]).head(top_k).reset_index(drop=True))
+
+
+def readiness_by_role(postings: pd.DataFrame, scores: pd.DataFrame, top_n: int = 20) -> pd.DataFrame:
+    """Readiness index computed separately for each job role within its program."""
+    rd = role_demand(postings)
+    rd = rd[rd.kind == "concept"]
+    exp = scores[["program", "role_family", "skill", "exposure"]]
+    m = rd.merge(exp, on=["role_family", "skill"])
+    rows = []
+    for (prog, role), g in m.groupby(["program", "role"]):
+        top = g.nlargest(top_n, "demand")
+        if top.demand.sum() == 0:
+            continue
+        rows.append({"program": prog, "role": role, "n_postings": int(g.n_postings.iloc[0]),
+                     "readiness": (top.demand * top.exposure).sum() / top.demand.sum()})
+    return pd.DataFrame(rows).sort_values(["program", "readiness"]).reset_index(drop=True)
+
+
+def demand_over_time(postings: pd.DataFrame, dates: list[str]) -> pd.DataFrame:
+    """Skill demand among postings open on each collection date.
+
+    A posting counts as open on date d if first_seen <= d <= last_seen.
+    """
+    rows = []
+    for d in sorted(dates):
+        open_d = postings[(postings.first_seen <= d) & (postings.last_seen >= d)]
+        for fam, g in open_d.groupby("role_family"):
+            for s in SKILLS:
+                rows.append({"date": d, "role_family": fam, "skill": s.name, "kind": kind(s),
+                             "demand": g.skills.map(lambda x: s.name in x).mean(), "n_postings": len(g)})
+    return pd.DataFrame(rows)
+
+
+def trend_table(over_time: pd.DataFrame, min_days: int = 14, min_demand: float = 0.05,
+                emerging: float = 0.25) -> pd.DataFrame:
+    """First vs latest collection date per family and skill, with emerging / declining flags.
+
+    Flags are only set once the history spans at least min_days, so a few days of noise
+    are never reported as a trend.
+    """
+    if over_time.empty:
+        return over_time
+    first, last = over_time.date.min(), over_time.date.max()
+    span = (pd.Timestamp(last) - pd.Timestamp(first)).days
+    a = over_time[over_time.date == first].set_index(["role_family", "skill"]).demand.rename("demand_first")
+    b = over_time[over_time.date == last].set_index(["role_family", "skill"]).demand.rename("demand_last")
+    t = pd.concat([a, b], axis=1).fillna(0).reset_index()
+    t["change"] = t.demand_last - t.demand_first
+    t["growth"] = t.change / t.demand_first.where(t.demand_first > 0)
+    enough = span >= min_days
+    t["trend"] = "insufficient history"
+    if enough:
+        t["trend"] = "stable"
+        t.loc[(t.growth >= emerging) & (t.demand_last >= min_demand), "trend"] = "emerging"
+        t.loc[(t.growth <= -emerging) & (t.demand_first >= min_demand), "trend"] = "declining"
+    t["first_date"], t["last_date"], t["span_days"] = first, last, span
+    return t.sort_values("change", ascending=False).reset_index(drop=True)
