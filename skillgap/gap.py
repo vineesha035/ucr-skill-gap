@@ -190,27 +190,60 @@ def demand_over_time(postings: pd.DataFrame, dates: list[str]) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def trend_table(over_time: pd.DataFrame, min_days: int = 14, min_demand: float = 0.05,
-                emerging: float = 0.25) -> pd.DataFrame:
+def _two_proportion_p(p1: float, n1: int, p2: float, n2: int) -> float:
+    """Two-sided p-value of a two-proportion z-test (pooled)."""
+    import math
+    if n1 == 0 or n2 == 0:
+        return 1.0
+    pooled = (p1 * n1 + p2 * n2) / (n1 + n2)
+    se = math.sqrt(pooled * (1 - pooled) * (1 / n1 + 1 / n2))
+    if se == 0:
+        return 1.0
+    z = (p2 - p1) / se
+    return math.erfc(abs(z) / math.sqrt(2))
+
+
+def _benjamini_hochberg(p: pd.Series) -> pd.Series:
+    """False-discovery-rate adjusted p-values (q-values)."""
+    n = len(p)
+    order = p.sort_values().index
+    ranked = p.loc[order] * n / pd.Series(range(1, n + 1), index=order)
+    q = ranked[::-1].cummin()[::-1].clip(upper=1.0)
+    return q.reindex(p.index)
+
+
+def trend_table(over_time: pd.DataFrame, min_days: int = 14, min_change: float = 0.03,
+                alpha: float = 0.05) -> pd.DataFrame:
     """First vs latest collection date per family and skill, with emerging / declining flags.
 
-    Flags are only set once the history spans at least min_days, so a few days of noise
-    are never reported as a trend.
+    A skill is flagged only when all three hold:
+      * the history spans at least min_days
+      * demand moved by at least min_change (3 percentage points by default)
+      * the move is statistically significant: two-proportion z-test, with Benjamini-Hochberg
+      correction across every skill and family tested (q < alpha), because testing ~400
+      combinations at p < 0.05 would produce ~20 "trends" from chance alone
+    This keeps small samples (robotics has ~300 postings) and low bases (5% -> 7%) from being
+    reported as trends.
     """
     if over_time.empty:
         return over_time
     first, last = over_time.date.min(), over_time.date.max()
     span = (pd.Timestamp(last) - pd.Timestamp(first)).days
-    a = over_time[over_time.date == first].set_index(["role_family", "skill"]).demand.rename("demand_first")
-    b = over_time[over_time.date == last].set_index(["role_family", "skill"]).demand.rename("demand_last")
-    t = pd.concat([a, b], axis=1).fillna(0).reset_index()
+    key = ["role_family", "skill"]
+    a = over_time[over_time.date == first].set_index(key)[["demand", "n_postings"]].add_suffix("_first")
+    b = over_time[over_time.date == last].set_index(key)[["demand", "n_postings"]].add_suffix("_last")
+    t = a.join(b, how="outer").fillna(0).reset_index().rename(
+        columns={"n_postings_first": "n_first", "n_postings_last": "n_last"})
     t["change"] = t.demand_last - t.demand_first
     t["growth"] = t.change / t.demand_first.where(t.demand_first > 0)
-    enough = span >= min_days
+    t["p_value"] = [_two_proportion_p(r.demand_first, int(r.n_first), r.demand_last, int(r.n_last))
+                    for r in t.itertuples()]
+    t["q_value"] = _benjamini_hochberg(t.p_value)
     t["trend"] = "insufficient history"
-    if enough:
+    if span >= min_days:
+        sig = (t.q_value < alpha) & (t.change.abs() >= min_change)
         t["trend"] = "stable"
-        t.loc[(t.growth >= emerging) & (t.demand_last >= min_demand), "trend"] = "emerging"
-        t.loc[(t.growth <= -emerging) & (t.demand_first >= min_demand), "trend"] = "declining"
+        t.loc[sig & (t.change > 0), "trend"] = "emerging"
+        t.loc[sig & (t.change < 0), "trend"] = "declining"
     t["first_date"], t["last_date"], t["span_days"] = first, last, span
     return t.sort_values("change", ascending=False).reset_index(drop=True)

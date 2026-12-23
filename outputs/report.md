@@ -144,22 +144,8 @@ Well covered: Robotics simulation, Mechatronics and actuators, Perception, Machi
 
 ![trends](figures/trends.png)
 
-History covers 40 collection dates over 46 days (3,767 cleaned postings ever seen). Skills with demand up or down at least 25% since the first date:
-
-| Family | Skill | First | Latest | Trend |
-|---|---|---|---|---|
-| Robotics | Hardware interfaces | 17% | 22% | emerging |
-| Robotics | Frontend development | 5% | 7% | emerging |
-| Robotics | Concurrency | 5% | 7% | emerging |
-| Data science | Probability and Bayesian methods | 4% | 6% | emerging |
-| Data science | Linux | 5% | 4% | declining |
-| Software | Ruby | 5% | 4% | declining |
-| Data science | Transformers | 6% | 4% | declining |
-| Data science | Data visualization | 6% | 4% | declining |
-| Robotics | PyTorch | 8% | 6% | declining |
-| Data science | Databricks and lakehouse | 8% | 6% | declining |
-| Data science | Infrastructure as code | 8% | 5% | declining |
-| Robotics | Multimodal models | 8% | 5% | declining |
+History covers 40 collection dates over 46 days (3,767 cleaned postings ever seen).
+**No skill's demand changed significantly.** Each of the 411 skill and role family pairs was tested with a two-proportion z-test, Benjamini-Hochberg corrected, and required to move at least 3 points. The largest raw moves were robotics Perception (34% to 24%, q = 1.00), robotics Autonomous vehicles (45% to 36%, q = 1.00), robotics Robotics simulation (44% to 36%, q = 1.00), all within noise.
 
 ## Tools and practices in demand
 

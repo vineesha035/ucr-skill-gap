@@ -20,5 +20,8 @@ build-backend = "setuptools.build_meta"
 [tool.setuptools.packages.find]
 include = ["skillgap*"]
 
+[tool.setuptools.package-data]
+skillgap = ["static/*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -218,8 +218,8 @@ Hardware interfaces,uart,34
 High-performance computing,high-performance computing,33
 Distributed training,ray,33
 Distributed systems,fault tolerance,33
-Embeddings and vector search,embeddings,33
 Recommender systems,recommendation systems,33
+Embeddings and vector search,embeddings,33
 dbt,dbt,33
 Large language models,foundation model,32
 Mobile development,react native,32
@@ -297,8 +297,8 @@ Backend development,fastapi,22
 Embedded systems,microcontroller,22
 Databricks and lakehouse,lakehouse,21
 Retrieval-augmented generation,retrieval-augmented generation,21
-Hadoop ecosystem,hive,21
 Distributed query engines,trino,21
+Hadoop ecosystem,hive,21
 Networking,tcp,21
 Recommender systems,recommender systems,21
 Model serving,tensorrt,21
@@ -363,8 +363,8 @@ Kinematics and dynamics,kinematics,15
 Robot learning,imitation learning,15
 Relational databases,query optimization,14
 scikit-learn,scikit-learn,14
-Inference optimization,vllm,14
 Embeddings and vector search,vector search,14
+Inference optimization,vllm,14
 Site reliability engineering,slo,14
 Compilers and programming languages,compiler,14
 State estimation,particle filters,14
@@ -407,14 +407,14 @@ Software testing,unit tests,11
 Software testing,pytest,11
 Mathematical optimization,numerical optimization,11
 Mathematical optimization,convex optimization,11
-Mobile development,mobile apps,10
 ETL / data pipelines,elt,10
+Mobile development,mobile apps,10
 Distributed training,fsdp,10
 Relational databases,database internals,10
 AWS,amazon web services,10
 Motion planning,planning algorithms,10
-GPU programming (CUDA),gpu kernels,10
 Search and ranking,ranking systems,10
+GPU programming (CUDA),gpu kernels,10
 Machine learning,machine-learning,10
 Multimodal models,vision-language models,10
 CI/CD,continuous deployment,10
@@ -475,16 +475,16 @@ BI tools,metabase,7
 Software testing,integration tests,7
 Compilers and programming languages,static analysis,7
 Experimentation and A/B testing,experiment design,7
-AWS,lambda,7
 Observability,logging and monitoring,7
+AWS,lambda,7
 Hardware testing and validation,hardware testing,7
 Deep learning,deep neural,7
 Robot learning,learning from demonstration,7
 Robot learning,vision-language-action,7
 Safety-critical systems,do-178,7
-Computer vision,semantic segmentation,7
 3D vision and point clouds,3d reconstruction,7
 Computer vision,object tracking,7
+Computer vision,semantic segmentation,7
 Distributed systems,fault tolerant,7
 High-performance computing,parallel programming,7
 Distributed training,multi-node training,6
@@ -565,8 +565,8 @@ State estimation,ekf,4
 3D vision and point clouds,point clouds,4
 Hardware testing and validation,test and validation,4
 Classical ML methods,unsupervised learning,4
-3D vision and point clouds,camera calibration,4
 "Robot sensors (LiDAR, radar, IMU)",imus,4
+3D vision and point clouds,camera calibration,4
 Probability and Bayesian methods,markov,4
 Robot learning,robot learning,4
 Distributed query engines,duckdb,4
@@ -639,8 +639,8 @@ Pandas / NumPy,polars,2
 C,c programming,2
 Hardware testing and validation,software in-the-loop,2
 Robotics simulation,carla,2
-Data visualization,seaborn,2
 Data visualization,matplotlib,2
+Data visualization,seaborn,2
 "Guidance, navigation and control",gn&c,2
 Elasticsearch,lucene,2
 Kinematics and dynamics,multibody dynamics,2
@@ -687,8 +687,8 @@ Classical ML methods,svm,1
 State estimation,extended kalman,1
 SLAM and localization,localization algorithms,1
 Elasticsearch,solr,1
-Model serving,torchserve,1
 Data mining,data-mining,1
+Model serving,torchserve,1
 Debugging,root-cause-analysis,1
 Model evaluation,model/evaluation,1
 Data modeling,data modelling,1
@@ -711,8 +711,8 @@ Site reliability engineering,incident-management,1
 Diffusion models,diffusion model,1
 ETL / data pipelines,data-pipelines,1
 Deep learning,neural-network,1
-Robotic manipulation,dexterous manipulation,1
 Robot learning,behavior cloning,1
+Robotic manipulation,dexterous manipulation,1
 Control systems,model predictive control,1
 Embeddings and vector search,weaviate,1
 Model serving,triton inference,1

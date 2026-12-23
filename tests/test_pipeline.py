@@ -61,7 +61,8 @@ def test_end_to_end(tmp_path: Path):
     assert meta["n_analyzed"] == 33                       # 36 postings, 3 closed before the latest date
     assert meta["collection_dates"] == 2
     for f in ["report.md", "gap_scores_all_levels.csv", "readiness_by_role.csv", "category_rollup.csv",
-              "skill_trends.csv", "surface_form_audit.csv", "summary.json", "curriculum_annotated.csv"]:
+              "skill_trends.csv", "surface_form_audit.csv", "summary.json", "curriculum_annotated.csv",
+              "site/index.html"]:
         assert (out / f).exists(), f
     assert len(list((out / "figures").glob("*.png"))) == 11
     scores = pd.read_csv(out / "gap_scores_all_levels.csv")

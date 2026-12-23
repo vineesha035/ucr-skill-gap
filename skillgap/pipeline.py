@@ -7,12 +7,14 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import gap, report
+from . import gap, report, site
 from .clean import clean_postings
 from .extract import SkillMatcher, discover_terms, surface_form_counts
 from .io import CURRICULUM, HISTORY, ROOT, load_curriculum, load_postings, raw_dir
 
 OUTPUTS = ROOT / "outputs"
+# Extraction accuracy from the reviewed labeling sample (data/labels/2026-11-13-label-sheet.xlsx).
+ACCURACY = {"precision": 0.915, "recall": 0.942, "n": 141}
 
 
 def run(out_dir: Path = OUTPUTS, cfg: gap.GapConfig = gap.GapConfig(), max_share: float = 0.10,
@@ -49,7 +51,8 @@ def run(out_dir: Path = OUTPUTS, cfg: gap.GapConfig = gap.GapConfig(), max_share
     ready_all.merge(ready_early, on="program", suffixes=("_all", "_entry_mid")).to_csv(
         out_dir / "readiness.csv", index=False)
     ready_role.to_csv(out_dir / "readiness_by_role.csv", index=False)
-    gap.role_gaps(analyzed, scores_all).to_csv(out_dir / "role_gaps.csv", index=False)
+    role_gap_table = gap.role_gaps(analyzed, scores_all)
+    role_gap_table.to_csv(out_dir / "role_gaps.csv", index=False)
     gap.role_demand(analyzed).to_csv(out_dir / "demand_by_role.csv", index=False)
     gap.category_rollup(scores_all).to_csv(out_dir / "category_rollup.csv", index=False)
     over_time.to_csv(out_dir / "demand_over_time.csv", index=False)
@@ -97,4 +100,6 @@ def run(out_dir: Path = OUTPUTS, cfg: gap.GapConfig = gap.GapConfig(), max_share
                "critical_gaps": {p: g[g.quadrant == "critical gap"].skill.head(10).tolist()
                                  for p, g in scores_all.groupby("program")}}
     (out_dir / "summary.json").write_text(json.dumps(summary, indent=2))
+    site.build(out_dir, scores_all, scores_early, ready_all, ready_early, ready_role, role_gap_table, export,
+               over_time, trends, counts, meta, accuracy=ACCURACY)
     return meta

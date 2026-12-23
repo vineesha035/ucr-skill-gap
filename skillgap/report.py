@@ -276,14 +276,27 @@ def write_markdown(path: Path, scores_all: pd.DataFrame, scores_early: pd.DataFr
         span = int(trends.span_days.iloc[0])
         out += ["## Trends", "", "![trends](figures/trends.png)", "",
                 f"History covers {meta['collection_dates']} collection dates over {span} days "
-                f"({meta['history_postings']:,} cleaned postings ever seen). "
-                + ("Emerging and declining flags need at least 14 days of history, so none are reported yet."
-                   if span < 14 else "Skills with demand up or down at least 25% since the first date:"), ""]
-        if span >= 14:
-            mv = trends[trends.trend.isin(["emerging", "declining"])].head(12)
-            out += [_table(pd.DataFrame({"Family": mv.role_family.map(FAMILY), "Skill": mv.skill,
-                                         "First": mv.demand_first.map("{:.0%}".format),
-                                         "Latest": mv.demand_last.map("{:.0%}".format), "Trend": mv.trend})), ""]
+                f"({meta['history_postings']:,} cleaned postings ever seen)."]
+        if span < 14:
+            out += ["Trend flags need at least 14 days of history, so none are reported yet.", ""]
+        else:
+            mv = trends[trends.trend.isin(["emerging", "declining"])]
+            n_tests = len(trends)
+            if mv.empty:
+                big = trends.reindex(trends.change.abs().sort_values(ascending=False).index).head(3)
+                moves = ", ".join(f"{FAMILY[r.role_family].lower()} {r.skill} ({r.demand_first:.0%} to "
+                                  f"{r.demand_last:.0%}, q = {r.q_value:.2f})" for r in big.itertuples())
+                out += [f"**No skill's demand changed significantly.** Each of the {n_tests} skill and role "
+                        "family pairs was tested with a two-proportion z-test, Benjamini-Hochberg corrected, "
+                        f"and required to move at least 3 points. The largest raw moves were {moves}, all "
+                        "within noise.", ""]
+            else:
+                out += [f"Significant changes (two-proportion z-test, Benjamini-Hochberg q < 0.05 across "
+                        f"{n_tests} tests, at least 3 points):", "",
+                        _table(pd.DataFrame({"Family": mv.role_family.map(FAMILY), "Skill": mv.skill,
+                                             "First": mv.demand_first.map("{:.0%}".format),
+                                             "Latest": mv.demand_last.map("{:.0%}".format),
+                                             "q": mv.q_value.map("{:.3f}".format), "Trend": mv.trend})), ""]
     out += ["## Tools and practices in demand", "", "![tools](figures/tools_demand.png)", "",
             "## Skill categories by role family", "", "![categories](figures/category_heatmap.png)", "",
             "## Collection over time", "", "![time](figures/postings_over_time.png)", "",
