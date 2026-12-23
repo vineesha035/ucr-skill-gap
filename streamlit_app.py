@@ -32,6 +32,10 @@ def load():
         "ready": pd.read_csv(OUT / "readiness.csv"),
         "postings": pd.read_csv(OUT / "analyzed_postings.csv"),
         "counts": pd.read_csv(ROOT / "data/history/daily_counts.csv"),
+        "ready_role": pd.read_csv(OUT / "readiness_by_role.csv"),
+        "role_gaps": pd.read_csv(OUT / "role_gaps.csv"),
+        "over_time": pd.read_csv(OUT / "demand_over_time.csv"),
+        "trends": pd.read_csv(OUT / "skill_trends.csv"),
     }
 
 
@@ -64,8 +68,8 @@ c2.metric("Critical gaps", int((concepts.quadrant == "critical gap").sum()))
 c3.metric(f"{FAMILY[family]} postings", f"{len(fam_posts):,}")
 c4.metric("Employers", fam_posts.company.nunique())
 
-tab_gaps, tab_tools, tab_jobs, tab_trend, tab_method = st.tabs(
-    ["Skill gaps", "Tools and practices", "Browse postings", "Collection over time", "Method"])
+tab_gaps, tab_roles, tab_tools, tab_jobs, tab_trend, tab_method = st.tabs(
+    ["Skill gaps", "By job role", "Tools and practices", "Browse postings", "Trends", "Method"])
 
 with tab_gaps:
     left, right = st.columns([3, 2])
@@ -98,6 +102,21 @@ with tab_gaps:
                  .sort_values("demand", ascending=False), hide_index=True, width="stretch",
                  column_config={c: st.column_config.NumberColumn(format="percent") for c in ["demand", "exposure", "gap"]})
 
+with tab_roles:
+    rr = d["ready_role"][d["ready_role"].program == program].sort_values("readiness", ascending=False)
+    st.subheader("Readiness by job role")
+    bar = alt.Chart(rr).mark_bar(color=BLUE, cornerRadiusEnd=3).encode(
+        x=alt.X("readiness:Q", title="Readiness", axis=alt.Axis(format="%"), scale=alt.Scale(domain=[0, 1])),
+        y=alt.Y("role:N", sort="-x", title=None),
+        tooltip=[alt.Tooltip("role:N"), alt.Tooltip("readiness:Q", format=".0%"),
+                 alt.Tooltip("n_postings:Q", title="Postings")])
+    st.altair_chart(bar.properties(height=60 + 40 * len(rr)), width="stretch")
+    role = st.selectbox("Biggest gaps for role", rr.role.tolist())
+    rg = d["role_gaps"][(d["role_gaps"].program == program) & (d["role_gaps"].role == role)]
+    st.dataframe(rg[["skill", "demand", "exposure", "role_gap", "courses"]], hide_index=True, width="stretch",
+                 column_config={c: st.column_config.NumberColumn(format="percent")
+                                for c in ["demand", "exposure", "role_gap"]})
+
 with tab_tools:
     st.subheader(f"Tools and practices in {FAMILY[family].lower()} postings")
     st.caption("Reported as demand only. Catalog descriptions name concepts, not the tools a course uses or the "
@@ -127,15 +146,30 @@ with tab_jobs:
                  column_config={"url": st.column_config.LinkColumn("Link", display_text="open")})
 
 with tab_trend:
-    st.subheader("Open company-board postings by collection date")
+    ot = d["over_time"]
+    ot = ot[(ot.role_family == family)].assign(date=lambda x: pd.to_datetime(x.date))
+    span = int(d["trends"].span_days.iloc[0]) if len(d["trends"]) else 0
+    st.subheader(f"Skill demand on each collection date ({FAMILY[family].lower()} postings)")
+    latest = ot[ot.date == ot.date.max()]
+    default = latest[latest.kind == "concept"].nlargest(5, "demand").skill.tolist()
+    pick = st.multiselect("Skills", sorted(ot.skill.unique()), default=default)
+    lines = alt.Chart(ot[ot.skill.isin(pick)]).mark_line(strokeWidth=2, point=True).encode(
+        x=alt.X("date:T", title=None), y=alt.Y("demand:Q", title="Share of open postings", axis=alt.Axis(format="%")),
+        color=alt.Color("skill:N", title=None),
+        tooltip=[alt.Tooltip("skill:N"), alt.Tooltip("date:T"), alt.Tooltip("demand:Q", format=".0%")])
+    st.altair_chart(lines.properties(height=340), width="stretch")
+    if span < 14:
+        st.info(f"History covers {span} days. Emerging and declining flags appear once it reaches 14 days.")
+    else:
+        tt = d["trends"][(d["trends"].role_family == family) & d["trends"].trend.isin(["emerging", "declining"])]
+        st.dataframe(tt[["skill", "demand_first", "demand_last", "trend"]], hide_index=True, width="stretch")
+    st.subheader("Open company-board postings")
     c = d["counts"]
     c = c[c.source == "boards"].assign(date=lambda x: pd.to_datetime(x.date))
     line = alt.Chart(c).mark_line(color=BLUE, strokeWidth=2, point=alt.OverlayMarkDef(size=60, color=BLUE)).encode(
         x=alt.X("date:T", title=None), y=alt.Y("still_open:Q", title="Open postings"),
         tooltip=[alt.Tooltip("date:T"), alt.Tooltip("still_open:Q", title="Open"), alt.Tooltip("new:Q", title="New")])
-    st.altair_chart(line.properties(height=320), width="stretch")
-    st.caption("A posting that stops appearing on its company board has been filled or withdrawn. "
-               "Skill-level trends become meaningful after a few weeks of daily collection.")
+    st.altair_chart(line.properties(height=260), width="stretch")
 
 with tab_method:
     st.markdown(f"""
@@ -144,7 +178,7 @@ with tab_method:
 contract roles, and region-scoped roles are removed. Each employer is capped at 10% of a role family.
 Sentences repeated across one employer's postings (intros, policies) are removed before extraction.
 
-**Skills.** A 137-skill taxonomy with about 730 aliases, matched with word-boundary-aware,
+**Skills.** Postings are classified into 16 job roles. A 137-skill taxonomy with about 730 aliases, matched with word-boundary-aware,
 longest-match-first rules and case-sensitive aliases for ambiguous words (Excel, Go, R, C).
 Validated on 141 extracted mentions from 12 postings: **91.5% precision, 94.2% recall**
 (model-drafted labels, disputed calls reviewed by hand).

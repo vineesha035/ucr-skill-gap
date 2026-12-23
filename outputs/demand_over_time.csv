@@ -1,0 +1,1234 @@
+date,role_family,skill,kind,demand,n_postings
+2026-11-07,data_science,Python,tool,0.6423173803526449,794
+2026-11-07,data_science,SQL,tool,0.24433249370277077,794
+2026-11-07,data_science,Java,tool,0.06926952141057935,794
+2026-11-07,data_science,C++,tool,0.17884130982367757,794
+2026-11-07,data_science,C,tool,0.015113350125944584,794
+2026-11-07,data_science,Go,tool,0.0818639798488665,794
+2026-11-07,data_science,Rust,tool,0.036523929471032744,794
+2026-11-07,data_science,Scala,tool,0.03400503778337532,794
+2026-11-07,data_science,Kotlin,tool,0.003778337531486146,794
+2026-11-07,data_science,TypeScript,tool,0.0654911838790932,794
+2026-11-07,data_science,JavaScript,tool,0.04534005037783375,794
+2026-11-07,data_science,C#,tool,0.005037783375314861,794
+2026-11-07,data_science,R,tool,0.041561712846347604,794
+2026-11-07,data_science,MATLAB,tool,0.018891687657430732,794
+2026-11-07,data_science,Bash / shell,tool,0.02644836272040302,794
+2026-11-07,data_science,Ruby,tool,0.012594458438287154,794
+2026-11-07,data_science,Swift,tool,0.0,794
+2026-11-07,data_science,Machine learning,concept,0.6158690176322418,794
+2026-11-07,data_science,Deep learning,concept,0.15239294710327456,794
+2026-11-07,data_science,Reinforcement learning,concept,0.12720403022670027,794
+2026-11-07,data_science,Statistics,concept,0.18513853904282115,794
+2026-11-07,data_science,Probability and Bayesian methods,concept,0.041561712846347604,794
+2026-11-07,data_science,Experimentation and A/B testing,concept,0.23173803526448364,794
+2026-11-07,data_science,Causal inference,concept,0.07556675062972293,794
+2026-11-07,data_science,Time series and forecasting,concept,0.05919395465994962,794
+2026-11-07,data_science,Recommender systems,concept,0.0654911838790932,794
+2026-11-07,data_science,Search and ranking,concept,0.03400503778337532,794
+2026-11-07,data_science,Anomaly detection,concept,0.0491183879093199,794
+2026-11-07,data_science,Mathematical optimization,concept,0.041561712846347604,794
+2026-11-07,data_science,Linear algebra,concept,0.013853904282115869,794
+2026-11-07,data_science,Classical ML methods,concept,0.07934508816120907,794
+2026-11-07,data_science,Feature engineering,concept,0.05415617128463476,794
+2026-11-07,data_science,Data mining,concept,0.0163727959697733,794
+2026-11-07,data_science,Large language models,concept,0.45591939546599497,794
+2026-11-07,data_science,Generative AI,concept,0.12720403022670027,794
+2026-11-07,data_science,Fine-tuning and post-training,concept,0.1473551637279597,794
+2026-11-07,data_science,Retrieval-augmented generation,concept,0.06801007556675064,794
+2026-11-07,data_science,Prompt engineering,concept,0.05667506297229219,794
+2026-11-07,data_science,Embeddings and vector search,concept,0.07178841309823678,794
+2026-11-07,data_science,AI agents,concept,0.28085642317380355,794
+2026-11-07,data_science,LLM frameworks,tool,0.020151133501259445,794
+2026-11-07,data_science,Model evaluation,concept,0.21536523929471033,794
+2026-11-07,data_science,Transformers,concept,0.055415617128463476,794
+2026-11-07,data_science,Diffusion models,concept,0.0163727959697733,794
+2026-11-07,data_science,Multimodal models,concept,0.08816120906801007,794
+2026-11-07,data_science,NLP,concept,0.041561712846347604,794
+2026-11-07,data_science,Inference optimization,concept,0.06675062972292191,794
+2026-11-07,data_science,PyTorch,tool,0.18387909319899245,794
+2026-11-07,data_science,TensorFlow,tool,0.10831234256926953,794
+2026-11-07,data_science,JAX,tool,0.055415617128463476,794
+2026-11-07,data_science,scikit-learn,tool,0.021410579345088162,794
+2026-11-07,data_science,Hugging Face,tool,0.015113350125944584,794
+2026-11-07,data_science,Gradient boosting libraries,tool,0.018891687657430732,794
+2026-11-07,data_science,GPU programming (CUDA),tool,0.03904282115869018,794
+2026-11-07,data_science,Model serving,tool,0.05667506297229219,794
+2026-11-07,data_science,MLOps,tool,0.15113350125944586,794
+2026-11-07,data_science,Distributed training,concept,0.09319899244332494,794
+2026-11-07,data_science,Spark,tool,0.11586901763224182,794
+2026-11-07,data_science,Kafka and streaming,tool,0.05667506297229219,794
+2026-11-07,data_science,Workflow orchestration,tool,0.06926952141057935,794
+2026-11-07,data_science,dbt,tool,0.03904282115869018,794
+2026-11-07,data_science,ETL / data pipelines,concept,0.17758186397984888,794
+2026-11-07,data_science,Data warehousing,tool,0.10327455919395466,794
+2026-11-07,data_science,Databricks and lakehouse,tool,0.08060453400503778,794
+2026-11-07,data_science,Data modeling,concept,0.08564231738035265,794
+2026-11-07,data_science,Hadoop ecosystem,tool,0.031486146095717885,794
+2026-11-07,data_science,Distributed query engines,tool,0.015113350125944584,794
+2026-11-07,data_science,Big data,concept,0.08816120906801007,794
+2026-11-07,data_science,PostgreSQL,tool,0.04030226700251889,794
+2026-11-07,data_science,MySQL,tool,0.005037783375314861,794
+2026-11-07,data_science,NoSQL databases,tool,0.012594458438287154,794
+2026-11-07,data_science,Redis,tool,0.012594458438287154,794
+2026-11-07,data_science,Elasticsearch,tool,0.006297229219143577,794
+2026-11-07,data_science,ClickHouse,tool,0.0163727959697733,794
+2026-11-07,data_science,Relational databases,concept,0.021410579345088162,794
+2026-11-07,data_science,Graph databases,concept,0.0025188916876574307,794
+2026-11-07,data_science,AWS,tool,0.10579345088161209,794
+2026-11-07,data_science,GCP,tool,0.06801007556675064,794
+2026-11-07,data_science,Azure,tool,0.041561712846347604,794
+2026-11-07,data_science,Kubernetes,tool,0.14231738035264482,794
+2026-11-07,data_science,Docker and containers,tool,0.10075566750629723,794
+2026-11-07,data_science,Infrastructure as code,tool,0.07934508816120907,794
+2026-11-07,data_science,CI/CD,tool,0.10075566750629723,794
+2026-11-07,data_science,Linux,tool,0.055415617128463476,794
+2026-11-07,data_science,Observability,tool,0.20780856423173805,794
+2026-11-07,data_science,Cloud computing,concept,0.08312342569269521,794
+2026-11-07,data_science,High-performance computing,concept,0.02644836272040302,794
+2026-11-07,data_science,Distributed systems,concept,0.163727959697733,794
+2026-11-07,data_science,System design,concept,0.0982367758186398,794
+2026-11-07,data_science,Microservices,concept,0.008816120906801008,794
+2026-11-07,data_science,APIs,concept,0.1889168765743073,794
+2026-11-07,data_science,Concurrency,concept,0.012594458438287154,794
+2026-11-07,data_science,Software testing,practice,0.03400503778337532,794
+2026-11-07,data_science,Version control (Git),tool,0.0743073047858942,794
+2026-11-07,data_science,Code review,practice,0.07556675062972293,794
+2026-11-07,data_science,Debugging,practice,0.20151133501259447,794
+2026-11-07,data_science,Performance optimization,concept,0.12594458438287154,794
+2026-11-07,data_science,Frontend development,concept,0.07682619647355164,794
+2026-11-07,data_science,Backend development,concept,0.14231738035264482,794
+2026-11-07,data_science,Mobile development,concept,0.005037783375314861,794
+2026-11-07,data_science,Security engineering,concept,0.0491183879093199,794
+2026-11-07,data_science,Networking,concept,0.02644836272040302,794
+2026-11-07,data_science,Compilers and programming languages,concept,0.028967254408060455,794
+2026-11-07,data_science,Operating systems,concept,0.055415617128463476,794
+2026-11-07,data_science,Agile practices,practice,0.017632241813602016,794
+2026-11-07,data_science,Site reliability engineering,concept,0.11838790931989925,794
+2026-11-07,data_science,Data visualization,concept,0.05919395465994962,794
+2026-11-07,data_science,BI tools,tool,0.04030226700251889,794
+2026-11-07,data_science,Dashboards,concept,0.08816120906801007,794
+2026-11-07,data_science,Excel / spreadsheets,tool,0.017632241813602016,794
+2026-11-07,data_science,Pandas / NumPy,tool,0.0163727959697733,794
+2026-11-07,data_science,Data analysis,concept,0.2518891687657431,794
+2026-11-07,data_science,Data science ethics and privacy,concept,0.03400503778337532,794
+2026-11-07,data_science,ROS,tool,0.0012594458438287153,794
+2026-11-07,data_science,Robotics simulation,concept,0.13350125944584382,794
+2026-11-07,data_science,SLAM and localization,concept,0.005037783375314861,794
+2026-11-07,data_science,State estimation,concept,0.005037783375314861,794
+2026-11-07,data_science,Sensor fusion,concept,0.006297229219143577,794
+2026-11-07,data_science,Perception,concept,0.061712846347607056,794
+2026-11-07,data_science,Computer vision,concept,0.04534005037783375,794
+2026-11-07,data_science,3D vision and point clouds,concept,0.008816120906801008,794
+2026-11-07,data_science,Motion planning,concept,0.02392947103274559,794
+2026-11-07,data_science,Control systems,concept,0.017632241813602016,794
+2026-11-07,data_science,Kinematics and dynamics,concept,0.003778337531486146,794
+2026-11-07,data_science,Robotic manipulation,concept,0.006297229219143577,794
+2026-11-07,data_science,Robot learning,concept,0.02392947103274559,794
+2026-11-07,data_science,Embedded systems,concept,0.0491183879093199,794
+2026-11-07,data_science,Real-time systems,concept,0.011335012594458438,794
+2026-11-07,data_science,"Robot sensors (LiDAR, radar, IMU)",concept,0.022670025188916875,794
+2026-11-07,data_science,Hardware interfaces,tool,0.017632241813602016,794
+2026-11-07,data_science,FPGA and hardware design,tool,0.011335012594458438,794
+2026-11-07,data_science,Mechatronics and actuators,concept,0.005037783375314861,794
+2026-11-07,data_science,"Guidance, navigation and control",concept,0.003778337531486146,794
+2026-11-07,data_science,Safety-critical systems,concept,0.11964735516372796,794
+2026-11-07,data_science,Hardware testing and validation,concept,0.010075566750629723,794
+2026-11-07,data_science,Electrical engineering,concept,0.07052896725440806,794
+2026-11-07,data_science,Autonomous vehicles,practice,0.1309823677581864,794
+2026-11-07,robotics,Python,tool,0.5365168539325843,356
+2026-11-07,robotics,SQL,tool,0.056179775280898875,356
+2026-11-07,robotics,Java,tool,0.025280898876404494,356
+2026-11-07,robotics,C++,tool,0.6320224719101124,356
+2026-11-07,robotics,C,tool,0.20224719101123595,356
+2026-11-07,robotics,Go,tool,0.06460674157303371,356
+2026-11-07,robotics,Rust,tool,0.16853932584269662,356
+2026-11-07,robotics,Scala,tool,0.0,356
+2026-11-07,robotics,Kotlin,tool,0.0,356
+2026-11-07,robotics,TypeScript,tool,0.0056179775280898875,356
+2026-11-07,robotics,JavaScript,tool,0.0,356
+2026-11-07,robotics,C#,tool,0.03089887640449438,356
+2026-11-07,robotics,R,tool,0.0,356
+2026-11-07,robotics,MATLAB,tool,0.10112359550561797,356
+2026-11-07,robotics,Bash / shell,tool,0.08426966292134831,356
+2026-11-07,robotics,Ruby,tool,0.0,356
+2026-11-07,robotics,Swift,tool,0.0,356
+2026-11-07,robotics,Machine learning,concept,0.2752808988764045,356
+2026-11-07,robotics,Deep learning,concept,0.07584269662921349,356
+2026-11-07,robotics,Reinforcement learning,concept,0.05898876404494382,356
+2026-11-07,robotics,Statistics,concept,0.0449438202247191,356
+2026-11-07,robotics,Probability and Bayesian methods,concept,0.042134831460674156,356
+2026-11-07,robotics,Experimentation and A/B testing,concept,0.0449438202247191,356
+2026-11-07,robotics,Causal inference,concept,0.0,356
+2026-11-07,robotics,Time series and forecasting,concept,0.011235955056179775,356
+2026-11-07,robotics,Recommender systems,concept,0.0,356
+2026-11-07,robotics,Search and ranking,concept,0.0,356
+2026-11-07,robotics,Anomaly detection,concept,0.014044943820224719,356
+2026-11-07,robotics,Mathematical optimization,concept,0.03089887640449438,356
+2026-11-07,robotics,Linear algebra,concept,0.02247191011235955,356
+2026-11-07,robotics,Classical ML methods,concept,0.10674157303370786,356
+2026-11-07,robotics,Feature engineering,concept,0.0,356
+2026-11-07,robotics,Data mining,concept,0.0056179775280898875,356
+2026-11-07,robotics,Large language models,concept,0.07584269662921349,356
+2026-11-07,robotics,Generative AI,concept,0.011235955056179775,356
+2026-11-07,robotics,Fine-tuning and post-training,concept,0.03089887640449438,356
+2026-11-07,robotics,Retrieval-augmented generation,concept,0.0,356
+2026-11-07,robotics,Prompt engineering,concept,0.0028089887640449437,356
+2026-11-07,robotics,Embeddings and vector search,concept,0.0056179775280898875,356
+2026-11-07,robotics,AI agents,concept,0.11797752808988764,356
+2026-11-07,robotics,LLM frameworks,tool,0.0,356
+2026-11-07,robotics,Model evaluation,concept,0.042134831460674156,356
+2026-11-07,robotics,Transformers,concept,0.016853932584269662,356
+2026-11-07,robotics,Diffusion models,concept,0.0028089887640449437,356
+2026-11-07,robotics,Multimodal models,concept,0.07865168539325842,356
+2026-11-07,robotics,NLP,concept,0.0,356
+2026-11-07,robotics,Inference optimization,concept,0.03089887640449438,356
+2026-11-07,robotics,PyTorch,tool,0.07584269662921349,356
+2026-11-07,robotics,TensorFlow,tool,0.033707865168539325,356
+2026-11-07,robotics,JAX,tool,0.02247191011235955,356
+2026-11-07,robotics,scikit-learn,tool,0.0,356
+2026-11-07,robotics,Hugging Face,tool,0.0,356
+2026-11-07,robotics,Gradient boosting libraries,tool,0.0,356
+2026-11-07,robotics,GPU programming (CUDA),tool,0.042134831460674156,356
+2026-11-07,robotics,Model serving,tool,0.028089887640449437,356
+2026-11-07,robotics,MLOps,tool,0.02247191011235955,356
+2026-11-07,robotics,Distributed training,concept,0.019662921348314606,356
+2026-11-07,robotics,Spark,tool,0.011235955056179775,356
+2026-11-07,robotics,Kafka and streaming,tool,0.028089887640449437,356
+2026-11-07,robotics,Workflow orchestration,tool,0.0056179775280898875,356
+2026-11-07,robotics,dbt,tool,0.0,356
+2026-11-07,robotics,ETL / data pipelines,concept,0.042134831460674156,356
+2026-11-07,robotics,Data warehousing,tool,0.0,356
+2026-11-07,robotics,Databricks and lakehouse,tool,0.016853932584269662,356
+2026-11-07,robotics,Data modeling,concept,0.0,356
+2026-11-07,robotics,Hadoop ecosystem,tool,0.0,356
+2026-11-07,robotics,Distributed query engines,tool,0.0056179775280898875,356
+2026-11-07,robotics,Big data,concept,0.025280898876404494,356
+2026-11-07,robotics,PostgreSQL,tool,0.0056179775280898875,356
+2026-11-07,robotics,MySQL,tool,0.0028089887640449437,356
+2026-11-07,robotics,NoSQL databases,tool,0.0056179775280898875,356
+2026-11-07,robotics,Redis,tool,0.0,356
+2026-11-07,robotics,Elasticsearch,tool,0.0,356
+2026-11-07,robotics,ClickHouse,tool,0.0,356
+2026-11-07,robotics,Relational databases,concept,0.0056179775280898875,356
+2026-11-07,robotics,Graph databases,concept,0.0,356
+2026-11-07,robotics,AWS,tool,0.02247191011235955,356
+2026-11-07,robotics,GCP,tool,0.0028089887640449437,356
+2026-11-07,robotics,Azure,tool,0.0028089887640449437,356
+2026-11-07,robotics,Kubernetes,tool,0.02247191011235955,356
+2026-11-07,robotics,Docker and containers,tool,0.05898876404494382,356
+2026-11-07,robotics,Infrastructure as code,tool,0.0,356
+2026-11-07,robotics,CI/CD,tool,0.16292134831460675,356
+2026-11-07,robotics,Linux,tool,0.22752808988764045,356
+2026-11-07,robotics,Observability,tool,0.0702247191011236,356
+2026-11-07,robotics,Cloud computing,concept,0.028089887640449437,356
+2026-11-07,robotics,High-performance computing,concept,0.011235955056179775,356
+2026-11-07,robotics,Distributed systems,concept,0.1151685393258427,356
+2026-11-07,robotics,System design,concept,0.16292134831460675,356
+2026-11-07,robotics,Microservices,concept,0.0,356
+2026-11-07,robotics,APIs,concept,0.03932584269662921,356
+2026-11-07,robotics,Concurrency,concept,0.047752808988764044,356
+2026-11-07,robotics,Software testing,practice,0.12359550561797752,356
+2026-11-07,robotics,Version control (Git),tool,0.09831460674157304,356
+2026-11-07,robotics,Code review,practice,0.07584269662921349,356
+2026-11-07,robotics,Debugging,practice,0.5056179775280899,356
+2026-11-07,robotics,Performance optimization,concept,0.10393258426966293,356
+2026-11-07,robotics,Frontend development,concept,0.05337078651685393,356
+2026-11-07,robotics,Backend development,concept,0.07303370786516854,356
+2026-11-07,robotics,Mobile development,concept,0.0056179775280898875,356
+2026-11-07,robotics,Security engineering,concept,0.056179775280898875,356
+2026-11-07,robotics,Networking,concept,0.07303370786516854,356
+2026-11-07,robotics,Compilers and programming languages,concept,0.02247191011235955,356
+2026-11-07,robotics,Operating systems,concept,0.19382022471910113,356
+2026-11-07,robotics,Agile practices,practice,0.028089887640449437,356
+2026-11-07,robotics,Site reliability engineering,concept,0.06741573033707865,356
+2026-11-07,robotics,Data visualization,concept,0.06179775280898876,356
+2026-11-07,robotics,BI tools,tool,0.008426966292134831,356
+2026-11-07,robotics,Dashboards,concept,0.033707865168539325,356
+2026-11-07,robotics,Excel / spreadsheets,tool,0.0,356
+2026-11-07,robotics,Pandas / NumPy,tool,0.011235955056179775,356
+2026-11-07,robotics,Data analysis,concept,0.09550561797752809,356
+2026-11-07,robotics,Data science ethics and privacy,concept,0.008426966292134831,356
+2026-11-07,robotics,ROS,tool,0.05337078651685393,356
+2026-11-07,robotics,Robotics simulation,concept,0.42134831460674155,356
+2026-11-07,robotics,SLAM and localization,concept,0.056179775280898875,356
+2026-11-07,robotics,State estimation,concept,0.11235955056179775,356
+2026-11-07,robotics,Sensor fusion,concept,0.1348314606741573,356
+2026-11-07,robotics,Perception,concept,0.3258426966292135,356
+2026-11-07,robotics,Computer vision,concept,0.16853932584269662,356
+2026-11-07,robotics,3D vision and point clouds,concept,0.056179775280898875,356
+2026-11-07,robotics,Motion planning,concept,0.17415730337078653,356
+2026-11-07,robotics,Control systems,concept,0.2612359550561798,356
+2026-11-07,robotics,Kinematics and dynamics,concept,0.10393258426966293,356
+2026-11-07,robotics,Robotic manipulation,concept,0.028089887640449437,356
+2026-11-07,robotics,Robot learning,concept,0.025280898876404494,356
+2026-11-07,robotics,Embedded systems,concept,0.398876404494382,356
+2026-11-07,robotics,Real-time systems,concept,0.17415730337078653,356
+2026-11-07,robotics,"Robot sensors (LiDAR, radar, IMU)",concept,0.17134831460674158,356
+2026-11-07,robotics,Hardware interfaces,tool,0.18258426966292135,356
+2026-11-07,robotics,FPGA and hardware design,tool,0.02247191011235955,356
+2026-11-07,robotics,Mechatronics and actuators,concept,0.2303370786516854,356
+2026-11-07,robotics,"Guidance, navigation and control",concept,0.1404494382022472,356
+2026-11-07,robotics,Safety-critical systems,concept,0.2893258426966292,356
+2026-11-07,robotics,Hardware testing and validation,concept,0.24719101123595505,356
+2026-11-07,robotics,Electrical engineering,concept,0.3960674157303371,356
+2026-11-07,robotics,Autonomous vehicles,practice,0.43258426966292135,356
+2026-11-07,software,Python,tool,0.5036855036855037,1628
+2026-11-07,software,SQL,tool,0.1160933660933661,1628
+2026-11-07,software,Java,tool,0.21744471744471744,1628
+2026-11-07,software,C++,tool,0.33783783783783783,1628
+2026-11-07,software,C,tool,0.07923832923832924,1628
+2026-11-07,software,Go,tool,0.28378378378378377,1628
+2026-11-07,software,Rust,tool,0.171990171990172,1628
+2026-11-07,software,Scala,tool,0.060810810810810814,1628
+2026-11-07,software,Kotlin,tool,0.05958230958230958,1628
+2026-11-07,software,TypeScript,tool,0.17076167076167076,1628
+2026-11-07,software,JavaScript,tool,0.14066339066339067,1628
+2026-11-07,software,C#,tool,0.05221130221130221,1628
+2026-11-07,software,R,tool,0.0,1628
+2026-11-07,software,MATLAB,tool,0.016584766584766583,1628
+2026-11-07,software,Bash / shell,tool,0.03624078624078624,1628
+2026-11-07,software,Ruby,tool,0.05343980343980344,1628
+2026-11-07,software,Swift,tool,0.022113022113022112,1628
+2026-11-07,software,Machine learning,concept,0.1941031941031941,1628
+2026-11-07,software,Deep learning,concept,0.0036855036855036856,1628
+2026-11-07,software,Reinforcement learning,concept,0.011056511056511056,1628
+2026-11-07,software,Statistics,concept,0.0386977886977887,1628
+2026-11-07,software,Probability and Bayesian methods,concept,0.0171990171990172,1628
+2026-11-07,software,Experimentation and A/B testing,concept,0.08169533169533169,1628
+2026-11-07,software,Causal inference,concept,0.0006142506142506142,1628
+2026-11-07,software,Time series and forecasting,concept,0.022113022113022112,1628
+2026-11-07,software,Recommender systems,concept,0.006142506142506142,1628
+2026-11-07,software,Search and ranking,concept,0.009828009828009828,1628
+2026-11-07,software,Anomaly detection,concept,0.0171990171990172,1628
+2026-11-07,software,Mathematical optimization,concept,0.012285012285012284,1628
+2026-11-07,software,Linear algebra,concept,0.01597051597051597,1628
+2026-11-07,software,Classical ML methods,concept,0.05405405405405406,1628
+2026-11-07,software,Feature engineering,concept,0.005528255528255528,1628
+2026-11-07,software,Data mining,concept,0.0012285012285012285,1628
+2026-11-07,software,Large language models,concept,0.11363636363636363,1628
+2026-11-07,software,Generative AI,concept,0.030712530712530713,1628
+2026-11-07,software,Fine-tuning and post-training,concept,0.012899262899262898,1628
+2026-11-07,software,Retrieval-augmented generation,concept,0.0085995085995086,1628
+2026-11-07,software,Prompt engineering,concept,0.012899262899262898,1628
+2026-11-07,software,Embeddings and vector search,concept,0.012285012285012284,1628
+2026-11-07,software,AI agents,concept,0.14926289926289926,1628
+2026-11-07,software,LLM frameworks,tool,0.003071253071253071,1628
+2026-11-07,software,Model evaluation,concept,0.030712530712530713,1628
+2026-11-07,software,Transformers,concept,0.0012285012285012285,1628
+2026-11-07,software,Diffusion models,concept,0.0012285012285012285,1628
+2026-11-07,software,Multimodal models,concept,0.011056511056511056,1628
+2026-11-07,software,NLP,concept,0.0018427518427518428,1628
+2026-11-07,software,Inference optimization,concept,0.015356265356265357,1628
+2026-11-07,software,PyTorch,tool,0.007985257985257985,1628
+2026-11-07,software,TensorFlow,tool,0.0036855036855036856,1628
+2026-11-07,software,JAX,tool,0.0018427518427518428,1628
+2026-11-07,software,scikit-learn,tool,0.0012285012285012285,1628
+2026-11-07,software,Hugging Face,tool,0.0,1628
+2026-11-07,software,Gradient boosting libraries,tool,0.0006142506142506142,1628
+2026-11-07,software,GPU programming (CUDA),tool,0.015356265356265357,1628
+2026-11-07,software,Model serving,tool,0.015356265356265357,1628
+2026-11-07,software,MLOps,tool,0.028255528255528257,1628
+2026-11-07,software,Distributed training,concept,0.012899262899262898,1628
+2026-11-07,software,Spark,tool,0.060810810810810814,1628
+2026-11-07,software,Kafka and streaming,tool,0.09828009828009827,1628
+2026-11-07,software,Workflow orchestration,tool,0.025798525798525797,1628
+2026-11-07,software,dbt,tool,0.0085995085995086,1628
+2026-11-07,software,ETL / data pipelines,concept,0.09582309582309582,1628
+2026-11-07,software,Data warehousing,tool,0.044226044226044224,1628
+2026-11-07,software,Databricks and lakehouse,tool,0.06695331695331695,1628
+2026-11-07,software,Data modeling,concept,0.042997542997543,1628
+2026-11-07,software,Hadoop ecosystem,tool,0.019041769041769043,1628
+2026-11-07,software,Distributed query engines,tool,0.013513513513513514,1628
+2026-11-07,software,Big data,concept,0.060196560196560195,1628
+2026-11-07,software,PostgreSQL,tool,0.11486486486486487,1628
+2026-11-07,software,MySQL,tool,0.036855036855036855,1628
+2026-11-07,software,NoSQL databases,tool,0.08906633906633907,1628
+2026-11-07,software,Redis,tool,0.036855036855036855,1628
+2026-11-07,software,Elasticsearch,tool,0.025184275184275184,1628
+2026-11-07,software,ClickHouse,tool,0.015356265356265357,1628
+2026-11-07,software,Relational databases,concept,0.05221130221130221,1628
+2026-11-07,software,Graph databases,concept,0.0012285012285012285,1628
+2026-11-07,software,AWS,tool,0.23157248157248156,1628
+2026-11-07,software,GCP,tool,0.10565110565110565,1628
+2026-11-07,software,Azure,tool,0.10503685503685503,1628
+2026-11-07,software,Kubernetes,tool,0.300982800982801,1628
+2026-11-07,software,Docker and containers,tool,0.17137592137592136,1628
+2026-11-07,software,Infrastructure as code,tool,0.16154791154791154,1628
+2026-11-07,software,CI/CD,tool,0.21007371007371006,1628
+2026-11-07,software,Linux,tool,0.1547911547911548,1628
+2026-11-07,software,Observability,tool,0.2843980343980344,1628
+2026-11-07,software,Cloud computing,concept,0.18673218673218672,1628
+2026-11-07,software,High-performance computing,concept,0.03746928746928747,1628
+2026-11-07,software,Distributed systems,concept,0.4047911547911548,1628
+2026-11-07,software,System design,concept,0.1504914004914005,1628
+2026-11-07,software,Microservices,concept,0.08169533169533169,1628
+2026-11-07,software,APIs,concept,0.30773955773955775,1628
+2026-11-07,software,Concurrency,concept,0.07063882063882064,1628
+2026-11-07,software,Software testing,practice,0.085995085995086,1628
+2026-11-07,software,Version control (Git),tool,0.1332923832923833,1628
+2026-11-07,software,Code review,practice,0.18181818181818182,1628
+2026-11-07,software,Debugging,practice,0.27211302211302213,1628
+2026-11-07,software,Performance optimization,concept,0.2076167076167076,1628
+2026-11-07,software,Frontend development,concept,0.26842751842751844,1628
+2026-11-07,software,Backend development,concept,0.41277641277641275,1628
+2026-11-07,software,Mobile development,concept,0.05835380835380835,1628
+2026-11-07,software,Security engineering,concept,0.1074938574938575,1628
+2026-11-07,software,Networking,concept,0.07493857493857493,1628
+2026-11-07,software,Compilers and programming languages,concept,0.011056511056511056,1628
+2026-11-07,software,Operating systems,concept,0.12285012285012285,1628
+2026-11-07,software,Agile practices,practice,0.03992628992628992,1628
+2026-11-07,software,Site reliability engineering,concept,0.24508599508599507,1628
+2026-11-07,software,Data visualization,concept,0.04606879606879607,1628
+2026-11-07,software,BI tools,tool,0.007371007371007371,1628
+2026-11-07,software,Dashboards,concept,0.06142506142506143,1628
+2026-11-07,software,Excel / spreadsheets,tool,0.005528255528255528,1628
+2026-11-07,software,Pandas / NumPy,tool,0.004914004914004914,1628
+2026-11-07,software,Data analysis,concept,0.1554054054054054,1628
+2026-11-07,software,Data science ethics and privacy,concept,0.03746928746928747,1628
+2026-11-07,software,ROS,tool,0.0042997542997543,1628
+2026-11-07,software,Robotics simulation,concept,0.12039312039312039,1628
+2026-11-07,software,SLAM and localization,concept,0.0,1628
+2026-11-07,software,State estimation,concept,0.0171990171990172,1628
+2026-11-07,software,Sensor fusion,concept,0.03624078624078624,1628
+2026-11-07,software,Perception,concept,0.023955773955773956,1628
+2026-11-07,software,Computer vision,concept,0.019656019656019656,1628
+2026-11-07,software,3D vision and point clouds,concept,0.0012285012285012285,1628
+2026-11-07,software,Motion planning,concept,0.01597051597051597,1628
+2026-11-07,software,Control systems,concept,0.016584766584766583,1628
+2026-11-07,software,Kinematics and dynamics,concept,0.005528255528255528,1628
+2026-11-07,software,Robotic manipulation,concept,0.0,1628
+2026-11-07,software,Robot learning,concept,0.0018427518427518428,1628
+2026-11-07,software,Embedded systems,concept,0.085995085995086,1628
+2026-11-07,software,Real-time systems,concept,0.03132678132678133,1628
+2026-11-07,software,"Robot sensors (LiDAR, radar, IMU)",concept,0.02334152334152334,1628
+2026-11-07,software,Hardware interfaces,tool,0.045454545454545456,1628
+2026-11-07,software,FPGA and hardware design,tool,0.009828009828009828,1628
+2026-11-07,software,Mechatronics and actuators,concept,0.014127764127764128,1628
+2026-11-07,software,"Guidance, navigation and control",concept,0.023955773955773956,1628
+2026-11-07,software,Safety-critical systems,concept,0.16646191646191646,1628
+2026-11-07,software,Hardware testing and validation,concept,0.05343980343980344,1628
+2026-11-07,software,Electrical engineering,concept,0.05773955773955774,1628
+2026-11-07,software,Autonomous vehicles,practice,0.09275184275184276,1628
+2026-11-12,data_science,Python,tool,0.6473551637279596,794
+2026-11-12,data_science,SQL,tool,0.24307304785894207,794
+2026-11-12,data_science,Java,tool,0.0743073047858942,794
+2026-11-12,data_science,C++,tool,0.18261964735516373,794
+2026-11-12,data_science,C,tool,0.0163727959697733,794
+2026-11-12,data_science,Go,tool,0.08312342569269521,794
+2026-11-12,data_science,Rust,tool,0.036523929471032744,794
+2026-11-12,data_science,Scala,tool,0.03526448362720403,794
+2026-11-12,data_science,Kotlin,tool,0.007556675062972292,794
+2026-11-12,data_science,TypeScript,tool,0.0654911838790932,794
+2026-11-12,data_science,JavaScript,tool,0.04408060453400504,794
+2026-11-12,data_science,C#,tool,0.006297229219143577,794
+2026-11-12,data_science,R,tool,0.042821158690176324,794
+2026-11-12,data_science,MATLAB,tool,0.017632241813602016,794
+2026-11-12,data_science,Bash / shell,tool,0.028967254408060455,794
+2026-11-12,data_science,Ruby,tool,0.013853904282115869,794
+2026-11-12,data_science,Swift,tool,0.0,794
+2026-11-12,data_science,Machine learning,concept,0.6095717884130982,794
+2026-11-12,data_science,Deep learning,concept,0.15365239294710328,794
+2026-11-12,data_science,Reinforcement learning,concept,0.12720403022670027,794
+2026-11-12,data_science,Statistics,concept,0.17884130982367757,794
+2026-11-12,data_science,Probability and Bayesian methods,concept,0.036523929471032744,794
+2026-11-12,data_science,Experimentation and A/B testing,concept,0.22795969773299748,794
+2026-11-12,data_science,Causal inference,concept,0.0743073047858942,794
+2026-11-12,data_science,Time series and forecasting,concept,0.05289672544080604,794
+2026-11-12,data_science,Recommender systems,concept,0.06423173803526448,794
+2026-11-12,data_science,Search and ranking,concept,0.03526448362720403,794
+2026-11-12,data_science,Anomaly detection,concept,0.0491183879093199,794
+2026-11-12,data_science,Mathematical optimization,concept,0.03904282115869018,794
+2026-11-12,data_science,Linear algebra,concept,0.010075566750629723,794
+2026-11-12,data_science,Classical ML methods,concept,0.08060453400503778,794
+2026-11-12,data_science,Feature engineering,concept,0.05415617128463476,794
+2026-11-12,data_science,Data mining,concept,0.0163727959697733,794
+2026-11-12,data_science,Large language models,concept,0.45717884130982367,794
+2026-11-12,data_science,Generative AI,concept,0.1309823677581864,794
+2026-11-12,data_science,Fine-tuning and post-training,concept,0.14483627204030228,794
+2026-11-12,data_science,Retrieval-augmented generation,concept,0.07052896725440806,794
+2026-11-12,data_science,Prompt engineering,concept,0.055415617128463476,794
+2026-11-12,data_science,Embeddings and vector search,concept,0.07304785894206549,794
+2026-11-12,data_science,AI agents,concept,0.28967254408060455,794
+2026-11-12,data_science,LLM frameworks,tool,0.022670025188916875,794
+2026-11-12,data_science,Model evaluation,concept,0.22040302267002518,794
+2026-11-12,data_science,Transformers,concept,0.05793450881612091,794
+2026-11-12,data_science,Diffusion models,concept,0.0163727959697733,794
+2026-11-12,data_science,Multimodal models,concept,0.0818639798488665,794
+2026-11-12,data_science,NLP,concept,0.041561712846347604,794
+2026-11-12,data_science,Inference optimization,concept,0.06675062972292191,794
+2026-11-12,data_science,PyTorch,tool,0.18387909319899245,794
+2026-11-12,data_science,TensorFlow,tool,0.10579345088161209,794
+2026-11-12,data_science,JAX,tool,0.05415617128463476,794
+2026-11-12,data_science,scikit-learn,tool,0.021410579345088162,794
+2026-11-12,data_science,Hugging Face,tool,0.0163727959697733,794
+2026-11-12,data_science,Gradient boosting libraries,tool,0.0163727959697733,794
+2026-11-12,data_science,GPU programming (CUDA),tool,0.03904282115869018,794
+2026-11-12,data_science,Model serving,tool,0.05919395465994962,794
+2026-11-12,data_science,MLOps,tool,0.15239294710327456,794
+2026-11-12,data_science,Distributed training,concept,0.0906801007556675,794
+2026-11-12,data_science,Spark,tool,0.11460957178841309,794
+2026-11-12,data_science,Kafka and streaming,tool,0.05415617128463476,794
+2026-11-12,data_science,Workflow orchestration,tool,0.06675062972292191,794
+2026-11-12,data_science,dbt,tool,0.03904282115869018,794
+2026-11-12,data_science,ETL / data pipelines,concept,0.1801007556675063,794
+2026-11-12,data_science,Data warehousing,tool,0.10453400503778337,794
+2026-11-12,data_science,Databricks and lakehouse,tool,0.0818639798488665,794
+2026-11-12,data_science,Data modeling,concept,0.08438287153652393,794
+2026-11-12,data_science,Hadoop ecosystem,tool,0.0327455919395466,794
+2026-11-12,data_science,Distributed query engines,tool,0.013853904282115869,794
+2026-11-12,data_science,Big data,concept,0.08690176322418136,794
+2026-11-12,data_science,PostgreSQL,tool,0.04030226700251889,794
+2026-11-12,data_science,MySQL,tool,0.007556675062972292,794
+2026-11-12,data_science,NoSQL databases,tool,0.013853904282115869,794
+2026-11-12,data_science,Redis,tool,0.011335012594458438,794
+2026-11-12,data_science,Elasticsearch,tool,0.006297229219143577,794
+2026-11-12,data_science,ClickHouse,tool,0.0163727959697733,794
+2026-11-12,data_science,Relational databases,concept,0.021410579345088162,794
+2026-11-12,data_science,Graph databases,concept,0.0025188916876574307,794
+2026-11-12,data_science,AWS,tool,0.1070528967254408,794
+2026-11-12,data_science,GCP,tool,0.0654911838790932,794
+2026-11-12,data_science,Azure,tool,0.04030226700251889,794
+2026-11-12,data_science,Kubernetes,tool,0.1473551637279597,794
+2026-11-12,data_science,Docker and containers,tool,0.10075566750629723,794
+2026-11-12,data_science,Infrastructure as code,tool,0.08060453400503778,794
+2026-11-12,data_science,CI/CD,tool,0.10075566750629723,794
+2026-11-12,data_science,Linux,tool,0.05793450881612091,794
+2026-11-12,data_science,Observability,tool,0.20906801007556675,794
+2026-11-12,data_science,Cloud computing,concept,0.08564231738035265,794
+2026-11-12,data_science,High-performance computing,concept,0.02644836272040302,794
+2026-11-12,data_science,Distributed systems,concept,0.16876574307304787,794
+2026-11-12,data_science,System design,concept,0.09697732997481108,794
+2026-11-12,data_science,Microservices,concept,0.008816120906801008,794
+2026-11-12,data_science,APIs,concept,0.19143576826196473,794
+2026-11-12,data_science,Concurrency,concept,0.013853904282115869,794
+2026-11-12,data_science,Software testing,practice,0.028967254408060455,794
+2026-11-12,data_science,Version control (Git),tool,0.0743073047858942,794
+2026-11-12,data_science,Code review,practice,0.07934508816120907,794
+2026-11-12,data_science,Debugging,practice,0.20277078085642317,794
+2026-11-12,data_science,Performance optimization,concept,0.12468513853904283,794
+2026-11-12,data_science,Frontend development,concept,0.07682619647355164,794
+2026-11-12,data_science,Backend development,concept,0.1486146095717884,794
+2026-11-12,data_science,Mobile development,concept,0.005037783375314861,794
+2026-11-12,data_science,Security engineering,concept,0.05037783375314862,794
+2026-11-12,data_science,Networking,concept,0.02644836272040302,794
+2026-11-12,data_science,Compilers and programming languages,concept,0.028967254408060455,794
+2026-11-12,data_science,Operating systems,concept,0.05415617128463476,794
+2026-11-12,data_science,Agile practices,practice,0.015113350125944584,794
+2026-11-12,data_science,Site reliability engineering,concept,0.12468513853904283,794
+2026-11-12,data_science,Data visualization,concept,0.055415617128463476,794
+2026-11-12,data_science,BI tools,tool,0.04030226700251889,794
+2026-11-12,data_science,Dashboards,concept,0.08942065491183879,794
+2026-11-12,data_science,Excel / spreadsheets,tool,0.018891687657430732,794
+2026-11-12,data_science,Pandas / NumPy,tool,0.0163727959697733,794
+2026-11-12,data_science,Data analysis,concept,0.24685138539042822,794
+2026-11-12,data_science,Data science ethics and privacy,concept,0.0327455919395466,794
+2026-11-12,data_science,ROS,tool,0.0025188916876574307,794
+2026-11-12,data_science,Robotics simulation,concept,0.13224181360201512,794
+2026-11-12,data_science,SLAM and localization,concept,0.003778337531486146,794
+2026-11-12,data_science,State estimation,concept,0.003778337531486146,794
+2026-11-12,data_science,Sensor fusion,concept,0.005037783375314861,794
+2026-11-12,data_science,Perception,concept,0.05793450881612091,794
+2026-11-12,data_science,Computer vision,concept,0.042821158690176324,794
+2026-11-12,data_science,3D vision and point clouds,concept,0.011335012594458438,794
+2026-11-12,data_science,Motion planning,concept,0.02518891687657431,794
+2026-11-12,data_science,Control systems,concept,0.017632241813602016,794
+2026-11-12,data_science,Kinematics and dynamics,concept,0.003778337531486146,794
+2026-11-12,data_science,Robotic manipulation,concept,0.006297229219143577,794
+2026-11-12,data_science,Robot learning,concept,0.02518891687657431,794
+2026-11-12,data_science,Embedded systems,concept,0.04659949622166247,794
+2026-11-12,data_science,Real-time systems,concept,0.010075566750629723,794
+2026-11-12,data_science,"Robot sensors (LiDAR, radar, IMU)",concept,0.021410579345088162,794
+2026-11-12,data_science,Hardware interfaces,tool,0.017632241813602016,794
+2026-11-12,data_science,FPGA and hardware design,tool,0.011335012594458438,794
+2026-11-12,data_science,Mechatronics and actuators,concept,0.006297229219143577,794
+2026-11-12,data_science,"Guidance, navigation and control",concept,0.0025188916876574307,794
+2026-11-12,data_science,Safety-critical systems,concept,0.12090680100755667,794
+2026-11-12,data_science,Hardware testing and validation,concept,0.008816120906801008,794
+2026-11-12,data_science,Electrical engineering,concept,0.0654911838790932,794
+2026-11-12,data_science,Autonomous vehicles,practice,0.12594458438287154,794
+2026-11-12,robotics,Python,tool,0.5373961218836565,361
+2026-11-12,robotics,SQL,tool,0.06371191135734072,361
+2026-11-12,robotics,Java,tool,0.024930747922437674,361
+2026-11-12,robotics,C++,tool,0.6371191135734072,361
+2026-11-12,robotics,C,tool,0.19667590027700832,361
+2026-11-12,robotics,Go,tool,0.06371191135734072,361
+2026-11-12,robotics,Rust,tool,0.16620498614958448,361
+2026-11-12,robotics,Scala,tool,0.0,361
+2026-11-12,robotics,Kotlin,tool,0.0,361
+2026-11-12,robotics,TypeScript,tool,0.00554016620498615,361
+2026-11-12,robotics,JavaScript,tool,0.0,361
+2026-11-12,robotics,C#,tool,0.0332409972299169,361
+2026-11-12,robotics,R,tool,0.0,361
+2026-11-12,robotics,MATLAB,tool,0.09418282548476455,361
+2026-11-12,robotics,Bash / shell,tool,0.08310249307479224,361
+2026-11-12,robotics,Ruby,tool,0.0,361
+2026-11-12,robotics,Swift,tool,0.0,361
+2026-11-12,robotics,Machine learning,concept,0.28254847645429365,361
+2026-11-12,robotics,Deep learning,concept,0.07479224376731301,361
+2026-11-12,robotics,Reinforcement learning,concept,0.05817174515235457,361
+2026-11-12,robotics,Statistics,concept,0.0443213296398892,361
+2026-11-12,robotics,Probability and Bayesian methods,concept,0.04709141274238227,361
+2026-11-12,robotics,Experimentation and A/B testing,concept,0.0443213296398892,361
+2026-11-12,robotics,Causal inference,concept,0.0,361
+2026-11-12,robotics,Time series and forecasting,concept,0.0110803324099723,361
+2026-11-12,robotics,Recommender systems,concept,0.0,361
+2026-11-12,robotics,Search and ranking,concept,0.0,361
+2026-11-12,robotics,Anomaly detection,concept,0.013850415512465374,361
+2026-11-12,robotics,Mathematical optimization,concept,0.030470914127423823,361
+2026-11-12,robotics,Linear algebra,concept,0.0221606648199446,361
+2026-11-12,robotics,Classical ML methods,concept,0.0997229916897507,361
+2026-11-12,robotics,Feature engineering,concept,0.0,361
+2026-11-12,robotics,Data mining,concept,0.00554016620498615,361
+2026-11-12,robotics,Large language models,concept,0.07479224376731301,361
+2026-11-12,robotics,Generative AI,concept,0.0110803324099723,361
+2026-11-12,robotics,Fine-tuning and post-training,concept,0.030470914127423823,361
+2026-11-12,robotics,Retrieval-augmented generation,concept,0.0,361
+2026-11-12,robotics,Prompt engineering,concept,0.002770083102493075,361
+2026-11-12,robotics,Embeddings and vector search,concept,0.00554016620498615,361
+2026-11-12,robotics,AI agents,concept,0.12465373961218837,361
+2026-11-12,robotics,LLM frameworks,tool,0.0,361
+2026-11-12,robotics,Model evaluation,concept,0.04155124653739612,361
+2026-11-12,robotics,Transformers,concept,0.013850415512465374,361
+2026-11-12,robotics,Diffusion models,concept,0.002770083102493075,361
+2026-11-12,robotics,Multimodal models,concept,0.07756232686980609,361
+2026-11-12,robotics,NLP,concept,0.0,361
+2026-11-12,robotics,Inference optimization,concept,0.030470914127423823,361
+2026-11-12,robotics,PyTorch,tool,0.07756232686980609,361
+2026-11-12,robotics,TensorFlow,tool,0.0332409972299169,361
+2026-11-12,robotics,JAX,tool,0.0221606648199446,361
+2026-11-12,robotics,scikit-learn,tool,0.0,361
+2026-11-12,robotics,Hugging Face,tool,0.0,361
+2026-11-12,robotics,Gradient boosting libraries,tool,0.0,361
+2026-11-12,robotics,GPU programming (CUDA),tool,0.038781163434903045,361
+2026-11-12,robotics,Model serving,tool,0.024930747922437674,361
+2026-11-12,robotics,MLOps,tool,0.0221606648199446,361
+2026-11-12,robotics,Distributed training,concept,0.019390581717451522,361
+2026-11-12,robotics,Spark,tool,0.013850415512465374,361
+2026-11-12,robotics,Kafka and streaming,tool,0.0332409972299169,361
+2026-11-12,robotics,Workflow orchestration,tool,0.008310249307479225,361
+2026-11-12,robotics,dbt,tool,0.0,361
+2026-11-12,robotics,ETL / data pipelines,concept,0.04986149584487535,361
+2026-11-12,robotics,Data warehousing,tool,0.0,361
+2026-11-12,robotics,Databricks and lakehouse,tool,0.019390581717451522,361
+2026-11-12,robotics,Data modeling,concept,0.0,361
+2026-11-12,robotics,Hadoop ecosystem,tool,0.0,361
+2026-11-12,robotics,Distributed query engines,tool,0.00554016620498615,361
+2026-11-12,robotics,Big data,concept,0.024930747922437674,361
+2026-11-12,robotics,PostgreSQL,tool,0.00554016620498615,361
+2026-11-12,robotics,MySQL,tool,0.002770083102493075,361
+2026-11-12,robotics,NoSQL databases,tool,0.00554016620498615,361
+2026-11-12,robotics,Redis,tool,0.0,361
+2026-11-12,robotics,Elasticsearch,tool,0.0,361
+2026-11-12,robotics,ClickHouse,tool,0.0,361
+2026-11-12,robotics,Relational databases,concept,0.00554016620498615,361
+2026-11-12,robotics,Graph databases,concept,0.0,361
+2026-11-12,robotics,AWS,tool,0.024930747922437674,361
+2026-11-12,robotics,GCP,tool,0.002770083102493075,361
+2026-11-12,robotics,Azure,tool,0.002770083102493075,361
+2026-11-12,robotics,Kubernetes,tool,0.0221606648199446,361
+2026-11-12,robotics,Docker and containers,tool,0.06371191135734072,361
+2026-11-12,robotics,Infrastructure as code,tool,0.0,361
+2026-11-12,robotics,CI/CD,tool,0.16066481994459833,361
+2026-11-12,robotics,Linux,tool,0.23545706371191136,361
+2026-11-12,robotics,Observability,tool,0.07479224376731301,361
+2026-11-12,robotics,Cloud computing,concept,0.030470914127423823,361
+2026-11-12,robotics,High-performance computing,concept,0.0110803324099723,361
+2026-11-12,robotics,Distributed systems,concept,0.11911357340720222,361
+2026-11-12,robotics,System design,concept,0.1523545706371191,361
+2026-11-12,robotics,Microservices,concept,0.0,361
+2026-11-12,robotics,APIs,concept,0.038781163434903045,361
+2026-11-12,robotics,Concurrency,concept,0.04709141274238227,361
+2026-11-12,robotics,Software testing,practice,0.11911357340720222,361
+2026-11-12,robotics,Version control (Git),tool,0.10803324099722991,361
+2026-11-12,robotics,Code review,practice,0.06925207756232687,361
+2026-11-12,robotics,Debugging,practice,0.5152354570637119,361
+2026-11-12,robotics,Performance optimization,concept,0.0997229916897507,361
+2026-11-12,robotics,Frontend development,concept,0.05263157894736842,361
+2026-11-12,robotics,Backend development,concept,0.07202216066481995,361
+2026-11-12,robotics,Mobile development,concept,0.00554016620498615,361
+2026-11-12,robotics,Security engineering,concept,0.055401662049861494,361
+2026-11-12,robotics,Networking,concept,0.07202216066481995,361
+2026-11-12,robotics,Compilers and programming languages,concept,0.0221606648199446,361
+2026-11-12,robotics,Operating systems,concept,0.18559556786703602,361
+2026-11-12,robotics,Agile practices,practice,0.030470914127423823,361
+2026-11-12,robotics,Site reliability engineering,concept,0.0664819944598338,361
+2026-11-12,robotics,Data visualization,concept,0.07202216066481995,361
+2026-11-12,robotics,BI tools,tool,0.0110803324099723,361
+2026-11-12,robotics,Dashboards,concept,0.036011080332409975,361
+2026-11-12,robotics,Excel / spreadsheets,tool,0.0,361
+2026-11-12,robotics,Pandas / NumPy,tool,0.013850415512465374,361
+2026-11-12,robotics,Data analysis,concept,0.10249307479224377,361
+2026-11-12,robotics,Data science ethics and privacy,concept,0.008310249307479225,361
+2026-11-12,robotics,ROS,tool,0.060941828254847646,361
+2026-11-12,robotics,Robotics simulation,concept,0.4265927977839335,361
+2026-11-12,robotics,SLAM and localization,concept,0.055401662049861494,361
+2026-11-12,robotics,State estimation,concept,0.11357340720221606,361
+2026-11-12,robotics,Sensor fusion,concept,0.1329639889196676,361
+2026-11-12,robotics,Perception,concept,0.33518005540166207,361
+2026-11-12,robotics,Computer vision,concept,0.16897506925207756,361
+2026-11-12,robotics,3D vision and point clouds,concept,0.055401662049861494,361
+2026-11-12,robotics,Motion planning,concept,0.1772853185595568,361
+2026-11-12,robotics,Control systems,concept,0.2520775623268698,361
+2026-11-12,robotics,Kinematics and dynamics,concept,0.10526315789473684,361
+2026-11-12,robotics,Robotic manipulation,concept,0.027700831024930747,361
+2026-11-12,robotics,Robot learning,concept,0.024930747922437674,361
+2026-11-12,robotics,Embedded systems,concept,0.3850415512465374,361
+2026-11-12,robotics,Real-time systems,concept,0.17174515235457063,361
+2026-11-12,robotics,"Robot sensors (LiDAR, radar, IMU)",concept,0.16897506925207756,361
+2026-11-12,robotics,Hardware interfaces,tool,0.1772853185595568,361
+2026-11-12,robotics,FPGA and hardware design,tool,0.019390581717451522,361
+2026-11-12,robotics,Mechatronics and actuators,concept,0.23268698060941828,361
+2026-11-12,robotics,"Guidance, navigation and control",concept,0.13573407202216067,361
+2026-11-12,robotics,Safety-critical systems,concept,0.2853185595567867,361
+2026-11-12,robotics,Hardware testing and validation,concept,0.24653739612188366,361
+2026-11-12,robotics,Electrical engineering,concept,0.39335180055401664,361
+2026-11-12,robotics,Autonomous vehicles,practice,0.4404432132963989,361
+2026-11-12,software,Python,tool,0.4963680387409201,1652
+2026-11-12,software,SQL,tool,0.11682808716707022,1652
+2026-11-12,software,Java,tool,0.21670702179176757,1652
+2026-11-12,software,C++,tool,0.3305084745762712,1652
+2026-11-12,software,C,tool,0.07566585956416465,1652
+2026-11-12,software,Go,tool,0.2857142857142857,1652
+2026-11-12,software,Rust,tool,0.1694915254237288,1652
+2026-11-12,software,Scala,tool,0.06295399515738499,1652
+2026-11-12,software,Kotlin,tool,0.056295399515738496,1652
+2026-11-12,software,TypeScript,tool,0.17312348668280872,1652
+2026-11-12,software,JavaScript,tool,0.1440677966101695,1652
+2026-11-12,software,C#,tool,0.05205811138014528,1652
+2026-11-12,software,R,tool,0.0,1652
+2026-11-12,software,MATLAB,tool,0.015738498789346248,1652
+2026-11-12,software,Bash / shell,tool,0.036924939467312345,1652
+2026-11-12,software,Ruby,tool,0.050242130750605324,1652
+2026-11-12,software,Swift,tool,0.021791767554479417,1652
+2026-11-12,software,Machine learning,concept,0.19128329297820823,1652
+2026-11-12,software,Deep learning,concept,0.0036319612590799033,1652
+2026-11-12,software,Reinforcement learning,concept,0.012106537530266344,1652
+2026-11-12,software,Statistics,concept,0.036924939467312345,1652
+2026-11-12,software,Probability and Bayesian methods,concept,0.01694915254237288,1652
+2026-11-12,software,Experimentation and A/B testing,concept,0.08050847457627118,1652
+2026-11-12,software,Causal inference,concept,0.0006053268765133172,1652
+2026-11-12,software,Time series and forecasting,concept,0.021791767554479417,1652
+2026-11-12,software,Recommender systems,concept,0.006658595641646489,1652
+2026-11-12,software,Search and ranking,concept,0.009685230024213076,1652
+2026-11-12,software,Anomaly detection,concept,0.014527845036319613,1652
+2026-11-12,software,Mathematical optimization,concept,0.012711864406779662,1652
+2026-11-12,software,Linear algebra,concept,0.01513317191283293,1652
+2026-11-12,software,Classical ML methods,concept,0.05447941888619855,1652
+2026-11-12,software,Feature engineering,concept,0.006053268765133172,1652
+2026-11-12,software,Data mining,concept,0.0012106537530266344,1652
+2026-11-12,software,Large language models,concept,0.11682808716707022,1652
+2026-11-12,software,Generative AI,concept,0.030871670702179176,1652
+2026-11-12,software,Fine-tuning and post-training,concept,0.012711864406779662,1652
+2026-11-12,software,Retrieval-augmented generation,concept,0.00847457627118644,1652
+2026-11-12,software,Prompt engineering,concept,0.014527845036319613,1652
+2026-11-12,software,Embeddings and vector search,concept,0.012106537530266344,1652
+2026-11-12,software,AI agents,concept,0.15193704600484262,1652
+2026-11-12,software,LLM frameworks,tool,0.003026634382566586,1652
+2026-11-12,software,Model evaluation,concept,0.03268765133171913,1652
+2026-11-12,software,Transformers,concept,0.0012106537530266344,1652
+2026-11-12,software,Diffusion models,concept,0.0012106537530266344,1652
+2026-11-12,software,Multimodal models,concept,0.010895883777239709,1652
+2026-11-12,software,NLP,concept,0.0018159806295399517,1652
+2026-11-12,software,Inference optimization,concept,0.01513317191283293,1652
+2026-11-12,software,PyTorch,tool,0.007869249394673124,1652
+2026-11-12,software,TensorFlow,tool,0.00423728813559322,1652
+2026-11-12,software,JAX,tool,0.0018159806295399517,1652
+2026-11-12,software,scikit-learn,tool,0.0012106537530266344,1652
+2026-11-12,software,Hugging Face,tool,0.0,1652
+2026-11-12,software,Gradient boosting libraries,tool,0.0006053268765133172,1652
+2026-11-12,software,GPU programming (CUDA),tool,0.015738498789346248,1652
+2026-11-12,software,Model serving,tool,0.01513317191283293,1652
+2026-11-12,software,MLOps,tool,0.028450363196125907,1652
+2026-11-12,software,Distributed training,concept,0.011501210653753027,1652
+2026-11-12,software,Spark,tool,0.06053268765133172,1652
+2026-11-12,software,Kafka and streaming,tool,0.1023002421307506,1652
+2026-11-12,software,Workflow orchestration,tool,0.02360774818401937,1652
+2026-11-12,software,dbt,tool,0.00847457627118644,1652
+2026-11-12,software,ETL / data pipelines,concept,0.09443099273607748,1652
+2026-11-12,software,Data warehousing,tool,0.044794188861985475,1652
+2026-11-12,software,Databricks and lakehouse,tool,0.06537530266343826,1652
+2026-11-12,software,Data modeling,concept,0.04418886198547216,1652
+2026-11-12,software,Hadoop ecosystem,tool,0.01937046004842615,1652
+2026-11-12,software,Distributed query engines,tool,0.013317191283292978,1652
+2026-11-12,software,Big data,concept,0.05811138014527845,1652
+2026-11-12,software,PostgreSQL,tool,0.11440677966101695,1652
+2026-11-12,software,MySQL,tool,0.03450363196125908,1652
+2026-11-12,software,NoSQL databases,tool,0.09019370460048426,1652
+2026-11-12,software,Redis,tool,0.03631961259079903,1652
+2026-11-12,software,Elasticsearch,tool,0.024213075060532687,1652
+2026-11-12,software,ClickHouse,tool,0.016343825665859565,1652
+2026-11-12,software,Relational databases,concept,0.04963680387409201,1652
+2026-11-12,software,Graph databases,concept,0.0012106537530266344,1652
+2026-11-12,software,AWS,tool,0.22760290556900725,1652
+2026-11-12,software,GCP,tool,0.1059322033898305,1652
+2026-11-12,software,Azure,tool,0.1059322033898305,1652
+2026-11-12,software,Kubernetes,tool,0.29782082324455206,1652
+2026-11-12,software,Docker and containers,tool,0.17493946731234866,1652
+2026-11-12,software,Infrastructure as code,tool,0.16343825665859565,1652
+2026-11-12,software,CI/CD,tool,0.20520581113801453,1652
+2026-11-12,software,Linux,tool,0.15738498789346247,1652
+2026-11-12,software,Observability,tool,0.28753026634382567,1652
+2026-11-12,software,Cloud computing,concept,0.18159806295399517,1652
+2026-11-12,software,High-performance computing,concept,0.03571428571428571,1652
+2026-11-12,software,Distributed systems,concept,0.39527845036319614,1652
+2026-11-12,software,System design,concept,0.14951573849878935,1652
+2026-11-12,software,Microservices,concept,0.07929782082324455,1652
+2026-11-12,software,APIs,concept,0.31053268765133174,1652
+2026-11-12,software,Concurrency,concept,0.07142857142857142,1652
+2026-11-12,software,Software testing,practice,0.0847457627118644,1652
+2026-11-12,software,Version control (Git),tool,0.13619854721549637,1652
+2026-11-12,software,Code review,practice,0.18583535108958837,1652
+2026-11-12,software,Debugging,practice,0.274818401937046,1652
+2026-11-12,software,Performance optimization,concept,0.20883777239709442,1652
+2026-11-12,software,Frontend development,concept,0.274818401937046,1652
+2026-11-12,software,Backend development,concept,0.41404358353510895,1652
+2026-11-12,software,Mobile development,concept,0.059322033898305086,1652
+2026-11-12,software,Security engineering,concept,0.10653753026634383,1652
+2026-11-12,software,Networking,concept,0.07263922518159806,1652
+2026-11-12,software,Compilers and programming languages,concept,0.010895883777239709,1652
+2026-11-12,software,Operating systems,concept,0.12409200968523003,1652
+2026-11-12,software,Agile practices,practice,0.0387409200968523,1652
+2026-11-12,software,Site reliability engineering,concept,0.2397094430992736,1652
+2026-11-12,software,Data visualization,concept,0.04297820823244552,1652
+2026-11-12,software,BI tools,tool,0.006658595641646489,1652
+2026-11-12,software,Dashboards,concept,0.059322033898305086,1652
+2026-11-12,software,Excel / spreadsheets,tool,0.005447941888619854,1652
+2026-11-12,software,Pandas / NumPy,tool,0.00423728813559322,1652
+2026-11-12,software,Data analysis,concept,0.14891041162227603,1652
+2026-11-12,software,Data science ethics and privacy,concept,0.03934624697336562,1652
+2026-11-12,software,ROS,tool,0.005447941888619854,1652
+2026-11-12,software,Robotics simulation,concept,0.11864406779661017,1652
+2026-11-12,software,SLAM and localization,concept,0.0,1652
+2026-11-12,software,State estimation,concept,0.01694915254237288,1652
+2026-11-12,software,Sensor fusion,concept,0.03753026634382567,1652
+2026-11-12,software,Perception,concept,0.025423728813559324,1652
+2026-11-12,software,Computer vision,concept,0.015738498789346248,1652
+2026-11-12,software,3D vision and point clouds,concept,0.0012106537530266344,1652
+2026-11-12,software,Motion planning,concept,0.016343825665859565,1652
+2026-11-12,software,Control systems,concept,0.020581113801452784,1652
+2026-11-12,software,Kinematics and dynamics,concept,0.006053268765133172,1652
+2026-11-12,software,Robotic manipulation,concept,0.0,1652
+2026-11-12,software,Robot learning,concept,0.002421307506053269,1652
+2026-11-12,software,Embedded systems,concept,0.08716707021791767,1652
+2026-11-12,software,Real-time systems,concept,0.033292978208232446,1652
+2026-11-12,software,"Robot sensors (LiDAR, radar, IMU)",concept,0.024213075060532687,1652
+2026-11-12,software,Hardware interfaces,tool,0.04600484261501211,1652
+2026-11-12,software,FPGA and hardware design,tool,0.011501210653753027,1652
+2026-11-12,software,Mechatronics and actuators,concept,0.014527845036319613,1652
+2026-11-12,software,"Guidance, navigation and control",concept,0.025423728813559324,1652
+2026-11-12,software,Safety-critical systems,concept,0.16767554479418886,1652
+2026-11-12,software,Hardware testing and validation,concept,0.051452784503631964,1652
+2026-11-12,software,Electrical engineering,concept,0.05750605326876514,1652
+2026-11-12,software,Autonomous vehicles,practice,0.09200968523002422,1652
+2026-11-13,data_science,Python,tool,0.6398963730569949,772
+2026-11-13,data_science,SQL,tool,0.2422279792746114,772
+2026-11-13,data_science,Java,tool,0.07642487046632124,772
+2026-11-13,data_science,C++,tool,0.18523316062176165,772
+2026-11-13,data_science,C,tool,0.01683937823834197,772
+2026-11-13,data_science,Go,tool,0.08160621761658031,772
+2026-11-13,data_science,Rust,tool,0.03626943005181347,772
+2026-11-13,data_science,Scala,tool,0.03626943005181347,772
+2026-11-13,data_science,Kotlin,tool,0.007772020725388601,772
+2026-11-13,data_science,TypeScript,tool,0.06476683937823834,772
+2026-11-13,data_science,JavaScript,tool,0.04533678756476684,772
+2026-11-13,data_science,C#,tool,0.0051813471502590676,772
+2026-11-13,data_science,R,tool,0.04404145077720207,772
+2026-11-13,data_science,MATLAB,tool,0.018134715025906734,772
+2026-11-13,data_science,Bash / shell,tool,0.02849740932642487,772
+2026-11-13,data_science,Ruby,tool,0.014248704663212436,772
+2026-11-13,data_science,Swift,tool,0.0,772
+2026-11-13,data_science,Machine learning,concept,0.6178756476683938,772
+2026-11-13,data_science,Deep learning,concept,0.15932642487046633,772
+2026-11-13,data_science,Reinforcement learning,concept,0.12823834196891193,772
+2026-11-13,data_science,Statistics,concept,0.18652849740932642,772
+2026-11-13,data_science,Probability and Bayesian methods,concept,0.03756476683937824,772
+2026-11-13,data_science,Experimentation and A/B testing,concept,0.23186528497409326,772
+2026-11-13,data_science,Causal inference,concept,0.07772020725388601,772
+2026-11-13,data_science,Time series and forecasting,concept,0.054404145077720206,772
+2026-11-13,data_science,Recommender systems,concept,0.06606217616580311,772
+2026-11-13,data_science,Search and ranking,concept,0.03626943005181347,772
+2026-11-13,data_science,Anomaly detection,concept,0.05310880829015544,772
+2026-11-13,data_science,Mathematical optimization,concept,0.038860103626943004,772
+2026-11-13,data_science,Linear algebra,concept,0.010362694300518135,772
+2026-11-13,data_science,Classical ML methods,concept,0.08290155440414508,772
+2026-11-13,data_science,Feature engineering,concept,0.05829015544041451,772
+2026-11-13,data_science,Data mining,concept,0.01683937823834197,772
+2026-11-13,data_science,Large language models,concept,0.46113989637305697,772
+2026-11-13,data_science,Generative AI,concept,0.12823834196891193,772
+2026-11-13,data_science,Fine-tuning and post-training,concept,0.14507772020725387,772
+2026-11-13,data_science,Retrieval-augmented generation,concept,0.06735751295336788,772
+2026-11-13,data_science,Prompt engineering,concept,0.054404145077720206,772
+2026-11-13,data_science,Embeddings and vector search,concept,0.07253886010362694,772
+2026-11-13,data_science,AI agents,concept,0.2914507772020725,772
+2026-11-13,data_science,LLM frameworks,tool,0.023316062176165803,772
+2026-11-13,data_science,Model evaluation,concept,0.22279792746113988,772
+2026-11-13,data_science,Transformers,concept,0.05569948186528497,772
+2026-11-13,data_science,Diffusion models,concept,0.015544041450777202,772
+2026-11-13,data_science,Multimodal models,concept,0.08549222797927461,772
+2026-11-13,data_science,NLP,concept,0.042746113989637305,772
+2026-11-13,data_science,Inference optimization,concept,0.06606217616580311,772
+2026-11-13,data_science,PyTorch,tool,0.18393782383419688,772
+2026-11-13,data_science,TensorFlow,tool,0.10880829015544041,772
+2026-11-13,data_science,JAX,tool,0.05569948186528497,772
+2026-11-13,data_science,scikit-learn,tool,0.022020725388601035,772
+2026-11-13,data_science,Hugging Face,tool,0.014248704663212436,772
+2026-11-13,data_science,Gradient boosting libraries,tool,0.01683937823834197,772
+2026-11-13,data_science,GPU programming (CUDA),tool,0.03367875647668394,772
+2026-11-13,data_science,Model serving,tool,0.05829015544041451,772
+2026-11-13,data_science,MLOps,tool,0.15284974093264247,772
+2026-11-13,data_science,Distributed training,concept,0.08937823834196891,772
+2026-11-13,data_science,Spark,tool,0.11528497409326424,772
+2026-11-13,data_science,Kafka and streaming,tool,0.05569948186528497,772
+2026-11-13,data_science,Workflow orchestration,tool,0.06865284974093264,772
+2026-11-13,data_science,dbt,tool,0.03756476683937824,772
+2026-11-13,data_science,ETL / data pipelines,concept,0.17875647668393782,772
+2026-11-13,data_science,Data warehousing,tool,0.10103626943005181,772
+2026-11-13,data_science,Databricks and lakehouse,tool,0.07642487046632124,772
+2026-11-13,data_science,Data modeling,concept,0.07901554404145078,772
+2026-11-13,data_science,Hadoop ecosystem,tool,0.03238341968911917,772
+2026-11-13,data_science,Distributed query engines,tool,0.014248704663212436,772
+2026-11-13,data_science,Big data,concept,0.08937823834196891,772
+2026-11-13,data_science,PostgreSQL,tool,0.04145077720207254,772
+2026-11-13,data_science,MySQL,tool,0.007772020725388601,772
+2026-11-13,data_science,NoSQL databases,tool,0.014248704663212436,772
+2026-11-13,data_science,Redis,tool,0.011658031088082901,772
+2026-11-13,data_science,Elasticsearch,tool,0.006476683937823834,772
+2026-11-13,data_science,ClickHouse,tool,0.01683937823834197,772
+2026-11-13,data_science,Relational databases,concept,0.02072538860103627,772
+2026-11-13,data_science,Graph databases,concept,0.0025906735751295338,772
+2026-11-13,data_science,AWS,tool,0.10492227979274611,772
+2026-11-13,data_science,GCP,tool,0.06217616580310881,772
+2026-11-13,data_science,Azure,tool,0.03756476683937824,772
+2026-11-13,data_science,Kubernetes,tool,0.13601036269430053,772
+2026-11-13,data_science,Docker and containers,tool,0.09585492227979274,772
+2026-11-13,data_science,Infrastructure as code,tool,0.06865284974093264,772
+2026-11-13,data_science,CI/CD,tool,0.09715025906735751,772
+2026-11-13,data_science,Linux,tool,0.04792746113989637,772
+2026-11-13,data_science,Observability,tool,0.20725388601036268,772
+2026-11-13,data_science,Cloud computing,concept,0.08031088082901554,772
+2026-11-13,data_science,High-performance computing,concept,0.027202072538860103,772
+2026-11-13,data_science,Distributed systems,concept,0.16709844559585493,772
+2026-11-13,data_science,System design,concept,0.09455958549222798,772
+2026-11-13,data_science,Microservices,concept,0.009067357512953367,772
+2026-11-13,data_science,APIs,concept,0.18652849740932642,772
+2026-11-13,data_science,Concurrency,concept,0.014248704663212436,772
+2026-11-13,data_science,Software testing,practice,0.03238341968911917,772
+2026-11-13,data_science,Version control (Git),tool,0.07253886010362694,772
+2026-11-13,data_science,Code review,practice,0.08031088082901554,772
+2026-11-13,data_science,Debugging,practice,0.20207253886010362,772
+2026-11-13,data_science,Performance optimization,concept,0.12953367875647667,772
+2026-11-13,data_science,Frontend development,concept,0.07512953367875648,772
+2026-11-13,data_science,Backend development,concept,0.14766839378238342,772
+2026-11-13,data_science,Mobile development,concept,0.0051813471502590676,772
+2026-11-13,data_science,Security engineering,concept,0.04922279792746114,772
+2026-11-13,data_science,Networking,concept,0.027202072538860103,772
+2026-11-13,data_science,Compilers and programming languages,concept,0.029792746113989636,772
+2026-11-13,data_science,Operating systems,concept,0.05569948186528497,772
+2026-11-13,data_science,Agile practices,practice,0.015544041450777202,772
+2026-11-13,data_science,Site reliability engineering,concept,0.12564766839378239,772
+2026-11-13,data_science,Data visualization,concept,0.054404145077720206,772
+2026-11-13,data_science,BI tools,tool,0.03626943005181347,772
+2026-11-13,data_science,Dashboards,concept,0.08808290155440414,772
+2026-11-13,data_science,Excel / spreadsheets,tool,0.018134715025906734,772
+2026-11-13,data_science,Pandas / NumPy,tool,0.01683937823834197,772
+2026-11-13,data_science,Data analysis,concept,0.24740932642487046,772
+2026-11-13,data_science,Data science ethics and privacy,concept,0.031088082901554404,772
+2026-11-13,data_science,ROS,tool,0.0025906735751295338,772
+2026-11-13,data_science,Robotics simulation,concept,0.13212435233160622,772
+2026-11-13,data_science,SLAM and localization,concept,0.0025906735751295338,772
+2026-11-13,data_science,State estimation,concept,0.0025906735751295338,772
+2026-11-13,data_science,Sensor fusion,concept,0.0051813471502590676,772
+2026-11-13,data_science,Perception,concept,0.05958549222797927,772
+2026-11-13,data_science,Computer vision,concept,0.042746113989637305,772
+2026-11-13,data_science,3D vision and point clouds,concept,0.010362694300518135,772
+2026-11-13,data_science,Motion planning,concept,0.025906735751295335,772
+2026-11-13,data_science,Control systems,concept,0.018134715025906734,772
+2026-11-13,data_science,Kinematics and dynamics,concept,0.0038860103626943004,772
+2026-11-13,data_science,Robotic manipulation,concept,0.006476683937823834,772
+2026-11-13,data_science,Robot learning,concept,0.025906735751295335,772
+2026-11-13,data_science,Embedded systems,concept,0.04145077720207254,772
+2026-11-13,data_science,Real-time systems,concept,0.010362694300518135,772
+2026-11-13,data_science,"Robot sensors (LiDAR, radar, IMU)",concept,0.02072538860103627,772
+2026-11-13,data_science,Hardware interfaces,tool,0.018134715025906734,772
+2026-11-13,data_science,FPGA and hardware design,tool,0.011658031088082901,772
+2026-11-13,data_science,Mechatronics and actuators,concept,0.006476683937823834,772
+2026-11-13,data_science,"Guidance, navigation and control",concept,0.0025906735751295338,772
+2026-11-13,data_science,Safety-critical systems,concept,0.11917098445595854,772
+2026-11-13,data_science,Hardware testing and validation,concept,0.009067357512953367,772
+2026-11-13,data_science,Electrical engineering,concept,0.06606217616580311,772
+2026-11-13,data_science,Autonomous vehicles,practice,0.12953367875647667,772
+2026-11-13,robotics,Python,tool,0.5,302
+2026-11-13,robotics,SQL,tool,0.076158940397351,302
+2026-11-13,robotics,Java,tool,0.019867549668874173,302
+2026-11-13,robotics,C++,tool,0.5894039735099338,302
+2026-11-13,robotics,C,tool,0.2185430463576159,302
+2026-11-13,robotics,Go,tool,0.076158940397351,302
+2026-11-13,robotics,Rust,tool,0.17549668874172186,302
+2026-11-13,robotics,Scala,tool,0.0,302
+2026-11-13,robotics,Kotlin,tool,0.0,302
+2026-11-13,robotics,TypeScript,tool,0.006622516556291391,302
+2026-11-13,robotics,JavaScript,tool,0.0,302
+2026-11-13,robotics,C#,tool,0.039735099337748346,302
+2026-11-13,robotics,R,tool,0.0,302
+2026-11-13,robotics,MATLAB,tool,0.09602649006622517,302
+2026-11-13,robotics,Bash / shell,tool,0.06291390728476821,302
+2026-11-13,robotics,Ruby,tool,0.0,302
+2026-11-13,robotics,Swift,tool,0.0,302
+2026-11-13,robotics,Machine learning,concept,0.2814569536423841,302
+2026-11-13,robotics,Deep learning,concept,0.08609271523178808,302
+2026-11-13,robotics,Reinforcement learning,concept,0.046357615894039736,302
+2026-11-13,robotics,Statistics,concept,0.052980132450331126,302
+2026-11-13,robotics,Probability and Bayesian methods,concept,0.052980132450331126,302
+2026-11-13,robotics,Experimentation and A/B testing,concept,0.046357615894039736,302
+2026-11-13,robotics,Causal inference,concept,0.0,302
+2026-11-13,robotics,Time series and forecasting,concept,0.013245033112582781,302
+2026-11-13,robotics,Recommender systems,concept,0.0,302
+2026-11-13,robotics,Search and ranking,concept,0.0,302
+2026-11-13,robotics,Anomaly detection,concept,0.013245033112582781,302
+2026-11-13,robotics,Mathematical optimization,concept,0.029801324503311258,302
+2026-11-13,robotics,Linear algebra,concept,0.026490066225165563,302
+2026-11-13,robotics,Classical ML methods,concept,0.10264900662251655,302
+2026-11-13,robotics,Feature engineering,concept,0.0,302
+2026-11-13,robotics,Data mining,concept,0.006622516556291391,302
+2026-11-13,robotics,Large language models,concept,0.08278145695364239,302
+2026-11-13,robotics,Generative AI,concept,0.013245033112582781,302
+2026-11-13,robotics,Fine-tuning and post-training,concept,0.033112582781456956,302
+2026-11-13,robotics,Retrieval-augmented generation,concept,0.0,302
+2026-11-13,robotics,Prompt engineering,concept,0.0033112582781456954,302
+2026-11-13,robotics,Embeddings and vector search,concept,0.006622516556291391,302
+2026-11-13,robotics,AI agents,concept,0.04304635761589404,302
+2026-11-13,robotics,LLM frameworks,tool,0.0,302
+2026-11-13,robotics,Model evaluation,concept,0.046357615894039736,302
+2026-11-13,robotics,Transformers,concept,0.016556291390728478,302
+2026-11-13,robotics,Diffusion models,concept,0.0033112582781456954,302
+2026-11-13,robotics,Multimodal models,concept,0.07947019867549669,302
+2026-11-13,robotics,NLP,concept,0.0,302
+2026-11-13,robotics,Inference optimization,concept,0.03642384105960265,302
+2026-11-13,robotics,PyTorch,tool,0.076158940397351,302
+2026-11-13,robotics,TensorFlow,tool,0.029801324503311258,302
+2026-11-13,robotics,JAX,tool,0.026490066225165563,302
+2026-11-13,robotics,scikit-learn,tool,0.0,302
+2026-11-13,robotics,Hugging Face,tool,0.0,302
+2026-11-13,robotics,Gradient boosting libraries,tool,0.0,302
+2026-11-13,robotics,GPU programming (CUDA),tool,0.039735099337748346,302
+2026-11-13,robotics,Model serving,tool,0.023178807947019868,302
+2026-11-13,robotics,MLOps,tool,0.023178807947019868,302
+2026-11-13,robotics,Distributed training,concept,0.023178807947019868,302
+2026-11-13,robotics,Spark,tool,0.009933774834437087,302
+2026-11-13,robotics,Kafka and streaming,tool,0.006622516556291391,302
+2026-11-13,robotics,Workflow orchestration,tool,0.0033112582781456954,302
+2026-11-13,robotics,dbt,tool,0.0,302
+2026-11-13,robotics,ETL / data pipelines,concept,0.046357615894039736,302
+2026-11-13,robotics,Data warehousing,tool,0.0,302
+2026-11-13,robotics,Databricks and lakehouse,tool,0.016556291390728478,302
+2026-11-13,robotics,Data modeling,concept,0.0,302
+2026-11-13,robotics,Hadoop ecosystem,tool,0.0,302
+2026-11-13,robotics,Distributed query engines,tool,0.0,302
+2026-11-13,robotics,Big data,concept,0.029801324503311258,302
+2026-11-13,robotics,PostgreSQL,tool,0.006622516556291391,302
+2026-11-13,robotics,MySQL,tool,0.0033112582781456954,302
+2026-11-13,robotics,NoSQL databases,tool,0.006622516556291391,302
+2026-11-13,robotics,Redis,tool,0.0,302
+2026-11-13,robotics,Elasticsearch,tool,0.0,302
+2026-11-13,robotics,ClickHouse,tool,0.0,302
+2026-11-13,robotics,Relational databases,concept,0.006622516556291391,302
+2026-11-13,robotics,Graph databases,concept,0.0,302
+2026-11-13,robotics,AWS,tool,0.029801324503311258,302
+2026-11-13,robotics,GCP,tool,0.0033112582781456954,302
+2026-11-13,robotics,Azure,tool,0.0033112582781456954,302
+2026-11-13,robotics,Kubernetes,tool,0.019867549668874173,302
+2026-11-13,robotics,Docker and containers,tool,0.029801324503311258,302
+2026-11-13,robotics,Infrastructure as code,tool,0.0,302
+2026-11-13,robotics,CI/CD,tool,0.12582781456953643,302
+2026-11-13,robotics,Linux,tool,0.17549668874172186,302
+2026-11-13,robotics,Observability,tool,0.07947019867549669,302
+2026-11-13,robotics,Cloud computing,concept,0.029801324503311258,302
+2026-11-13,robotics,High-performance computing,concept,0.013245033112582781,302
+2026-11-13,robotics,Distributed systems,concept,0.1291390728476821,302
+2026-11-13,robotics,System design,concept,0.15562913907284767,302
+2026-11-13,robotics,Microservices,concept,0.0,302
+2026-11-13,robotics,APIs,concept,0.04304635761589404,302
+2026-11-13,robotics,Concurrency,concept,0.04966887417218543,302
+2026-11-13,robotics,Software testing,practice,0.12582781456953643,302
+2026-11-13,robotics,Version control (Git),tool,0.08940397350993377,302
+2026-11-13,robotics,Code review,practice,0.0695364238410596,302
+2026-11-13,robotics,Debugging,practice,0.4900662251655629,302
+2026-11-13,robotics,Performance optimization,concept,0.08278145695364239,302
+2026-11-13,robotics,Frontend development,concept,0.06291390728476821,302
+2026-11-13,robotics,Backend development,concept,0.07947019867549669,302
+2026-11-13,robotics,Mobile development,concept,0.006622516556291391,302
+2026-11-13,robotics,Security engineering,concept,0.06291390728476821,302
+2026-11-13,robotics,Networking,concept,0.08609271523178808,302
+2026-11-13,robotics,Compilers and programming languages,concept,0.026490066225165563,302
+2026-11-13,robotics,Operating systems,concept,0.17549668874172186,302
+2026-11-13,robotics,Agile practices,practice,0.033112582781456956,302
+2026-11-13,robotics,Site reliability engineering,concept,0.06622516556291391,302
+2026-11-13,robotics,Data visualization,concept,0.076158940397351,302
+2026-11-13,robotics,BI tools,tool,0.013245033112582781,302
+2026-11-13,robotics,Dashboards,concept,0.039735099337748346,302
+2026-11-13,robotics,Excel / spreadsheets,tool,0.0,302
+2026-11-13,robotics,Pandas / NumPy,tool,0.016556291390728478,302
+2026-11-13,robotics,Data analysis,concept,0.09933774834437085,302
+2026-11-13,robotics,Data science ethics and privacy,concept,0.009933774834437087,302
+2026-11-13,robotics,ROS,tool,0.029801324503311258,302
+2026-11-13,robotics,Robotics simulation,concept,0.36423841059602646,302
+2026-11-13,robotics,SLAM and localization,concept,0.06291390728476821,302
+2026-11-13,robotics,State estimation,concept,0.11258278145695365,302
+2026-11-13,robotics,Sensor fusion,concept,0.12251655629139073,302
+2026-11-13,robotics,Perception,concept,0.27483443708609273,302
+2026-11-13,robotics,Computer vision,concept,0.17880794701986755,302
+2026-11-13,robotics,3D vision and point clouds,concept,0.06291390728476821,302
+2026-11-13,robotics,Motion planning,concept,0.12251655629139073,302
+2026-11-13,robotics,Control systems,concept,0.25165562913907286,302
+2026-11-13,robotics,Kinematics and dynamics,concept,0.08609271523178808,302
+2026-11-13,robotics,Robotic manipulation,concept,0.033112582781456956,302
+2026-11-13,robotics,Robot learning,concept,0.019867549668874173,302
+2026-11-13,robotics,Embedded systems,concept,0.37748344370860926,302
+2026-11-13,robotics,Real-time systems,concept,0.17218543046357615,302
+2026-11-13,robotics,"Robot sensors (LiDAR, radar, IMU)",concept,0.17549668874172186,302
+2026-11-13,robotics,Hardware interfaces,tool,0.20198675496688742,302
+2026-11-13,robotics,FPGA and hardware design,tool,0.019867549668874173,302
+2026-11-13,robotics,Mechatronics and actuators,concept,0.27483443708609273,302
+2026-11-13,robotics,"Guidance, navigation and control",concept,0.11920529801324503,302
+2026-11-13,robotics,Safety-critical systems,concept,0.3079470198675497,302
+2026-11-13,robotics,Hardware testing and validation,concept,0.19536423841059603,302
+2026-11-13,robotics,Electrical engineering,concept,0.3741721854304636,302
+2026-11-13,robotics,Autonomous vehicles,practice,0.3841059602649007,302
+2026-11-13,software,Python,tool,0.4892041949413942,1621
+2026-11-13,software,SQL,tool,0.11721159777914868,1621
+2026-11-13,software,Java,tool,0.215916101172116,1621
+2026-11-13,software,C++,tool,0.3281924737816163,1621
+2026-11-13,software,C,tool,0.07402837754472548,1621
+2026-11-13,software,Go,tool,0.28192473781616284,1621
+2026-11-13,software,Rust,tool,0.16718075262183837,1621
+2026-11-13,software,Scala,tool,0.06292412091301666,1621
+2026-11-13,software,Kotlin,tool,0.05798889574336829,1621
+2026-11-13,software,TypeScript,tool,0.16964836520666254,1621
+2026-11-13,software,JavaScript,tool,0.14558914250462676,1621
+2026-11-13,software,C#,tool,0.05181986428130783,1621
+2026-11-13,software,R,tool,0.0,1621
+2026-11-13,software,MATLAB,tool,0.016039481801357187,1621
+2026-11-13,software,Bash / shell,tool,0.03578038247995065,1621
+2026-11-13,software,Ruby,tool,0.05120296113510179,1621
+2026-11-13,software,Swift,tool,0.022208513263417645,1621
+2026-11-13,software,Machine learning,concept,0.18692165330043184,1621
+2026-11-13,software,Deep learning,concept,0.003701418877236274,1621
+2026-11-13,software,Reinforcement learning,concept,0.012338062924120914,1621
+2026-11-13,software,Statistics,concept,0.03763109191856878,1621
+2026-11-13,software,Probability and Bayesian methods,concept,0.01727328809376928,1621
+2026-11-13,software,Experimentation and A/B testing,concept,0.08019740900678593,1621
+2026-11-13,software,Causal inference,concept,0.0006169031462060457,1621
+2026-11-13,software,Time series and forecasting,concept,0.0215916101172116,1621
+2026-11-13,software,Recommender systems,concept,0.006169031462060457,1621
+2026-11-13,software,Search and ranking,concept,0.00987045033929673,1621
+2026-11-13,software,Anomaly detection,concept,0.014805675508945095,1621
+2026-11-13,software,Mathematical optimization,concept,0.011721159777914868,1621
+2026-11-13,software,Linear algebra,concept,0.015422578655151141,1621
+2026-11-13,software,Classical ML methods,concept,0.054287476866132015,1621
+2026-11-13,software,Feature engineering,concept,0.005552128315854411,1621
+2026-11-13,software,Data mining,concept,0.0012338062924120913,1621
+2026-11-13,software,Large language models,concept,0.11906230721776681,1621
+2026-11-13,software,Generative AI,concept,0.030228254164096236,1621
+2026-11-13,software,Fine-tuning and post-training,concept,0.012954966070326958,1621
+2026-11-13,software,Retrieval-augmented generation,concept,0.00863664404688464,1621
+2026-11-13,software,Prompt engineering,concept,0.01418877236273905,1621
+2026-11-13,software,Embeddings and vector search,concept,0.012338062924120914,1621
+2026-11-13,software,AI agents,concept,0.15237507711289328,1621
+2026-11-13,software,LLM frameworks,tool,0.0030845157310302285,1621
+2026-11-13,software,Model evaluation,concept,0.0351634793337446,1621
+2026-11-13,software,Transformers,concept,0.0006169031462060457,1621
+2026-11-13,software,Diffusion models,concept,0.0012338062924120913,1621
+2026-11-13,software,Multimodal models,concept,0.011104256631708822,1621
+2026-11-13,software,NLP,concept,0.001850709438618137,1621
+2026-11-13,software,Inference optimization,concept,0.015422578655151141,1621
+2026-11-13,software,PyTorch,tool,0.006785934608266502,1621
+2026-11-13,software,TensorFlow,tool,0.0030845157310302285,1621
+2026-11-13,software,JAX,tool,0.001850709438618137,1621
+2026-11-13,software,scikit-learn,tool,0.0012338062924120913,1621
+2026-11-13,software,Hugging Face,tool,0.0,1621
+2026-11-13,software,Gradient boosting libraries,tool,0.0,1621
+2026-11-13,software,GPU programming (CUDA),tool,0.016656384947563233,1621
+2026-11-13,software,Model serving,tool,0.015422578655151141,1621
+2026-11-13,software,MLOps,tool,0.01974090067859346,1621
+2026-11-13,software,Distributed training,concept,0.011104256631708822,1621
+2026-11-13,software,Spark,tool,0.06045650832819247,1621
+2026-11-13,software,Kafka and streaming,tool,0.10178901912399753,1621
+2026-11-13,software,Workflow orchestration,tool,0.022208513263417645,1621
+2026-11-13,software,dbt,tool,0.00863664404688464,1621
+2026-11-13,software,ETL / data pipelines,concept,0.09623689080814313,1621
+2026-11-13,software,Data warehousing,tool,0.04380012338062924,1621
+2026-11-13,software,Databricks and lakehouse,tool,0.06539173349784085,1621
+2026-11-13,software,Data modeling,concept,0.04503392967304133,1621
+2026-11-13,software,Hadoop ecosystem,tool,0.01974090067859346,1621
+2026-11-13,software,Distributed query engines,tool,0.012954966070326958,1621
+2026-11-13,software,Big data,concept,0.05922270203578038,1621
+2026-11-13,software,PostgreSQL,tool,0.1135101789019124,1621
+2026-11-13,software,MySQL,tool,0.0351634793337446,1621
+2026-11-13,software,NoSQL databases,tool,0.09130166563849476,1621
+2026-11-13,software,Redis,tool,0.03701418877236274,1621
+2026-11-13,software,Elasticsearch,tool,0.025293028994447873,1621
+2026-11-13,software,ClickHouse,tool,0.016656384947563233,1621
+2026-11-13,software,Relational databases,concept,0.05058605798889575,1621
+2026-11-13,software,Graph databases,concept,0.0012338062924120913,1621
+2026-11-13,software,AWS,tool,0.22578655151141272,1621
+2026-11-13,software,GCP,tool,0.10487353485502776,1621
+2026-11-13,software,Azure,tool,0.10425663170882171,1621
+2026-11-13,software,Kubernetes,tool,0.2862430598396052,1621
+2026-11-13,software,Docker and containers,tool,0.16224552745219,1621
+2026-11-13,software,Infrastructure as code,tool,0.15360888340530537,1621
+2026-11-13,software,CI/CD,tool,0.19925971622455274,1621
+2026-11-13,software,Linux,tool,0.15422578655151142,1621
+2026-11-13,software,Observability,tool,0.2794571252313387,1621
+2026-11-13,software,Cloud computing,concept,0.18260333127698952,1621
+2026-11-13,software,High-performance computing,concept,0.03578038247995065,1621
+2026-11-13,software,Distributed systems,concept,0.3972856261566934,1621
+2026-11-13,software,System design,concept,0.148673658235657,1621
+2026-11-13,software,Microservices,concept,0.0795805058605799,1621
+2026-11-13,software,APIs,concept,0.3146206045650833,1621
+2026-11-13,software,Concurrency,concept,0.07402837754472548,1621
+2026-11-13,software,Software testing,practice,0.08204811844540408,1621
+2026-11-13,software,Version control (Git),tool,0.1307834669956817,1621
+2026-11-13,software,Code review,practice,0.17951881554595928,1621
+2026-11-13,software,Debugging,practice,0.27267119062307216,1621
+2026-11-13,software,Performance optimization,concept,0.20789636027143737,1621
+2026-11-13,software,Frontend development,concept,0.2782233189389266,1621
+2026-11-13,software,Backend development,concept,0.4164096236890808,1621
+2026-11-13,software,Mobile development,concept,0.061690314620604564,1621
+2026-11-13,software,Security engineering,concept,0.10487353485502776,1621
+2026-11-13,software,Networking,concept,0.06909315237507711,1621
+2026-11-13,software,Compilers and programming languages,concept,0.010487353485502776,1621
+2026-11-13,software,Operating systems,concept,0.12214682294879704,1621
+2026-11-13,software,Agile practices,practice,0.040098704503392965,1621
+2026-11-13,software,Site reliability engineering,concept,0.2418260333127699,1621
+2026-11-13,software,Data visualization,concept,0.04133251079580506,1621
+2026-11-13,software,BI tools,tool,0.006785934608266502,1621
+2026-11-13,software,Dashboards,concept,0.06107341147439852,1621
+2026-11-13,software,Excel / spreadsheets,tool,0.005552128315854411,1621
+2026-11-13,software,Pandas / NumPy,tool,0.003701418877236274,1621
+2026-11-13,software,Data analysis,concept,0.14250462677359654,1621
+2026-11-13,software,Data science ethics and privacy,concept,0.03454657618753856,1621
+2026-11-13,software,ROS,tool,0.005552128315854411,1621
+2026-11-13,software,Robotics simulation,concept,0.11412708204811844,1621
+2026-11-13,software,SLAM and localization,concept,0.0,1621
+2026-11-13,software,State estimation,concept,0.017890191239975324,1621
+2026-11-13,software,Sensor fusion,concept,0.03824799506477483,1621
+2026-11-13,software,Perception,concept,0.025293028994447873,1621
+2026-11-13,software,Computer vision,concept,0.01727328809376928,1621
+2026-11-13,software,3D vision and point clouds,concept,0.0012338062924120913,1621
+2026-11-13,software,Motion planning,concept,0.016656384947563233,1621
+2026-11-13,software,Control systems,concept,0.019123997532387416,1621
+2026-11-13,software,Kinematics and dynamics,concept,0.006169031462060457,1621
+2026-11-13,software,Robotic manipulation,concept,0.0,1621
+2026-11-13,software,Robot learning,concept,0.0024676125848241827,1621
+2026-11-13,software,Embedded systems,concept,0.08821714990746453,1621
+2026-11-13,software,Real-time systems,concept,0.033312769895126465,1621
+2026-11-13,software,"Robot sensors (LiDAR, radar, IMU)",concept,0.024059222702035782,1621
+2026-11-13,software,Hardware interfaces,tool,0.04626773596545342,1621
+2026-11-13,software,FPGA and hardware design,tool,0.010487353485502776,1621
+2026-11-13,software,Mechatronics and actuators,concept,0.015422578655151141,1621
+2026-11-13,software,"Guidance, navigation and control",concept,0.024059222702035782,1621
+2026-11-13,software,Safety-critical systems,concept,0.1634793337446021,1621
+2026-11-13,software,Hardware testing and validation,concept,0.05058605798889575,1621
+2026-11-13,software,Electrical engineering,concept,0.05737199259716225,1621
+2026-11-13,software,Autonomous vehicles,practice,0.08945095619987661,1621

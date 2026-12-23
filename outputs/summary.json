@@ -1,0 +1,63 @@
+{
+  "as_of": "2026-11-13",
+  "n_open": 3240,
+  "n_analyzed": 2695,
+  "n_ds": 772,
+  "n_sw": 1621,
+  "n_rob": 302,
+  "n_companies": 54,
+  "n_courses": 176,
+  "collection_dates": 3,
+  "history_postings": 2959,
+  "trend_span_days": 6,
+  "readiness": {
+    "MS Computational Data Science": {
+      "all_levels": 0.372,
+      "entry_mid": 0.3595
+    },
+    "MS Computer Science": {
+      "all_levels": 0.2224,
+      "entry_mid": 0.2362
+    },
+    "MS Robotics": {
+      "all_levels": 0.4144,
+      "entry_mid": 0.3897
+    }
+  },
+  "critical_gaps": {
+    "MS Computational Data Science": [
+      "Experimentation and A/B testing",
+      "Model evaluation",
+      "Large language models",
+      "APIs",
+      "ETL / data pipelines",
+      "Distributed systems",
+      "Backend development",
+      "Generative AI",
+      "Site reliability engineering",
+      "Safety-critical systems"
+    ],
+    "MS Computer Science": [
+      "Backend development",
+      "Site reliability engineering",
+      "APIs",
+      "Frontend development",
+      "Safety-critical systems",
+      "Performance optimization",
+      "Cloud computing",
+      "AI agents",
+      "Large language models"
+    ],
+    "MS Robotics": [
+      "Safety-critical systems",
+      "Embedded systems",
+      "Hardware testing and validation",
+      "Robot sensors (LiDAR, radar, IMU)",
+      "Electrical engineering",
+      "Guidance, navigation and control",
+      "Real-time systems",
+      "Sensor fusion",
+      "System design"
+    ]
+  }
+}
