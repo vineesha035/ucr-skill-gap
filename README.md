@@ -16,7 +16,7 @@ from the latest postings). Full written results: [`outputs/report.md`](outputs/r
 
 [![dashboard](docs/dashboard.png)](https://ucr-skill-gap.vercel.app)
 
-> **Status:** complete, tested (61 tests), and refreshed daily by GitHub Actions. Each run collects
+> **Status:** complete, tested (62 tests), and refreshed daily by GitHub Actions. Each run collects
 > postings, reruns the analysis, commits the results, and Vercel redeploys the dashboard.
 
 **Extraction accuracy:** 91.5% precision, 94.2% recall (F1 92.8%) on a stratified sample of 141
@@ -98,12 +98,15 @@ Workbook: [`data/labels/2026-11-13-label-sheet.xlsx`](data/labels/2026-11-13-lab
 
 ```bash
 pip install -e ".[dashboard,dev]"
-make test         # 61 tests
-make run          # writes outputs/report.md, 16 CSV/JSON tables, and 11 charts
-make dashboard    # local Streamlit dashboard (the public one is outputs/site/index.html)
+python -m pytest -q                 # 62 tests            (or: make test)
+python -m skillgap run              # report, 16 tables, 11 charts, dashboard page   (or: make run)
+streamlit run streamlit_app.py      # local interactive dashboard   (or: make dashboard)
 python -m skillgap extract "Experience with ROS 2, Kalman filters and C/C++"
 python -m skillgap discover --family robotics
 ```
+
+Run it on other data: `python -m skillgap run --curriculum my_catalog.csv --history my_shards/ --out results/`,
+and tune thresholds with `--high-demand`, `--well-taught`, and `--company-cap`.
 
 | Output | Contents |
 |---|---|

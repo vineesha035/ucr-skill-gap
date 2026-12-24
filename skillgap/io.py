@@ -15,7 +15,7 @@ CURRICULUM = ROOT / "data/raw/2026-11-06-ucr-ms-curriculum.csv"
 
 
 def raw_dir() -> Path:
-    """Folder with the full-text shards. Locally this is your clone of the private data repo."""
+    """Folder with the full-text shards. Defaults to data/history/new, override with SKILLGAP_RAW_DIR."""
     env = os.environ.get("SKILLGAP_RAW_DIR")
     if env:
         return Path(env)

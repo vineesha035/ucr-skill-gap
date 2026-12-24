@@ -157,6 +157,7 @@ TEMPLATE = r"""<!DOCTYPE html>
       <h2>Critical gaps</h2>
       <p class="note">Concepts in at least 10% of postings that fewer than half of graduates are likely to have studied.</p>
       <div id="gaps"></div>
+      <p class="note" id="overTaught" style="margin-top:12px"></p>
     </section>
   </div>
 
@@ -259,6 +260,9 @@ function render() {
     crit.slice(0, 12).map(x => `<tr><td>${esc(x.skill)}</td><td class="num">${pct(x.demand)}${bar(x.demand, C.blue)}</td>
       <td class="num">${pct(x.exposure)}${bar(x.exposure, C.orange)}</td></tr>`).join("") + `</table>` : `<p class="muted">None.</p>`;
 
+  const ot2 = concepts.filter(r => r.quadrant === "taught, low demand").sort((a, b) => b.exposure - a.exposure || a.demand - b.demand).slice(0, 5);
+  document.getElementById("overTaught").innerHTML = ot2.length
+    ? `<b>Taught but rarely requested:</b> ` + ot2.map(x => `${esc(x.skill)} (${pct(x.demand)} of postings)`).join(", ") : "";
   const rr = D.ready_role.filter(x => x.program === state.prog).sort((a, b) => b.readiness - a.readiness);
   embed("#roles", { height: 34 * rr.length, data:{values:rr},
     mark:{type:"bar", color:C.blue, cornerRadiusEnd:3, height:{band:0.6}},

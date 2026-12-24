@@ -58,12 +58,14 @@ def run(out_dir: Path = OUTPUTS, cfg: gap.GapConfig = gap.GapConfig(), max_share
     over_time.to_csv(out_dir / "demand_over_time.csv", index=False)
     trends.to_csv(out_dir / "skill_trends.csv", index=False)
     surface_form_counts(analyzed.description.tolist(), matcher).to_csv(out_dir / "surface_form_audit.csv", index=False)
+    queue_df = None
     if discover:
         queue = []
         for fam, g in analyzed.groupby("role_family"):
             queue += [{"role_family": fam, "term": t, "tfidf_weight": w}
                       for t, w in discover_terms(g.description.tolist(), matcher, top=40, min_df=0.03)]
-        pd.DataFrame(queue).to_csv(out_dir / "taxonomy_review_queue.csv", index=False)
+        queue_df = pd.DataFrame(queue)
+        queue_df.to_csv(out_dir / "taxonomy_review_queue.csv", index=False)
     cols = ["first_seen", "role_family", "role", "level", "company", "title", "location", "url"]
     export = analyzed[cols].copy()
     export["skills"] = analyzed.skills.map(lambda x: "; ".join(sorted(x)))
@@ -93,7 +95,7 @@ def run(out_dir: Path = OUTPUTS, cfg: gap.GapConfig = gap.GapConfig(), max_share
             "n_courses": int(cur.course_code.nunique()), "collection_dates": len(dates),
             "history_postings": int(len(kept)), "trend_span_days": int(trends.span_days.iloc[0]) if len(trends) else 0}
     report.write_markdown(out_dir / "report.md", scores_all, scores_early, ready_all, ready_early, meta,
-                          ready_role=ready_role, trends=trends)
+                          ready_role=ready_role, trends=trends, queue=queue_df)
     summary = {**meta,
                "readiness": {r.program: {"all_levels": round(r.readiness_all, 4), "entry_mid": round(r.readiness_early, 4)}
                              for r in ready_all.merge(ready_early, on="program", suffixes=("_all", "_early")).itertuples()},

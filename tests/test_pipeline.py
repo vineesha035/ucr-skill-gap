@@ -72,3 +72,24 @@ def test_end_to_end(tmp_path: Path):
     assert ds.loc["Experimentation and A/B testing", "quadrant"] == "critical gap"
     trends = pd.read_csv(out / "skill_trends.csv")
     assert set(trends.trend) == {"insufficient history"}   # one day of history is never called a trend
+
+
+def test_report_has_original_sections(tmp_path):
+    """The report keeps the sections a skill-gap report needs: headline, over-taught, recommendations, review queue."""
+    import pandas as pd
+    from skillgap import report
+    scores = pd.DataFrame([
+        {"program": "MS Robotics", "skill": "Embedded systems", "category": "Robotics and autonomy", "kind": "concept",
+         "demand": 0.38, "exposure": 0.0, "gap": 0.38, "quadrant": "critical gap", "courses": ""},
+        {"program": "MS Robotics", "skill": "Control systems", "category": "Robotics and autonomy", "kind": "concept",
+         "demand": 0.26, "exposure": 0.2, "gap": 0.06, "quadrant": "critical gap", "courses": "EE 151, ME 121, ME 220"},
+        {"program": "MS Robotics", "skill": "Kinematics and dynamics", "category": "Robotics and autonomy",
+         "kind": "concept", "demand": 0.04, "exposure": 0.9, "gap": -0.86, "quadrant": "taught, low demand",
+         "courses": "ME 220"}])
+    lines = report.recommendations(scores, None, "MS Robotics")
+    text = "\n".join(lines)
+    assert "no course description covers Embedded systems" in text
+    assert "EE 151 and ME 121 (+1 more)" in text
+    assert "Kinematics and dynamics" in text
+    ready = pd.DataFrame({"program": ["MS Robotics"], "readiness": [0.4]})
+    assert "2 critical gaps" in report.headline(scores, ready, None, None)[0]

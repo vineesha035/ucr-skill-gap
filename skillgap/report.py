@@ -240,7 +240,7 @@ def _table(df: pd.DataFrame) -> str:
 
 def write_markdown(path: Path, scores_all: pd.DataFrame, scores_early: pd.DataFrame, ready_all: pd.DataFrame,
                    ready_early: pd.DataFrame, meta: dict, ready_role: pd.DataFrame | None = None,
-                   trends: pd.DataFrame | None = None) -> None:
+                   trends: pd.DataFrame | None = None, queue: pd.DataFrame | None = None) -> None:
     out = [f"# Skill gap report ({meta['as_of']})", "",
            f"Postings analyzed: **{meta['n_analyzed']:,}** open company-board postings "
            f"({meta['n_ds']:,} data science, {meta['n_sw']:,} software, {meta['n_rob']:,} robotics) "
@@ -251,7 +251,9 @@ def write_markdown(path: Path, scores_all: pd.DataFrame, scores_early: pd.DataFr
            "covers it. A **critical gap** is a concept in at least 10% of postings that fewer than half of "
            "graduates are likely to have studied. Tools and practices are reported as demand only, because "
            "catalog descriptions do not list the tools a course uses.", "",
-           "## Readiness", "", "![readiness](figures/readiness.png)", ""]
+           "## Headline findings", ""]
+    out += headline(scores_all, ready_all, ready_role, trends)
+    out += ["", "## Readiness", "", "![readiness](figures/readiness.png)", ""]
     r = ready_all.merge(ready_early, on="program", suffixes=("_all", "_early"))
     out.append(_table(pd.DataFrame({"Program": r.program.map(SHORT),
                                     "All postings": r.readiness_all.map("{:.0%}".format),
@@ -266,6 +268,12 @@ def write_markdown(path: Path, scores_all: pd.DataFrame, scores_early: pd.DataFr
                 "Exposure": g.exposure.map("{:.0%}".format), "Covering courses": g.courses.replace("", "none")})), ""]
         wc = scores_all[(scores_all.program == prog) & (scores_all.quadrant == "well covered")].skill
         out += [f"Well covered: {', '.join(wc) or 'none'}.", ""]
+        tl = taught_low(scores_all, prog)
+        if len(tl):
+            out += ["**Taught but rarely requested** (exposure at least 50%, under 10% of postings)", "",
+                    _table(pd.DataFrame({"Skill": tl.skill, "Demand": tl.demand.map("{:.0%}".format),
+                                         "Exposure": tl.exposure.map("{:.0%}".format),
+                                         "Courses": tl.courses})), ""]
     if ready_role is not None and len(ready_role):
         out += ["## Readiness by job role", "", "![roles](figures/readiness_by_role.png)", "",
                 "![role mix](figures/roles.png)", "",
@@ -297,6 +305,19 @@ def write_markdown(path: Path, scores_all: pd.DataFrame, scores_early: pd.DataFr
                                              "First": mv.demand_first.map("{:.0%}".format),
                                              "Latest": mv.demand_last.map("{:.0%}".format),
                                              "q": mv.q_value.map("{:.3f}".format), "Trend": mv.trend})), ""]
+    out += ["## Recommendations", "",
+            "Derived mechanically from the scores above. They point at where the catalog and the job market "
+            "disagree, not at a verdict on any course.", ""]
+    for prog in SHORT:
+        out += [f"**{SHORT[prog]}**", ""] + recommendations(scores_all, ready_role, prog) + [""]
+    if queue is not None and len(queue):
+        out += ["## Taxonomy review queue", "",
+                "Frequent terms (TF-IDF over 1 to 3 word phrases) that no taxonomy alias covers. Each run "
+                "writes the full list to `taxonomy_review_queue.csv` to review for new skills.", ""]
+        for fam, g in queue.groupby("role_family"):
+            terms = [t for t in g.term if len(str(t)) > 2][:12]
+            out += [f"- **{FAMILY[fam]}:** {', '.join(terms)}"]
+        out += [""]
     out += ["## Tools and practices in demand", "", "![tools](figures/tools_demand.png)", "",
             "## Skill categories by role family", "", "![categories](figures/category_heatmap.png)", "",
             "## Collection over time", "", "![time](figures/postings_over_time.png)", "",
@@ -309,3 +330,62 @@ def write_markdown(path: Path, scores_all: pd.DataFrame, scores_early: pd.DataFr
             "companies and well-funded startups. Each employer is capped at 10% of a role family.",
             "- Robotics has the smallest sample, so its percentages move more between collection days.", ""]
     path.write_text("\n".join(out), encoding="utf-8")
+
+
+def taught_low(scores: pd.DataFrame, prog: str, n: int = 6) -> pd.DataFrame:
+    g = scores[(scores.program == prog) & (scores.quadrant == "taught, low demand")]
+    return g.sort_values(["exposure", "demand"], ascending=[False, True]).head(n)
+
+
+def headline(scores: pd.DataFrame, ready: pd.DataFrame, ready_role: pd.DataFrame | None,
+             trends: pd.DataFrame | None) -> list[str]:
+    lines = []
+    for r in ready.sort_values("readiness", ascending=False).itertuples():
+        crit = scores[(scores.program == r.program) & (scores.quadrant == "critical gap")]
+        top = crit.head(3)
+        lines.append(f"- **{SHORT[r.program]}:** readiness {r.readiness:.0%}, {len(crit)} critical gaps, led by "
+                     + ", ".join(f"{x.skill} ({x.demand:.0%} of postings, {x.exposure:.0%} exposure)"
+                                 for x in top.itertuples()) + ".")
+    if ready_role is not None and len(ready_role):
+        lo, hi = ready_role.loc[ready_role.readiness.idxmin()], ready_role.loc[ready_role.readiness.idxmax()]
+        lines.append(f"- Across all three programs, readiness is highest for {hi.role} roles in "
+                     f"{SHORT[hi.program]} ({hi.readiness:.0%}) and lowest for {lo.role} roles in "
+                     f"{SHORT[lo.program]} ({lo.readiness:.0%}).")
+    if trends is not None and len(trends) and int(trends.span_days.iloc[0]) >= 14:
+        n = int(trends.trend.isin(["emerging", "declining"]).sum())
+        lines.append(f"- Over {int(trends.span_days.iloc[0])} days of daily collection, "
+                     + (f"{n} skill demand changes were statistically significant." if n else
+                        "no skill's demand changed significantly after correcting for multiple tests."))
+    return lines
+
+
+def recommendations(scores: pd.DataFrame, ready_role: pd.DataFrame | None, prog: str) -> list[str]:
+    s = scores[scores.program == prog]
+    crit = s[s.quadrant == "critical gap"]
+    lines = []
+    uncovered = crit[crit.exposure == 0]
+    for cat, g in uncovered.groupby("category", sort=False):
+        lines.append(f"- **{cat}:** no course description covers {', '.join(g.skill)}. Candidates for a new "
+                     "course, a module in an existing core course, or an approved outside elective.")
+    thin = crit[crit.exposure > 0].sort_values("demand", ascending=False)
+    if len(thin):
+        def codes(c: str) -> str:
+            parts = [x.strip() for x in str(c).split(",") if x.strip()]
+            return " and ".join(parts[:2]) + (f" (+{len(parts) - 2} more)" if len(parts) > 2 else "")
+        lines.append("- **Raise exposure:** " + ", ".join(
+            f"{x.skill} ({x.demand:.0%} of postings) is in {codes(x.courses)} but reaches {x.exposure:.0%} of graduates"
+            for x in thin.head(3).itertuples())
+            + ". None of these is in a required course. Moving the content into a core course or a pick-one option "
+            "raises exposure most.")
+    tl = taught_low(s.assign(program=prog), prog, 4)
+    if len(tl):
+        lines.append("- **Rarely requested:** " + ", ".join(tl.skill) + " have high exposure but appear in under "
+                     "10% of postings. Worth a look when electives are reviewed, though foundational topics are "
+                     "often prerequisites rather than job-posting keywords.")
+    if ready_role is not None and len(ready_role):
+        rr = ready_role[ready_role.program == prog]
+        if len(rr):
+            lo = rr.loc[rr.readiness.idxmin()]
+            lines.append(f"- **Weakest role fit:** {lo.role} ({lo.readiness:.0%} readiness). Students targeting it "
+                         "should plan electives and projects around the role's gaps on the dashboard.")
+    return lines

@@ -218,8 +218,8 @@ Hardware interfaces,uart,34
 High-performance computing,high-performance computing,33
 Distributed training,ray,33
 Distributed systems,fault tolerance,33
-Recommender systems,recommendation systems,33
 Embeddings and vector search,embeddings,33
+Recommender systems,recommendation systems,33
 dbt,dbt,33
 Large language models,foundation model,32
 Mobile development,react native,32
@@ -237,8 +237,8 @@ Frontend development,css,30
 Classical ML methods,clustering,30
 Version control (Git),gitlab,30
 Autonomous vehicles,self-driving,30
-CI/CD,github actions,29
 Prompt engineering,prompt engineering,29
+CI/CD,github actions,29
 Big data,petabyte,29
 MLOps,mlops,29
 Distributed systems,distributed system,29
@@ -286,8 +286,8 @@ AWS,ec2,23
 Kubernetes,k8s,23
 BI tools,tableau,23
 Ruby,ruby on rails,23
-Mechatronics and actuators,actuator,23
 Safety-critical systems,functional safety,23
+Mechatronics and actuators,actuator,23
 AI agents,tool-calling,22
 Model evaluation,llm evaluation,22
 Observability,opentelemetry,22
@@ -363,8 +363,8 @@ Kinematics and dynamics,kinematics,15
 Robot learning,imitation learning,15
 Relational databases,query optimization,14
 scikit-learn,scikit-learn,14
-Embeddings and vector search,vector search,14
 Inference optimization,vllm,14
+Embeddings and vector search,vector search,14
 Site reliability engineering,slo,14
 Compilers and programming languages,compiler,14
 State estimation,particle filters,14
@@ -413,8 +413,8 @@ Distributed training,fsdp,10
 Relational databases,database internals,10
 AWS,amazon web services,10
 Motion planning,planning algorithms,10
-Search and ranking,ranking systems,10
 GPU programming (CUDA),gpu kernels,10
+Search and ranking,ranking systems,10
 Machine learning,machine-learning,10
 Multimodal models,vision-language models,10
 CI/CD,continuous deployment,10
@@ -475,16 +475,16 @@ BI tools,metabase,7
 Software testing,integration tests,7
 Compilers and programming languages,static analysis,7
 Experimentation and A/B testing,experiment design,7
-Observability,logging and monitoring,7
 AWS,lambda,7
+Observability,logging and monitoring,7
 Hardware testing and validation,hardware testing,7
 Deep learning,deep neural,7
 Robot learning,learning from demonstration,7
 Robot learning,vision-language-action,7
 Safety-critical systems,do-178,7
-3D vision and point clouds,3d reconstruction,7
 Computer vision,object tracking,7
 Computer vision,semantic segmentation,7
+3D vision and point clouds,3d reconstruction,7
 Distributed systems,fault tolerant,7
 High-performance computing,parallel programming,7
 Distributed training,multi-node training,6
@@ -565,8 +565,8 @@ State estimation,ekf,4
 3D vision and point clouds,point clouds,4
 Hardware testing and validation,test and validation,4
 Classical ML methods,unsupervised learning,4
-"Robot sensors (LiDAR, radar, IMU)",imus,4
 3D vision and point clouds,camera calibration,4
+"Robot sensors (LiDAR, radar, IMU)",imus,4
 Probability and Bayesian methods,markov,4
 Robot learning,robot learning,4
 Distributed query engines,duckdb,4
@@ -594,8 +594,8 @@ Control systems,optimal control,3
 Networking,computer networking,3
 3D vision and point clouds,gaussian splatting,3
 Embedded systems,embedded-software,3
-BI tools,power bi,3
 Data modeling,dimensional modeling,3
+BI tools,power bi,3
 3D vision and point clouds,3d vision,3
 Frontend development,reactjs,3
 Kinematics and dynamics,inverse kinematics,3
@@ -667,8 +667,8 @@ Mathematical optimization,combinatorial optimization,1
 Recommender systems,recommender-systems,1
 Distributed training,distributed-training,1
 Generative AI,gen-ai,1
-Graph databases,neo4j,1
 Graph databases,graph databases,1
+Graph databases,neo4j,1
 Compilers and programming languages,program analysis,1
 Embeddings and vector search,faiss,1
 Workflow orchestration,luigi,1
@@ -711,11 +711,11 @@ Site reliability engineering,incident-management,1
 Diffusion models,diffusion model,1
 ETL / data pipelines,data-pipelines,1
 Deep learning,neural-network,1
-Robot learning,behavior cloning,1
 Robotic manipulation,dexterous manipulation,1
+Robot learning,behavior cloning,1
 Control systems,model predictive control,1
-Embeddings and vector search,weaviate,1
 Model serving,triton inference,1
+Embeddings and vector search,weaviate,1
 Robot learning,learning-from-demonstration,1
 Autonomous vehicles,autonomous-vehicle,1
 Generative AI,generative-ai,1
