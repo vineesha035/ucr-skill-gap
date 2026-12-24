@@ -273,143 +273,143 @@ data_science,AI platform engineer,Safety-critical systems,concept,0.160919540229
 data_science,AI platform engineer,Hardware testing and validation,concept,0.028735632183908046,174
 data_science,AI platform engineer,Electrical engineering,concept,0.13218390804597702,174
 data_science,AI platform engineer,Autonomous vehicles,practice,0.05747126436781609,174
-data_science,Data analyst,Python,tool,0.875,8
-data_science,Data analyst,SQL,tool,1.0,8
-data_science,Data analyst,Java,tool,0.0,8
-data_science,Data analyst,C++,tool,0.0,8
-data_science,Data analyst,C,tool,0.0,8
-data_science,Data analyst,Go,tool,0.0,8
-data_science,Data analyst,Rust,tool,0.0,8
-data_science,Data analyst,Scala,tool,0.0,8
-data_science,Data analyst,Kotlin,tool,0.0,8
-data_science,Data analyst,TypeScript,tool,0.0,8
-data_science,Data analyst,JavaScript,tool,0.0,8
-data_science,Data analyst,C#,tool,0.0,8
-data_science,Data analyst,R,tool,0.25,8
-data_science,Data analyst,MATLAB,tool,0.125,8
-data_science,Data analyst,Bash / shell,tool,0.0,8
-data_science,Data analyst,Ruby,tool,0.0,8
-data_science,Data analyst,Swift,tool,0.0,8
-data_science,Data analyst,Machine learning,concept,0.25,8
-data_science,Data analyst,Deep learning,concept,0.0,8
-data_science,Data analyst,Reinforcement learning,concept,0.0,8
-data_science,Data analyst,Statistics,concept,0.75,8
-data_science,Data analyst,Probability and Bayesian methods,concept,0.0,8
-data_science,Data analyst,Experimentation and A/B testing,concept,0.375,8
-data_science,Data analyst,Causal inference,concept,0.5,8
-data_science,Data analyst,Time series and forecasting,concept,0.125,8
-data_science,Data analyst,Recommender systems,concept,0.0,8
-data_science,Data analyst,Search and ranking,concept,0.0,8
-data_science,Data analyst,Anomaly detection,concept,0.0,8
-data_science,Data analyst,Mathematical optimization,concept,0.0,8
-data_science,Data analyst,Linear algebra,concept,0.0,8
-data_science,Data analyst,Classical ML methods,concept,0.25,8
-data_science,Data analyst,Feature engineering,concept,0.25,8
-data_science,Data analyst,Data mining,concept,0.0,8
-data_science,Data analyst,Large language models,concept,0.125,8
-data_science,Data analyst,Generative AI,concept,0.0,8
-data_science,Data analyst,Fine-tuning and post-training,concept,0.0,8
-data_science,Data analyst,Retrieval-augmented generation,concept,0.0,8
-data_science,Data analyst,Prompt engineering,concept,0.0,8
-data_science,Data analyst,Embeddings and vector search,concept,0.0,8
-data_science,Data analyst,AI agents,concept,0.25,8
-data_science,Data analyst,LLM frameworks,tool,0.0,8
-data_science,Data analyst,Model evaluation,concept,0.0,8
-data_science,Data analyst,Transformers,concept,0.0,8
-data_science,Data analyst,Diffusion models,concept,0.0,8
-data_science,Data analyst,Multimodal models,concept,0.0,8
-data_science,Data analyst,NLP,concept,0.0,8
-data_science,Data analyst,Inference optimization,concept,0.0,8
-data_science,Data analyst,PyTorch,tool,0.0,8
-data_science,Data analyst,TensorFlow,tool,0.0,8
-data_science,Data analyst,JAX,tool,0.0,8
-data_science,Data analyst,scikit-learn,tool,0.25,8
-data_science,Data analyst,Hugging Face,tool,0.0,8
-data_science,Data analyst,Gradient boosting libraries,tool,0.25,8
-data_science,Data analyst,GPU programming (CUDA),tool,0.0,8
-data_science,Data analyst,Model serving,tool,0.0,8
-data_science,Data analyst,MLOps,tool,0.25,8
-data_science,Data analyst,Distributed training,concept,0.0,8
-data_science,Data analyst,Spark,tool,0.125,8
-data_science,Data analyst,Kafka and streaming,tool,0.0,8
-data_science,Data analyst,Workflow orchestration,tool,0.0,8
-data_science,Data analyst,dbt,tool,0.0,8
-data_science,Data analyst,ETL / data pipelines,concept,0.25,8
-data_science,Data analyst,Data warehousing,tool,0.25,8
-data_science,Data analyst,Databricks and lakehouse,tool,0.0,8
-data_science,Data analyst,Data modeling,concept,0.25,8
-data_science,Data analyst,Hadoop ecosystem,tool,0.0,8
-data_science,Data analyst,Distributed query engines,tool,0.0,8
-data_science,Data analyst,Big data,concept,0.0,8
-data_science,Data analyst,PostgreSQL,tool,0.0,8
-data_science,Data analyst,MySQL,tool,0.0,8
-data_science,Data analyst,NoSQL databases,tool,0.0,8
-data_science,Data analyst,Redis,tool,0.0,8
-data_science,Data analyst,Elasticsearch,tool,0.0,8
-data_science,Data analyst,ClickHouse,tool,0.0,8
-data_science,Data analyst,Relational databases,concept,0.0,8
-data_science,Data analyst,Graph databases,concept,0.0,8
-data_science,Data analyst,AWS,tool,0.0,8
-data_science,Data analyst,GCP,tool,0.0,8
-data_science,Data analyst,Azure,tool,0.0,8
-data_science,Data analyst,Kubernetes,tool,0.0,8
-data_science,Data analyst,Docker and containers,tool,0.0,8
-data_science,Data analyst,Infrastructure as code,tool,0.0,8
-data_science,Data analyst,CI/CD,tool,0.25,8
-data_science,Data analyst,Linux,tool,0.0,8
-data_science,Data analyst,Observability,tool,0.0,8
-data_science,Data analyst,Cloud computing,concept,0.0,8
-data_science,Data analyst,High-performance computing,concept,0.0,8
-data_science,Data analyst,Distributed systems,concept,0.0,8
-data_science,Data analyst,System design,concept,0.0,8
-data_science,Data analyst,Microservices,concept,0.0,8
-data_science,Data analyst,APIs,concept,0.0,8
-data_science,Data analyst,Concurrency,concept,0.0,8
-data_science,Data analyst,Software testing,practice,0.0,8
-data_science,Data analyst,Version control (Git),tool,0.375,8
-data_science,Data analyst,Code review,practice,0.375,8
-data_science,Data analyst,Debugging,practice,0.125,8
-data_science,Data analyst,Performance optimization,concept,0.0,8
-data_science,Data analyst,Frontend development,concept,0.0,8
-data_science,Data analyst,Backend development,concept,0.0,8
-data_science,Data analyst,Mobile development,concept,0.0,8
-data_science,Data analyst,Security engineering,concept,0.0,8
-data_science,Data analyst,Networking,concept,0.0,8
-data_science,Data analyst,Compilers and programming languages,concept,0.0,8
-data_science,Data analyst,Operating systems,concept,0.0,8
-data_science,Data analyst,Agile practices,practice,0.0,8
-data_science,Data analyst,Site reliability engineering,concept,0.0,8
-data_science,Data analyst,Data visualization,concept,0.125,8
-data_science,Data analyst,BI tools,tool,0.375,8
-data_science,Data analyst,Dashboards,concept,0.625,8
-data_science,Data analyst,Excel / spreadsheets,tool,0.0,8
-data_science,Data analyst,Pandas / NumPy,tool,0.25,8
-data_science,Data analyst,Data analysis,concept,1.0,8
-data_science,Data analyst,Data science ethics and privacy,concept,0.0,8
-data_science,Data analyst,ROS,tool,0.0,8
-data_science,Data analyst,Robotics simulation,concept,0.0,8
-data_science,Data analyst,SLAM and localization,concept,0.0,8
-data_science,Data analyst,State estimation,concept,0.0,8
-data_science,Data analyst,Sensor fusion,concept,0.0,8
-data_science,Data analyst,Perception,concept,0.0,8
-data_science,Data analyst,Computer vision,concept,0.0,8
-data_science,Data analyst,3D vision and point clouds,concept,0.0,8
-data_science,Data analyst,Motion planning,concept,0.0,8
-data_science,Data analyst,Control systems,concept,0.0,8
-data_science,Data analyst,Kinematics and dynamics,concept,0.0,8
-data_science,Data analyst,Robotic manipulation,concept,0.0,8
-data_science,Data analyst,Robot learning,concept,0.0,8
-data_science,Data analyst,Embedded systems,concept,0.0,8
-data_science,Data analyst,Real-time systems,concept,0.0,8
-data_science,Data analyst,"Robot sensors (LiDAR, radar, IMU)",concept,0.0,8
-data_science,Data analyst,Hardware interfaces,tool,0.0,8
-data_science,Data analyst,FPGA and hardware design,tool,0.0,8
-data_science,Data analyst,Mechatronics and actuators,concept,0.0,8
-data_science,Data analyst,"Guidance, navigation and control",concept,0.0,8
-data_science,Data analyst,Safety-critical systems,concept,0.0,8
-data_science,Data analyst,Hardware testing and validation,concept,0.0,8
-data_science,Data analyst,Electrical engineering,concept,0.0,8
-data_science,Data analyst,Autonomous vehicles,practice,0.0,8
+data_science,Data analyst,Python,tool,0.8571428571428571,7
+data_science,Data analyst,SQL,tool,1.0,7
+data_science,Data analyst,Java,tool,0.0,7
+data_science,Data analyst,C++,tool,0.0,7
+data_science,Data analyst,C,tool,0.0,7
+data_science,Data analyst,Go,tool,0.0,7
+data_science,Data analyst,Rust,tool,0.0,7
+data_science,Data analyst,Scala,tool,0.0,7
+data_science,Data analyst,Kotlin,tool,0.0,7
+data_science,Data analyst,TypeScript,tool,0.0,7
+data_science,Data analyst,JavaScript,tool,0.0,7
+data_science,Data analyst,C#,tool,0.0,7
+data_science,Data analyst,R,tool,0.2857142857142857,7
+data_science,Data analyst,MATLAB,tool,0.14285714285714285,7
+data_science,Data analyst,Bash / shell,tool,0.0,7
+data_science,Data analyst,Ruby,tool,0.0,7
+data_science,Data analyst,Swift,tool,0.0,7
+data_science,Data analyst,Machine learning,concept,0.14285714285714285,7
+data_science,Data analyst,Deep learning,concept,0.0,7
+data_science,Data analyst,Reinforcement learning,concept,0.0,7
+data_science,Data analyst,Statistics,concept,0.7142857142857143,7
+data_science,Data analyst,Probability and Bayesian methods,concept,0.0,7
+data_science,Data analyst,Experimentation and A/B testing,concept,0.2857142857142857,7
+data_science,Data analyst,Causal inference,concept,0.42857142857142855,7
+data_science,Data analyst,Time series and forecasting,concept,0.14285714285714285,7
+data_science,Data analyst,Recommender systems,concept,0.0,7
+data_science,Data analyst,Search and ranking,concept,0.0,7
+data_science,Data analyst,Anomaly detection,concept,0.0,7
+data_science,Data analyst,Mathematical optimization,concept,0.0,7
+data_science,Data analyst,Linear algebra,concept,0.0,7
+data_science,Data analyst,Classical ML methods,concept,0.14285714285714285,7
+data_science,Data analyst,Feature engineering,concept,0.14285714285714285,7
+data_science,Data analyst,Data mining,concept,0.0,7
+data_science,Data analyst,Large language models,concept,0.14285714285714285,7
+data_science,Data analyst,Generative AI,concept,0.0,7
+data_science,Data analyst,Fine-tuning and post-training,concept,0.0,7
+data_science,Data analyst,Retrieval-augmented generation,concept,0.0,7
+data_science,Data analyst,Prompt engineering,concept,0.0,7
+data_science,Data analyst,Embeddings and vector search,concept,0.0,7
+data_science,Data analyst,AI agents,concept,0.14285714285714285,7
+data_science,Data analyst,LLM frameworks,tool,0.0,7
+data_science,Data analyst,Model evaluation,concept,0.0,7
+data_science,Data analyst,Transformers,concept,0.0,7
+data_science,Data analyst,Diffusion models,concept,0.0,7
+data_science,Data analyst,Multimodal models,concept,0.0,7
+data_science,Data analyst,NLP,concept,0.0,7
+data_science,Data analyst,Inference optimization,concept,0.0,7
+data_science,Data analyst,PyTorch,tool,0.0,7
+data_science,Data analyst,TensorFlow,tool,0.0,7
+data_science,Data analyst,JAX,tool,0.0,7
+data_science,Data analyst,scikit-learn,tool,0.14285714285714285,7
+data_science,Data analyst,Hugging Face,tool,0.0,7
+data_science,Data analyst,Gradient boosting libraries,tool,0.14285714285714285,7
+data_science,Data analyst,GPU programming (CUDA),tool,0.0,7
+data_science,Data analyst,Model serving,tool,0.0,7
+data_science,Data analyst,MLOps,tool,0.14285714285714285,7
+data_science,Data analyst,Distributed training,concept,0.0,7
+data_science,Data analyst,Spark,tool,0.14285714285714285,7
+data_science,Data analyst,Kafka and streaming,tool,0.0,7
+data_science,Data analyst,Workflow orchestration,tool,0.0,7
+data_science,Data analyst,dbt,tool,0.0,7
+data_science,Data analyst,ETL / data pipelines,concept,0.2857142857142857,7
+data_science,Data analyst,Data warehousing,tool,0.14285714285714285,7
+data_science,Data analyst,Databricks and lakehouse,tool,0.0,7
+data_science,Data analyst,Data modeling,concept,0.2857142857142857,7
+data_science,Data analyst,Hadoop ecosystem,tool,0.0,7
+data_science,Data analyst,Distributed query engines,tool,0.0,7
+data_science,Data analyst,Big data,concept,0.0,7
+data_science,Data analyst,PostgreSQL,tool,0.0,7
+data_science,Data analyst,MySQL,tool,0.0,7
+data_science,Data analyst,NoSQL databases,tool,0.0,7
+data_science,Data analyst,Redis,tool,0.0,7
+data_science,Data analyst,Elasticsearch,tool,0.0,7
+data_science,Data analyst,ClickHouse,tool,0.0,7
+data_science,Data analyst,Relational databases,concept,0.0,7
+data_science,Data analyst,Graph databases,concept,0.0,7
+data_science,Data analyst,AWS,tool,0.0,7
+data_science,Data analyst,GCP,tool,0.0,7
+data_science,Data analyst,Azure,tool,0.0,7
+data_science,Data analyst,Kubernetes,tool,0.0,7
+data_science,Data analyst,Docker and containers,tool,0.0,7
+data_science,Data analyst,Infrastructure as code,tool,0.0,7
+data_science,Data analyst,CI/CD,tool,0.14285714285714285,7
+data_science,Data analyst,Linux,tool,0.0,7
+data_science,Data analyst,Observability,tool,0.0,7
+data_science,Data analyst,Cloud computing,concept,0.0,7
+data_science,Data analyst,High-performance computing,concept,0.0,7
+data_science,Data analyst,Distributed systems,concept,0.0,7
+data_science,Data analyst,System design,concept,0.0,7
+data_science,Data analyst,Microservices,concept,0.0,7
+data_science,Data analyst,APIs,concept,0.0,7
+data_science,Data analyst,Concurrency,concept,0.0,7
+data_science,Data analyst,Software testing,practice,0.0,7
+data_science,Data analyst,Version control (Git),tool,0.2857142857142857,7
+data_science,Data analyst,Code review,practice,0.2857142857142857,7
+data_science,Data analyst,Debugging,practice,0.14285714285714285,7
+data_science,Data analyst,Performance optimization,concept,0.0,7
+data_science,Data analyst,Frontend development,concept,0.0,7
+data_science,Data analyst,Backend development,concept,0.0,7
+data_science,Data analyst,Mobile development,concept,0.0,7
+data_science,Data analyst,Security engineering,concept,0.0,7
+data_science,Data analyst,Networking,concept,0.0,7
+data_science,Data analyst,Compilers and programming languages,concept,0.0,7
+data_science,Data analyst,Operating systems,concept,0.0,7
+data_science,Data analyst,Agile practices,practice,0.0,7
+data_science,Data analyst,Site reliability engineering,concept,0.0,7
+data_science,Data analyst,Data visualization,concept,0.14285714285714285,7
+data_science,Data analyst,BI tools,tool,0.2857142857142857,7
+data_science,Data analyst,Dashboards,concept,0.7142857142857143,7
+data_science,Data analyst,Excel / spreadsheets,tool,0.0,7
+data_science,Data analyst,Pandas / NumPy,tool,0.14285714285714285,7
+data_science,Data analyst,Data analysis,concept,1.0,7
+data_science,Data analyst,Data science ethics and privacy,concept,0.0,7
+data_science,Data analyst,ROS,tool,0.0,7
+data_science,Data analyst,Robotics simulation,concept,0.0,7
+data_science,Data analyst,SLAM and localization,concept,0.0,7
+data_science,Data analyst,State estimation,concept,0.0,7
+data_science,Data analyst,Sensor fusion,concept,0.0,7
+data_science,Data analyst,Perception,concept,0.0,7
+data_science,Data analyst,Computer vision,concept,0.0,7
+data_science,Data analyst,3D vision and point clouds,concept,0.0,7
+data_science,Data analyst,Motion planning,concept,0.0,7
+data_science,Data analyst,Control systems,concept,0.0,7
+data_science,Data analyst,Kinematics and dynamics,concept,0.0,7
+data_science,Data analyst,Robotic manipulation,concept,0.0,7
+data_science,Data analyst,Robot learning,concept,0.0,7
+data_science,Data analyst,Embedded systems,concept,0.0,7
+data_science,Data analyst,Real-time systems,concept,0.0,7
+data_science,Data analyst,"Robot sensors (LiDAR, radar, IMU)",concept,0.0,7
+data_science,Data analyst,Hardware interfaces,tool,0.0,7
+data_science,Data analyst,FPGA and hardware design,tool,0.0,7
+data_science,Data analyst,Mechatronics and actuators,concept,0.0,7
+data_science,Data analyst,"Guidance, navigation and control",concept,0.0,7
+data_science,Data analyst,Safety-critical systems,concept,0.0,7
+data_science,Data analyst,Hardware testing and validation,concept,0.0,7
+data_science,Data analyst,Electrical engineering,concept,0.0,7
+data_science,Data analyst,Autonomous vehicles,practice,0.0,7
 data_science,Data engineer,Python,tool,0.8043478260869565,46
 data_science,Data engineer,SQL,tool,0.782608695652174,46
 data_science,Data engineer,Java,tool,0.30434782608695654,46
@@ -547,280 +547,280 @@ data_science,Data engineer,Safety-critical systems,concept,0.06521739130434782,4
 data_science,Data engineer,Hardware testing and validation,concept,0.0,46
 data_science,Data engineer,Electrical engineering,concept,0.06521739130434782,46
 data_science,Data engineer,Autonomous vehicles,practice,0.021739130434782608,46
-data_science,Data scientist,Python,tool,0.8313253012048193,83
-data_science,Data scientist,SQL,tool,0.6385542168674698,83
-data_science,Data scientist,Java,tool,0.024096385542168676,83
-data_science,Data scientist,C++,tool,0.04819277108433735,83
-data_science,Data scientist,C,tool,0.012048192771084338,83
-data_science,Data scientist,Go,tool,0.012048192771084338,83
-data_science,Data scientist,Rust,tool,0.012048192771084338,83
-data_science,Data scientist,Scala,tool,0.012048192771084338,83
-data_science,Data scientist,Kotlin,tool,0.0,83
-data_science,Data scientist,TypeScript,tool,0.0,83
-data_science,Data scientist,JavaScript,tool,0.0,83
-data_science,Data scientist,C#,tool,0.0,83
-data_science,Data scientist,R,tool,0.2289156626506024,83
-data_science,Data scientist,MATLAB,tool,0.024096385542168676,83
-data_science,Data scientist,Bash / shell,tool,0.0,83
-data_science,Data scientist,Ruby,tool,0.0,83
-data_science,Data scientist,Swift,tool,0.0,83
-data_science,Data scientist,Machine learning,concept,0.7228915662650602,83
-data_science,Data scientist,Deep learning,concept,0.10843373493975904,83
-data_science,Data scientist,Reinforcement learning,concept,0.03614457831325301,83
-data_science,Data scientist,Statistics,concept,0.6506024096385542,83
-data_science,Data scientist,Probability and Bayesian methods,concept,0.04819277108433735,83
-data_science,Data scientist,Experimentation and A/B testing,concept,0.5662650602409639,83
-data_science,Data scientist,Causal inference,concept,0.5421686746987951,83
-data_science,Data scientist,Time series and forecasting,concept,0.18072289156626506,83
-data_science,Data scientist,Recommender systems,concept,0.04819277108433735,83
-data_science,Data scientist,Search and ranking,concept,0.060240963855421686,83
-data_science,Data scientist,Anomaly detection,concept,0.04819277108433735,83
-data_science,Data scientist,Mathematical optimization,concept,0.24096385542168675,83
-data_science,Data scientist,Linear algebra,concept,0.0,83
-data_science,Data scientist,Classical ML methods,concept,0.08433734939759036,83
-data_science,Data scientist,Feature engineering,concept,0.024096385542168676,83
-data_science,Data scientist,Data mining,concept,0.0,83
-data_science,Data scientist,Large language models,concept,0.1686746987951807,83
-data_science,Data scientist,Generative AI,concept,0.060240963855421686,83
-data_science,Data scientist,Fine-tuning and post-training,concept,0.14457831325301204,83
-data_science,Data scientist,Retrieval-augmented generation,concept,0.0,83
-data_science,Data scientist,Prompt engineering,concept,0.012048192771084338,83
-data_science,Data scientist,Embeddings and vector search,concept,0.024096385542168676,83
-data_science,Data scientist,AI agents,concept,0.1566265060240964,83
-data_science,Data scientist,LLM frameworks,tool,0.0,83
-data_science,Data scientist,Model evaluation,concept,0.1686746987951807,83
-data_science,Data scientist,Transformers,concept,0.0,83
-data_science,Data scientist,Diffusion models,concept,0.024096385542168676,83
-data_science,Data scientist,Multimodal models,concept,0.03614457831325301,83
-data_science,Data scientist,NLP,concept,0.03614457831325301,83
-data_science,Data scientist,Inference optimization,concept,0.0,83
-data_science,Data scientist,PyTorch,tool,0.03614457831325301,83
-data_science,Data scientist,TensorFlow,tool,0.012048192771084338,83
-data_science,Data scientist,JAX,tool,0.024096385542168676,83
-data_science,Data scientist,scikit-learn,tool,0.024096385542168676,83
-data_science,Data scientist,Hugging Face,tool,0.012048192771084338,83
-data_science,Data scientist,Gradient boosting libraries,tool,0.0,83
-data_science,Data scientist,GPU programming (CUDA),tool,0.0,83
-data_science,Data scientist,Model serving,tool,0.0,83
-data_science,Data scientist,MLOps,tool,0.0,83
-data_science,Data scientist,Distributed training,concept,0.0,83
-data_science,Data scientist,Spark,tool,0.14457831325301204,83
-data_science,Data scientist,Kafka and streaming,tool,0.0,83
-data_science,Data scientist,Workflow orchestration,tool,0.060240963855421686,83
-data_science,Data scientist,dbt,tool,0.04819277108433735,83
-data_science,Data scientist,ETL / data pipelines,concept,0.14457831325301204,83
-data_science,Data scientist,Data warehousing,tool,0.03614457831325301,83
-data_science,Data scientist,Databricks and lakehouse,tool,0.024096385542168676,83
-data_science,Data scientist,Data modeling,concept,0.04819277108433735,83
-data_science,Data scientist,Hadoop ecosystem,tool,0.060240963855421686,83
-data_science,Data scientist,Distributed query engines,tool,0.012048192771084338,83
-data_science,Data scientist,Big data,concept,0.0963855421686747,83
-data_science,Data scientist,PostgreSQL,tool,0.0,83
-data_science,Data scientist,MySQL,tool,0.0,83
-data_science,Data scientist,NoSQL databases,tool,0.0,83
-data_science,Data scientist,Redis,tool,0.0,83
-data_science,Data scientist,Elasticsearch,tool,0.0,83
-data_science,Data scientist,ClickHouse,tool,0.0,83
-data_science,Data scientist,Relational databases,concept,0.04819277108433735,83
-data_science,Data scientist,Graph databases,concept,0.0,83
-data_science,Data scientist,AWS,tool,0.0,83
-data_science,Data scientist,GCP,tool,0.0,83
-data_science,Data scientist,Azure,tool,0.0,83
-data_science,Data scientist,Kubernetes,tool,0.0,83
-data_science,Data scientist,Docker and containers,tool,0.0,83
-data_science,Data scientist,Infrastructure as code,tool,0.0,83
-data_science,Data scientist,CI/CD,tool,0.0,83
-data_science,Data scientist,Linux,tool,0.0,83
-data_science,Data scientist,Observability,tool,0.024096385542168676,83
-data_science,Data scientist,Cloud computing,concept,0.0,83
-data_science,Data scientist,High-performance computing,concept,0.0,83
-data_science,Data scientist,Distributed systems,concept,0.024096385542168676,83
-data_science,Data scientist,System design,concept,0.024096385542168676,83
-data_science,Data scientist,Microservices,concept,0.0,83
-data_science,Data scientist,APIs,concept,0.012048192771084338,83
-data_science,Data scientist,Concurrency,concept,0.0,83
-data_science,Data scientist,Software testing,practice,0.012048192771084338,83
-data_science,Data scientist,Version control (Git),tool,0.012048192771084338,83
-data_science,Data scientist,Code review,practice,0.03614457831325301,83
-data_science,Data scientist,Debugging,practice,0.012048192771084338,83
-data_science,Data scientist,Performance optimization,concept,0.04819277108433735,83
-data_science,Data scientist,Frontend development,concept,0.0,83
-data_science,Data scientist,Backend development,concept,0.0,83
-data_science,Data scientist,Mobile development,concept,0.0,83
-data_science,Data scientist,Security engineering,concept,0.03614457831325301,83
-data_science,Data scientist,Networking,concept,0.0,83
-data_science,Data scientist,Compilers and programming languages,concept,0.0,83
-data_science,Data scientist,Operating systems,concept,0.0,83
-data_science,Data scientist,Agile practices,practice,0.0,83
-data_science,Data scientist,Site reliability engineering,concept,0.03614457831325301,83
-data_science,Data scientist,Data visualization,concept,0.14457831325301204,83
-data_science,Data scientist,BI tools,tool,0.04819277108433735,83
-data_science,Data scientist,Dashboards,concept,0.14457831325301204,83
-data_science,Data scientist,Excel / spreadsheets,tool,0.0,83
-data_science,Data scientist,Pandas / NumPy,tool,0.012048192771084338,83
-data_science,Data scientist,Data analysis,concept,0.5421686746987951,83
-data_science,Data scientist,Data science ethics and privacy,concept,0.024096385542168676,83
-data_science,Data scientist,ROS,tool,0.0,83
-data_science,Data scientist,Robotics simulation,concept,0.13253012048192772,83
-data_science,Data scientist,SLAM and localization,concept,0.0,83
-data_science,Data scientist,State estimation,concept,0.0,83
-data_science,Data scientist,Sensor fusion,concept,0.03614457831325301,83
-data_science,Data scientist,Perception,concept,0.012048192771084338,83
-data_science,Data scientist,Computer vision,concept,0.060240963855421686,83
-data_science,Data scientist,3D vision and point clouds,concept,0.0,83
-data_science,Data scientist,Motion planning,concept,0.0,83
-data_science,Data scientist,Control systems,concept,0.024096385542168676,83
-data_science,Data scientist,Kinematics and dynamics,concept,0.0,83
-data_science,Data scientist,Robotic manipulation,concept,0.0,83
-data_science,Data scientist,Robot learning,concept,0.0,83
-data_science,Data scientist,Embedded systems,concept,0.0,83
-data_science,Data scientist,Real-time systems,concept,0.0,83
-data_science,Data scientist,"Robot sensors (LiDAR, radar, IMU)",concept,0.0,83
-data_science,Data scientist,Hardware interfaces,tool,0.012048192771084338,83
-data_science,Data scientist,FPGA and hardware design,tool,0.0,83
-data_science,Data scientist,Mechatronics and actuators,concept,0.0,83
-data_science,Data scientist,"Guidance, navigation and control",concept,0.0,83
-data_science,Data scientist,Safety-critical systems,concept,0.060240963855421686,83
-data_science,Data scientist,Hardware testing and validation,concept,0.012048192771084338,83
-data_science,Data scientist,Electrical engineering,concept,0.0,83
-data_science,Data scientist,Autonomous vehicles,practice,0.08433734939759036,83
-data_science,ML engineer,Python,tool,0.6153846153846154,195
-data_science,ML engineer,SQL,tool,0.11794871794871795,195
-data_science,ML engineer,Java,tool,0.12307692307692308,195
-data_science,ML engineer,C++,tool,0.2923076923076923,195
-data_science,ML engineer,C,tool,0.010256410256410256,195
-data_science,ML engineer,Go,tool,0.08717948717948718,195
-data_science,ML engineer,Rust,tool,0.05128205128205128,195
-data_science,ML engineer,Scala,tool,0.03076923076923077,195
-data_science,ML engineer,Kotlin,tool,0.02564102564102564,195
-data_science,ML engineer,TypeScript,tool,0.03076923076923077,195
-data_science,ML engineer,JavaScript,tool,0.020512820512820513,195
-data_science,ML engineer,C#,tool,0.005128205128205128,195
-data_science,ML engineer,R,tool,0.005128205128205128,195
-data_science,ML engineer,MATLAB,tool,0.010256410256410256,195
-data_science,ML engineer,Bash / shell,tool,0.0,195
-data_science,ML engineer,Ruby,tool,0.005128205128205128,195
-data_science,ML engineer,Swift,tool,0.0,195
-data_science,ML engineer,Machine learning,concept,0.9948717948717949,195
-data_science,ML engineer,Deep learning,concept,0.36923076923076925,195
-data_science,ML engineer,Reinforcement learning,concept,0.23076923076923078,195
-data_science,ML engineer,Statistics,concept,0.19487179487179487,195
-data_science,ML engineer,Probability and Bayesian methods,concept,0.06666666666666667,195
-data_science,ML engineer,Experimentation and A/B testing,concept,0.3230769230769231,195
-data_science,ML engineer,Causal inference,concept,0.046153846153846156,195
-data_science,ML engineer,Time series and forecasting,concept,0.05128205128205128,195
-data_science,ML engineer,Recommender systems,concept,0.18461538461538463,195
-data_science,ML engineer,Search and ranking,concept,0.09230769230769231,195
-data_science,ML engineer,Anomaly detection,concept,0.07692307692307693,195
-data_science,ML engineer,Mathematical optimization,concept,0.03076923076923077,195
-data_science,ML engineer,Linear algebra,concept,0.005128205128205128,195
-data_science,ML engineer,Classical ML methods,concept,0.14871794871794872,195
-data_science,ML engineer,Feature engineering,concept,0.18461538461538463,195
-data_science,ML engineer,Data mining,concept,0.05128205128205128,195
-data_science,ML engineer,Large language models,concept,0.5230769230769231,195
-data_science,ML engineer,Generative AI,concept,0.24102564102564103,195
-data_science,ML engineer,Fine-tuning and post-training,concept,0.2205128205128205,195
-data_science,ML engineer,Retrieval-augmented generation,concept,0.08717948717948718,195
-data_science,ML engineer,Prompt engineering,concept,0.03076923076923077,195
-data_science,ML engineer,Embeddings and vector search,concept,0.11794871794871795,195
-data_science,ML engineer,AI agents,concept,0.2153846153846154,195
-data_science,ML engineer,LLM frameworks,tool,0.010256410256410256,195
-data_science,ML engineer,Model evaluation,concept,0.20512820512820512,195
-data_science,ML engineer,Transformers,concept,0.09230769230769231,195
-data_science,ML engineer,Diffusion models,concept,0.020512820512820513,195
-data_science,ML engineer,Multimodal models,concept,0.18974358974358974,195
-data_science,ML engineer,NLP,concept,0.1282051282051282,195
-data_science,ML engineer,Inference optimization,concept,0.16923076923076924,195
-data_science,ML engineer,PyTorch,tool,0.46153846153846156,195
-data_science,ML engineer,TensorFlow,tool,0.2923076923076923,195
-data_science,ML engineer,JAX,tool,0.15897435897435896,195
-data_science,ML engineer,scikit-learn,tool,0.03076923076923077,195
-data_science,ML engineer,Hugging Face,tool,0.005128205128205128,195
-data_science,ML engineer,Gradient boosting libraries,tool,0.05641025641025641,195
-data_science,ML engineer,GPU programming (CUDA),tool,0.09230769230769231,195
-data_science,ML engineer,Model serving,tool,0.15384615384615385,195
-data_science,ML engineer,MLOps,tool,0.38461538461538464,195
-data_science,ML engineer,Distributed training,concept,0.2153846153846154,195
-data_science,ML engineer,Spark,tool,0.2205128205128205,195
-data_science,ML engineer,Kafka and streaming,tool,0.14358974358974358,195
-data_science,ML engineer,Workflow orchestration,tool,0.1076923076923077,195
-data_science,ML engineer,dbt,tool,0.005128205128205128,195
-data_science,ML engineer,ETL / data pipelines,concept,0.21025641025641026,195
-data_science,ML engineer,Data warehousing,tool,0.07179487179487179,195
-data_science,ML engineer,Databricks and lakehouse,tool,0.035897435897435895,195
-data_science,ML engineer,Data modeling,concept,0.015384615384615385,195
-data_science,ML engineer,Hadoop ecosystem,tool,0.046153846153846156,195
-data_science,ML engineer,Distributed query engines,tool,0.010256410256410256,195
-data_science,ML engineer,Big data,concept,0.11794871794871795,195
-data_science,ML engineer,PostgreSQL,tool,0.015384615384615385,195
-data_science,ML engineer,MySQL,tool,0.010256410256410256,195
-data_science,ML engineer,NoSQL databases,tool,0.020512820512820513,195
-data_science,ML engineer,Redis,tool,0.02564102564102564,195
-data_science,ML engineer,Elasticsearch,tool,0.010256410256410256,195
-data_science,ML engineer,ClickHouse,tool,0.020512820512820513,195
-data_science,ML engineer,Relational databases,concept,0.0,195
-data_science,ML engineer,Graph databases,concept,0.005128205128205128,195
-data_science,ML engineer,AWS,tool,0.09743589743589744,195
-data_science,ML engineer,GCP,tool,0.08205128205128205,195
-data_science,ML engineer,Azure,tool,0.03076923076923077,195
-data_science,ML engineer,Kubernetes,tool,0.15897435897435896,195
-data_science,ML engineer,Docker and containers,tool,0.07179487179487179,195
-data_science,ML engineer,Infrastructure as code,tool,0.035897435897435895,195
-data_science,ML engineer,CI/CD,tool,0.07179487179487179,195
-data_science,ML engineer,Linux,tool,0.020512820512820513,195
-data_science,ML engineer,Observability,tool,0.1282051282051282,195
-data_science,ML engineer,Cloud computing,concept,0.08717948717948718,195
-data_science,ML engineer,High-performance computing,concept,0.005128205128205128,195
-data_science,ML engineer,Distributed systems,concept,0.18974358974358974,195
-data_science,ML engineer,System design,concept,0.08717948717948718,195
-data_science,ML engineer,Microservices,concept,0.015384615384615385,195
-data_science,ML engineer,APIs,concept,0.14358974358974358,195
-data_science,ML engineer,Concurrency,concept,0.020512820512820513,195
-data_science,ML engineer,Software testing,practice,0.06153846153846154,195
-data_science,ML engineer,Version control (Git),tool,0.041025641025641026,195
-data_science,ML engineer,Code review,practice,0.09743589743589744,195
-data_science,ML engineer,Debugging,practice,0.18461538461538463,195
-data_science,ML engineer,Performance optimization,concept,0.26153846153846155,195
-data_science,ML engineer,Frontend development,concept,0.03076923076923077,195
-data_science,ML engineer,Backend development,concept,0.14871794871794872,195
-data_science,ML engineer,Mobile development,concept,0.0,195
-data_science,ML engineer,Security engineering,concept,0.005128205128205128,195
-data_science,ML engineer,Networking,concept,0.0,195
-data_science,ML engineer,Compilers and programming languages,concept,0.06153846153846154,195
-data_science,ML engineer,Operating systems,concept,0.05128205128205128,195
-data_science,ML engineer,Agile practices,practice,0.020512820512820513,195
-data_science,ML engineer,Site reliability engineering,concept,0.09743589743589744,195
-data_science,ML engineer,Data visualization,concept,0.02564102564102564,195
-data_science,ML engineer,BI tools,tool,0.0,195
-data_science,ML engineer,Dashboards,concept,0.020512820512820513,195
-data_science,ML engineer,Excel / spreadsheets,tool,0.0,195
-data_science,ML engineer,Pandas / NumPy,tool,0.010256410256410256,195
-data_science,ML engineer,Data analysis,concept,0.08717948717948718,195
-data_science,ML engineer,Data science ethics and privacy,concept,0.041025641025641026,195
-data_science,ML engineer,ROS,tool,0.005128205128205128,195
-data_science,ML engineer,Robotics simulation,concept,0.2358974358974359,195
-data_science,ML engineer,SLAM and localization,concept,0.0,195
-data_science,ML engineer,State estimation,concept,0.015384615384615385,195
-data_science,ML engineer,Sensor fusion,concept,0.015384615384615385,195
-data_science,ML engineer,Perception,concept,0.1794871794871795,195
-data_science,ML engineer,Computer vision,concept,0.09230769230769231,195
-data_science,ML engineer,3D vision and point clouds,concept,0.035897435897435895,195
-data_science,ML engineer,Motion planning,concept,0.07179487179487179,195
-data_science,ML engineer,Control systems,concept,0.020512820512820513,195
-data_science,ML engineer,Kinematics and dynamics,concept,0.015384615384615385,195
-data_science,ML engineer,Robotic manipulation,concept,0.0,195
-data_science,ML engineer,Robot learning,concept,0.06666666666666667,195
-data_science,ML engineer,Embedded systems,concept,0.005128205128205128,195
-data_science,ML engineer,Real-time systems,concept,0.035897435897435895,195
-data_science,ML engineer,"Robot sensors (LiDAR, radar, IMU)",concept,0.05128205128205128,195
-data_science,ML engineer,Hardware interfaces,tool,0.0,195
-data_science,ML engineer,FPGA and hardware design,tool,0.005128205128205128,195
-data_science,ML engineer,Mechatronics and actuators,concept,0.0,195
-data_science,ML engineer,"Guidance, navigation and control",concept,0.005128205128205128,195
-data_science,ML engineer,Safety-critical systems,concept,0.07692307692307693,195
-data_science,ML engineer,Hardware testing and validation,concept,0.010256410256410256,195
-data_science,ML engineer,Electrical engineering,concept,0.041025641025641026,195
-data_science,ML engineer,Autonomous vehicles,practice,0.22564102564102564,195
+data_science,Data scientist,Python,tool,0.8292682926829268,82
+data_science,Data scientist,SQL,tool,0.6341463414634146,82
+data_science,Data scientist,Java,tool,0.024390243902439025,82
+data_science,Data scientist,C++,tool,0.04878048780487805,82
+data_science,Data scientist,C,tool,0.012195121951219513,82
+data_science,Data scientist,Go,tool,0.012195121951219513,82
+data_science,Data scientist,Rust,tool,0.012195121951219513,82
+data_science,Data scientist,Scala,tool,0.012195121951219513,82
+data_science,Data scientist,Kotlin,tool,0.0,82
+data_science,Data scientist,TypeScript,tool,0.0,82
+data_science,Data scientist,JavaScript,tool,0.0,82
+data_science,Data scientist,C#,tool,0.0,82
+data_science,Data scientist,R,tool,0.21951219512195122,82
+data_science,Data scientist,MATLAB,tool,0.024390243902439025,82
+data_science,Data scientist,Bash / shell,tool,0.0,82
+data_science,Data scientist,Ruby,tool,0.0,82
+data_science,Data scientist,Swift,tool,0.0,82
+data_science,Data scientist,Machine learning,concept,0.7195121951219512,82
+data_science,Data scientist,Deep learning,concept,0.10975609756097561,82
+data_science,Data scientist,Reinforcement learning,concept,0.036585365853658534,82
+data_science,Data scientist,Statistics,concept,0.6463414634146342,82
+data_science,Data scientist,Probability and Bayesian methods,concept,0.04878048780487805,82
+data_science,Data scientist,Experimentation and A/B testing,concept,0.573170731707317,82
+data_science,Data scientist,Causal inference,concept,0.5487804878048781,82
+data_science,Data scientist,Time series and forecasting,concept,0.18292682926829268,82
+data_science,Data scientist,Recommender systems,concept,0.04878048780487805,82
+data_science,Data scientist,Search and ranking,concept,0.06097560975609756,82
+data_science,Data scientist,Anomaly detection,concept,0.04878048780487805,82
+data_science,Data scientist,Mathematical optimization,concept,0.24390243902439024,82
+data_science,Data scientist,Linear algebra,concept,0.0,82
+data_science,Data scientist,Classical ML methods,concept,0.08536585365853659,82
+data_science,Data scientist,Feature engineering,concept,0.024390243902439025,82
+data_science,Data scientist,Data mining,concept,0.0,82
+data_science,Data scientist,Large language models,concept,0.17073170731707318,82
+data_science,Data scientist,Generative AI,concept,0.06097560975609756,82
+data_science,Data scientist,Fine-tuning and post-training,concept,0.14634146341463414,82
+data_science,Data scientist,Retrieval-augmented generation,concept,0.0,82
+data_science,Data scientist,Prompt engineering,concept,0.012195121951219513,82
+data_science,Data scientist,Embeddings and vector search,concept,0.024390243902439025,82
+data_science,Data scientist,AI agents,concept,0.15853658536585366,82
+data_science,Data scientist,LLM frameworks,tool,0.0,82
+data_science,Data scientist,Model evaluation,concept,0.15853658536585366,82
+data_science,Data scientist,Transformers,concept,0.0,82
+data_science,Data scientist,Diffusion models,concept,0.024390243902439025,82
+data_science,Data scientist,Multimodal models,concept,0.036585365853658534,82
+data_science,Data scientist,NLP,concept,0.036585365853658534,82
+data_science,Data scientist,Inference optimization,concept,0.0,82
+data_science,Data scientist,PyTorch,tool,0.036585365853658534,82
+data_science,Data scientist,TensorFlow,tool,0.012195121951219513,82
+data_science,Data scientist,JAX,tool,0.024390243902439025,82
+data_science,Data scientist,scikit-learn,tool,0.024390243902439025,82
+data_science,Data scientist,Hugging Face,tool,0.012195121951219513,82
+data_science,Data scientist,Gradient boosting libraries,tool,0.0,82
+data_science,Data scientist,GPU programming (CUDA),tool,0.0,82
+data_science,Data scientist,Model serving,tool,0.0,82
+data_science,Data scientist,MLOps,tool,0.0,82
+data_science,Data scientist,Distributed training,concept,0.0,82
+data_science,Data scientist,Spark,tool,0.14634146341463414,82
+data_science,Data scientist,Kafka and streaming,tool,0.0,82
+data_science,Data scientist,Workflow orchestration,tool,0.06097560975609756,82
+data_science,Data scientist,dbt,tool,0.04878048780487805,82
+data_science,Data scientist,ETL / data pipelines,concept,0.14634146341463414,82
+data_science,Data scientist,Data warehousing,tool,0.036585365853658534,82
+data_science,Data scientist,Databricks and lakehouse,tool,0.024390243902439025,82
+data_science,Data scientist,Data modeling,concept,0.04878048780487805,82
+data_science,Data scientist,Hadoop ecosystem,tool,0.06097560975609756,82
+data_science,Data scientist,Distributed query engines,tool,0.012195121951219513,82
+data_science,Data scientist,Big data,concept,0.0975609756097561,82
+data_science,Data scientist,PostgreSQL,tool,0.0,82
+data_science,Data scientist,MySQL,tool,0.0,82
+data_science,Data scientist,NoSQL databases,tool,0.0,82
+data_science,Data scientist,Redis,tool,0.0,82
+data_science,Data scientist,Elasticsearch,tool,0.0,82
+data_science,Data scientist,ClickHouse,tool,0.0,82
+data_science,Data scientist,Relational databases,concept,0.04878048780487805,82
+data_science,Data scientist,Graph databases,concept,0.0,82
+data_science,Data scientist,AWS,tool,0.0,82
+data_science,Data scientist,GCP,tool,0.0,82
+data_science,Data scientist,Azure,tool,0.0,82
+data_science,Data scientist,Kubernetes,tool,0.0,82
+data_science,Data scientist,Docker and containers,tool,0.0,82
+data_science,Data scientist,Infrastructure as code,tool,0.0,82
+data_science,Data scientist,CI/CD,tool,0.0,82
+data_science,Data scientist,Linux,tool,0.0,82
+data_science,Data scientist,Observability,tool,0.024390243902439025,82
+data_science,Data scientist,Cloud computing,concept,0.0,82
+data_science,Data scientist,High-performance computing,concept,0.0,82
+data_science,Data scientist,Distributed systems,concept,0.024390243902439025,82
+data_science,Data scientist,System design,concept,0.024390243902439025,82
+data_science,Data scientist,Microservices,concept,0.0,82
+data_science,Data scientist,APIs,concept,0.012195121951219513,82
+data_science,Data scientist,Concurrency,concept,0.0,82
+data_science,Data scientist,Software testing,practice,0.012195121951219513,82
+data_science,Data scientist,Version control (Git),tool,0.012195121951219513,82
+data_science,Data scientist,Code review,practice,0.036585365853658534,82
+data_science,Data scientist,Debugging,practice,0.012195121951219513,82
+data_science,Data scientist,Performance optimization,concept,0.04878048780487805,82
+data_science,Data scientist,Frontend development,concept,0.0,82
+data_science,Data scientist,Backend development,concept,0.0,82
+data_science,Data scientist,Mobile development,concept,0.0,82
+data_science,Data scientist,Security engineering,concept,0.036585365853658534,82
+data_science,Data scientist,Networking,concept,0.0,82
+data_science,Data scientist,Compilers and programming languages,concept,0.0,82
+data_science,Data scientist,Operating systems,concept,0.0,82
+data_science,Data scientist,Agile practices,practice,0.0,82
+data_science,Data scientist,Site reliability engineering,concept,0.036585365853658534,82
+data_science,Data scientist,Data visualization,concept,0.14634146341463414,82
+data_science,Data scientist,BI tools,tool,0.04878048780487805,82
+data_science,Data scientist,Dashboards,concept,0.14634146341463414,82
+data_science,Data scientist,Excel / spreadsheets,tool,0.0,82
+data_science,Data scientist,Pandas / NumPy,tool,0.012195121951219513,82
+data_science,Data scientist,Data analysis,concept,0.5365853658536586,82
+data_science,Data scientist,Data science ethics and privacy,concept,0.024390243902439025,82
+data_science,Data scientist,ROS,tool,0.0,82
+data_science,Data scientist,Robotics simulation,concept,0.13414634146341464,82
+data_science,Data scientist,SLAM and localization,concept,0.0,82
+data_science,Data scientist,State estimation,concept,0.0,82
+data_science,Data scientist,Sensor fusion,concept,0.036585365853658534,82
+data_science,Data scientist,Perception,concept,0.012195121951219513,82
+data_science,Data scientist,Computer vision,concept,0.06097560975609756,82
+data_science,Data scientist,3D vision and point clouds,concept,0.0,82
+data_science,Data scientist,Motion planning,concept,0.0,82
+data_science,Data scientist,Control systems,concept,0.024390243902439025,82
+data_science,Data scientist,Kinematics and dynamics,concept,0.0,82
+data_science,Data scientist,Robotic manipulation,concept,0.0,82
+data_science,Data scientist,Robot learning,concept,0.0,82
+data_science,Data scientist,Embedded systems,concept,0.0,82
+data_science,Data scientist,Real-time systems,concept,0.0,82
+data_science,Data scientist,"Robot sensors (LiDAR, radar, IMU)",concept,0.0,82
+data_science,Data scientist,Hardware interfaces,tool,0.012195121951219513,82
+data_science,Data scientist,FPGA and hardware design,tool,0.0,82
+data_science,Data scientist,Mechatronics and actuators,concept,0.0,82
+data_science,Data scientist,"Guidance, navigation and control",concept,0.0,82
+data_science,Data scientist,Safety-critical systems,concept,0.06097560975609756,82
+data_science,Data scientist,Hardware testing and validation,concept,0.012195121951219513,82
+data_science,Data scientist,Electrical engineering,concept,0.0,82
+data_science,Data scientist,Autonomous vehicles,practice,0.07317073170731707,82
+data_science,ML engineer,Python,tool,0.6185567010309279,194
+data_science,ML engineer,SQL,tool,0.11855670103092783,194
+data_science,ML engineer,Java,tool,0.12371134020618557,194
+data_science,ML engineer,C++,tool,0.29381443298969073,194
+data_science,ML engineer,C,tool,0.010309278350515464,194
+data_science,ML engineer,Go,tool,0.08762886597938144,194
+data_science,ML engineer,Rust,tool,0.05154639175257732,194
+data_science,ML engineer,Scala,tool,0.030927835051546393,194
+data_science,ML engineer,Kotlin,tool,0.02577319587628866,194
+data_science,ML engineer,TypeScript,tool,0.030927835051546393,194
+data_science,ML engineer,JavaScript,tool,0.020618556701030927,194
+data_science,ML engineer,C#,tool,0.005154639175257732,194
+data_science,ML engineer,R,tool,0.005154639175257732,194
+data_science,ML engineer,MATLAB,tool,0.010309278350515464,194
+data_science,ML engineer,Bash / shell,tool,0.0,194
+data_science,ML engineer,Ruby,tool,0.005154639175257732,194
+data_science,ML engineer,Swift,tool,0.0,194
+data_science,ML engineer,Machine learning,concept,0.9948453608247423,194
+data_science,ML engineer,Deep learning,concept,0.3711340206185567,194
+data_science,ML engineer,Reinforcement learning,concept,0.23195876288659795,194
+data_science,ML engineer,Statistics,concept,0.1958762886597938,194
+data_science,ML engineer,Probability and Bayesian methods,concept,0.06701030927835051,194
+data_science,ML engineer,Experimentation and A/B testing,concept,0.31958762886597936,194
+data_science,ML engineer,Causal inference,concept,0.04639175257731959,194
+data_science,ML engineer,Time series and forecasting,concept,0.05154639175257732,194
+data_science,ML engineer,Recommender systems,concept,0.18556701030927836,194
+data_science,ML engineer,Search and ranking,concept,0.09278350515463918,194
+data_science,ML engineer,Anomaly detection,concept,0.07731958762886598,194
+data_science,ML engineer,Mathematical optimization,concept,0.030927835051546393,194
+data_science,ML engineer,Linear algebra,concept,0.005154639175257732,194
+data_science,ML engineer,Classical ML methods,concept,0.14948453608247422,194
+data_science,ML engineer,Feature engineering,concept,0.18556701030927836,194
+data_science,ML engineer,Data mining,concept,0.04639175257731959,194
+data_science,ML engineer,Large language models,concept,0.520618556701031,194
+data_science,ML engineer,Generative AI,concept,0.23711340206185566,194
+data_science,ML engineer,Fine-tuning and post-training,concept,0.22164948453608246,194
+data_science,ML engineer,Retrieval-augmented generation,concept,0.08762886597938144,194
+data_science,ML engineer,Prompt engineering,concept,0.030927835051546393,194
+data_science,ML engineer,Embeddings and vector search,concept,0.11855670103092783,194
+data_science,ML engineer,AI agents,concept,0.21649484536082475,194
+data_science,ML engineer,LLM frameworks,tool,0.010309278350515464,194
+data_science,ML engineer,Model evaluation,concept,0.20618556701030927,194
+data_science,ML engineer,Transformers,concept,0.09278350515463918,194
+data_science,ML engineer,Diffusion models,concept,0.020618556701030927,194
+data_science,ML engineer,Multimodal models,concept,0.18556701030927836,194
+data_science,ML engineer,NLP,concept,0.12886597938144329,194
+data_science,ML engineer,Inference optimization,concept,0.17010309278350516,194
+data_science,ML engineer,PyTorch,tool,0.4639175257731959,194
+data_science,ML engineer,TensorFlow,tool,0.29381443298969073,194
+data_science,ML engineer,JAX,tool,0.15979381443298968,194
+data_science,ML engineer,scikit-learn,tool,0.030927835051546393,194
+data_science,ML engineer,Hugging Face,tool,0.005154639175257732,194
+data_science,ML engineer,Gradient boosting libraries,tool,0.05670103092783505,194
+data_science,ML engineer,GPU programming (CUDA),tool,0.09278350515463918,194
+data_science,ML engineer,Model serving,tool,0.15463917525773196,194
+data_science,ML engineer,MLOps,tool,0.3865979381443299,194
+data_science,ML engineer,Distributed training,concept,0.211340206185567,194
+data_science,ML engineer,Spark,tool,0.21649484536082475,194
+data_science,ML engineer,Kafka and streaming,tool,0.14432989690721648,194
+data_science,ML engineer,Workflow orchestration,tool,0.10824742268041238,194
+data_science,ML engineer,dbt,tool,0.005154639175257732,194
+data_science,ML engineer,ETL / data pipelines,concept,0.20618556701030927,194
+data_science,ML engineer,Data warehousing,tool,0.07216494845360824,194
+data_science,ML engineer,Databricks and lakehouse,tool,0.03608247422680412,194
+data_science,ML engineer,Data modeling,concept,0.015463917525773196,194
+data_science,ML engineer,Hadoop ecosystem,tool,0.041237113402061855,194
+data_science,ML engineer,Distributed query engines,tool,0.010309278350515464,194
+data_science,ML engineer,Big data,concept,0.11855670103092783,194
+data_science,ML engineer,PostgreSQL,tool,0.015463917525773196,194
+data_science,ML engineer,MySQL,tool,0.010309278350515464,194
+data_science,ML engineer,NoSQL databases,tool,0.020618556701030927,194
+data_science,ML engineer,Redis,tool,0.02577319587628866,194
+data_science,ML engineer,Elasticsearch,tool,0.010309278350515464,194
+data_science,ML engineer,ClickHouse,tool,0.020618556701030927,194
+data_science,ML engineer,Relational databases,concept,0.0,194
+data_science,ML engineer,Graph databases,concept,0.005154639175257732,194
+data_science,ML engineer,AWS,tool,0.0979381443298969,194
+data_science,ML engineer,GCP,tool,0.08247422680412371,194
+data_science,ML engineer,Azure,tool,0.030927835051546393,194
+data_science,ML engineer,Kubernetes,tool,0.15979381443298968,194
+data_science,ML engineer,Docker and containers,tool,0.07216494845360824,194
+data_science,ML engineer,Infrastructure as code,tool,0.03608247422680412,194
+data_science,ML engineer,CI/CD,tool,0.07216494845360824,194
+data_science,ML engineer,Linux,tool,0.020618556701030927,194
+data_science,ML engineer,Observability,tool,0.12886597938144329,194
+data_science,ML engineer,Cloud computing,concept,0.08762886597938144,194
+data_science,ML engineer,High-performance computing,concept,0.005154639175257732,194
+data_science,ML engineer,Distributed systems,concept,0.19072164948453607,194
+data_science,ML engineer,System design,concept,0.08762886597938144,194
+data_science,ML engineer,Microservices,concept,0.015463917525773196,194
+data_science,ML engineer,APIs,concept,0.14432989690721648,194
+data_science,ML engineer,Concurrency,concept,0.020618556701030927,194
+data_science,ML engineer,Software testing,practice,0.061855670103092786,194
+data_science,ML engineer,Version control (Git),tool,0.041237113402061855,194
+data_science,ML engineer,Code review,practice,0.0979381443298969,194
+data_science,ML engineer,Debugging,practice,0.18556701030927836,194
+data_science,ML engineer,Performance optimization,concept,0.26288659793814434,194
+data_science,ML engineer,Frontend development,concept,0.030927835051546393,194
+data_science,ML engineer,Backend development,concept,0.14948453608247422,194
+data_science,ML engineer,Mobile development,concept,0.0,194
+data_science,ML engineer,Security engineering,concept,0.005154639175257732,194
+data_science,ML engineer,Networking,concept,0.0,194
+data_science,ML engineer,Compilers and programming languages,concept,0.061855670103092786,194
+data_science,ML engineer,Operating systems,concept,0.05154639175257732,194
+data_science,ML engineer,Agile practices,practice,0.020618556701030927,194
+data_science,ML engineer,Site reliability engineering,concept,0.0979381443298969,194
+data_science,ML engineer,Data visualization,concept,0.02577319587628866,194
+data_science,ML engineer,BI tools,tool,0.0,194
+data_science,ML engineer,Dashboards,concept,0.020618556701030927,194
+data_science,ML engineer,Excel / spreadsheets,tool,0.0,194
+data_science,ML engineer,Pandas / NumPy,tool,0.010309278350515464,194
+data_science,ML engineer,Data analysis,concept,0.08762886597938144,194
+data_science,ML engineer,Data science ethics and privacy,concept,0.041237113402061855,194
+data_science,ML engineer,ROS,tool,0.005154639175257732,194
+data_science,ML engineer,Robotics simulation,concept,0.23711340206185566,194
+data_science,ML engineer,SLAM and localization,concept,0.0,194
+data_science,ML engineer,State estimation,concept,0.015463917525773196,194
+data_science,ML engineer,Sensor fusion,concept,0.015463917525773196,194
+data_science,ML engineer,Perception,concept,0.18041237113402062,194
+data_science,ML engineer,Computer vision,concept,0.09278350515463918,194
+data_science,ML engineer,3D vision and point clouds,concept,0.03608247422680412,194
+data_science,ML engineer,Motion planning,concept,0.07216494845360824,194
+data_science,ML engineer,Control systems,concept,0.020618556701030927,194
+data_science,ML engineer,Kinematics and dynamics,concept,0.015463917525773196,194
+data_science,ML engineer,Robotic manipulation,concept,0.0,194
+data_science,ML engineer,Robot learning,concept,0.06701030927835051,194
+data_science,ML engineer,Embedded systems,concept,0.005154639175257732,194
+data_science,ML engineer,Real-time systems,concept,0.03608247422680412,194
+data_science,ML engineer,"Robot sensors (LiDAR, radar, IMU)",concept,0.05154639175257732,194
+data_science,ML engineer,Hardware interfaces,tool,0.0,194
+data_science,ML engineer,FPGA and hardware design,tool,0.005154639175257732,194
+data_science,ML engineer,Mechatronics and actuators,concept,0.0,194
+data_science,ML engineer,"Guidance, navigation and control",concept,0.005154639175257732,194
+data_science,ML engineer,Safety-critical systems,concept,0.07731958762886598,194
+data_science,ML engineer,Hardware testing and validation,concept,0.010309278350515464,194
+data_science,ML engineer,Electrical engineering,concept,0.041237113402061855,194
+data_science,ML engineer,Autonomous vehicles,practice,0.2268041237113402,194
 data_science,Research scientist,Python,tool,0.43548387096774194,62
 data_science,Research scientist,SQL,tool,0.0,62
 data_science,Research scientist,Java,tool,0.0,62
@@ -2191,140 +2191,140 @@ software,Security engineer,Safety-critical systems,concept,0.05,60
 software,Security engineer,Hardware testing and validation,concept,0.0,60
 software,Security engineer,Electrical engineering,concept,0.0,60
 software,Security engineer,Autonomous vehicles,practice,0.016666666666666666,60
-software,Software engineer (general),Python,tool,0.45859085290482077,809
-software,Software engineer (general),SQL,tool,0.10135970333745364,809
-software,Software engineer (general),Java,tool,0.22991347342398022,809
-software,Software engineer (general),C++,tool,0.40667490729295425,809
-software,Software engineer (general),C,tool,0.08899876390605686,809
-software,Software engineer (general),Go,tool,0.2657601977750309,809
-software,Software engineer (general),Rust,tool,0.20148331273176762,809
-software,Software engineer (general),Scala,tool,0.05315203955500618,809
-software,Software engineer (general),Kotlin,tool,0.02843016069221261,809
-software,Software engineer (general),TypeScript,tool,0.17428924598269468,809
-software,Software engineer (general),JavaScript,tool,0.15203955500618047,809
-software,Software engineer (general),C#,tool,0.06674907292954264,809
-software,Software engineer (general),R,tool,0.0,809
-software,Software engineer (general),MATLAB,tool,0.016069221260815822,809
-software,Software engineer (general),Bash / shell,tool,0.023485784919653894,809
-software,Software engineer (general),Ruby,tool,0.02843016069221261,809
-software,Software engineer (general),Swift,tool,0.003708281829419036,809
-software,Software engineer (general),Machine learning,concept,0.1915945611866502,809
-software,Software engineer (general),Deep learning,concept,0.006180469715698393,809
-software,Software engineer (general),Reinforcement learning,concept,0.014833127317676144,809
-software,Software engineer (general),Statistics,concept,0.04449938195302843,809
-software,Software engineer (general),Probability and Bayesian methods,concept,0.022249690976514216,809
-software,Software engineer (general),Experimentation and A/B testing,concept,0.08776266996291718,809
-software,Software engineer (general),Causal inference,concept,0.0012360939431396785,809
-software,Software engineer (general),Time series and forecasting,concept,0.02843016069221261,809
-software,Software engineer (general),Recommender systems,concept,0.006180469715698393,809
-software,Software engineer (general),Search and ranking,concept,0.012360939431396786,809
-software,Software engineer (general),Anomaly detection,concept,0.022249690976514216,809
-software,Software engineer (general),Mathematical optimization,concept,0.016069221260815822,809
-software,Software engineer (general),Linear algebra,concept,0.021013597033374538,809
-software,Software engineer (general),Classical ML methods,concept,0.06674907292954264,809
-software,Software engineer (general),Feature engineering,concept,0.007416563658838072,809
-software,Software engineer (general),Data mining,concept,0.0,809
-software,Software engineer (general),Large language models,concept,0.1161928306551298,809
-software,Software engineer (general),Generative AI,concept,0.023485784919653894,809
-software,Software engineer (general),Fine-tuning and post-training,concept,0.013597033374536464,809
-software,Software engineer (general),Retrieval-augmented generation,concept,0.013597033374536464,809
-software,Software engineer (general),Prompt engineering,concept,0.013597033374536464,809
-software,Software engineer (general),Embeddings and vector search,concept,0.014833127317676144,809
-software,Software engineer (general),AI agents,concept,0.16440049443757726,809
-software,Software engineer (general),LLM frameworks,tool,0.003708281829419036,809
-software,Software engineer (general),Model evaluation,concept,0.04326328800988875,809
-software,Software engineer (general),Transformers,concept,0.0012360939431396785,809
-software,Software engineer (general),Diffusion models,concept,0.0012360939431396785,809
-software,Software engineer (general),Multimodal models,concept,0.013597033374536464,809
-software,Software engineer (general),NLP,concept,0.0012360939431396785,809
-software,Software engineer (general),Inference optimization,concept,0.0173053152039555,809
-software,Software engineer (general),PyTorch,tool,0.007416563658838072,809
-software,Software engineer (general),TensorFlow,tool,0.003708281829419036,809
-software,Software engineer (general),JAX,tool,0.002472187886279357,809
-software,Software engineer (general),scikit-learn,tool,0.0,809
-software,Software engineer (general),Hugging Face,tool,0.0,809
-software,Software engineer (general),Gradient boosting libraries,tool,0.0,809
-software,Software engineer (general),GPU programming (CUDA),tool,0.021013597033374538,809
-software,Software engineer (general),Model serving,tool,0.021013597033374538,809
-software,Software engineer (general),MLOps,tool,0.0173053152039555,809
-software,Software engineer (general),Distributed training,concept,0.011124845488257108,809
-software,Software engineer (general),Spark,tool,0.04573547589616811,809
-software,Software engineer (general),Kafka and streaming,tool,0.09517923362175525,809
-software,Software engineer (general),Workflow orchestration,tool,0.016069221260815822,809
-software,Software engineer (general),dbt,tool,0.006180469715698393,809
-software,Software engineer (general),ETL / data pipelines,concept,0.09765142150803462,809
-software,Software engineer (general),Data warehousing,tool,0.032138442521631644,809
-software,Software engineer (general),Databricks and lakehouse,tool,0.05686032138442522,809
-software,Software engineer (general),Data modeling,concept,0.032138442521631644,809
-software,Software engineer (general),Hadoop ecosystem,tool,0.0173053152039555,809
-software,Software engineer (general),Distributed query engines,tool,0.009888751545117428,809
-software,Software engineer (general),Big data,concept,0.0519159456118665,809
-software,Software engineer (general),PostgreSQL,tool,0.1100123609394314,809
-software,Software engineer (general),MySQL,tool,0.030902348578491966,809
-software,Software engineer (general),NoSQL databases,tool,0.1100123609394314,809
-software,Software engineer (general),Redis,tool,0.03584672435105068,809
-software,Software engineer (general),Elasticsearch,tool,0.018541409147095178,809
-software,Software engineer (general),ClickHouse,tool,0.013597033374536464,809
-software,Software engineer (general),Relational databases,concept,0.04449938195302843,809
-software,Software engineer (general),Graph databases,concept,0.0,809
-software,Software engineer (general),AWS,tool,0.17676143386897405,809
-software,Software engineer (general),GCP,tool,0.08529048207663782,809
-software,Software engineer (general),Azure,tool,0.09270704573547589,809
-software,Software engineer (general),Kubernetes,tool,0.18788627935723115,809
-software,Software engineer (general),Docker and containers,tool,0.12978986402966625,809
-software,Software engineer (general),Infrastructure as code,tool,0.09517923362175525,809
-software,Software engineer (general),CI/CD,tool,0.19283065512978986,809
-software,Software engineer (general),Linux,tool,0.15698393077873918,809
-software,Software engineer (general),Observability,tool,0.2558714462299135,809
-software,Software engineer (general),Cloud computing,concept,0.14215080346106304,809
-software,Software engineer (general),High-performance computing,concept,0.042027194066749075,809
-software,Software engineer (general),Distributed systems,concept,0.3980222496909765,809
-software,Software engineer (general),System design,concept,0.14833127317676142,809
-software,Software engineer (general),Microservices,concept,0.06798516687268233,809
-software,Software engineer (general),APIs,concept,0.2941903584672435,809
-software,Software engineer (general),Concurrency,concept,0.08776266996291718,809
-software,Software engineer (general),Software testing,practice,0.103831891223733,809
-software,Software engineer (general),Version control (Git),tool,0.1161928306551298,809
-software,Software engineer (general),Code review,practice,0.173053152039555,809
-software,Software engineer (general),Debugging,practice,0.3065512978986403,809
-software,Software engineer (general),Performance optimization,concept,0.207663782447466,809
-software,Software engineer (general),Frontend development,concept,0.2595797280593325,809
-software,Software engineer (general),Backend development,concept,0.411619283065513,809
-software,Software engineer (general),Mobile development,concept,0.038318912237330034,809
-software,Software engineer (general),Security engineering,concept,0.08776266996291718,809
-software,Software engineer (general),Networking,concept,0.06551297898640297,809
-software,Software engineer (general),Compilers and programming languages,concept,0.011124845488257108,809
-software,Software engineer (general),Operating systems,concept,0.10259579728059333,809
-software,Software engineer (general),Agile practices,practice,0.04697156983930779,809
-software,Software engineer (general),Site reliability engineering,concept,0.17799752781211373,809
-software,Software engineer (general),Data visualization,concept,0.03955500618046971,809
-software,Software engineer (general),BI tools,tool,0.007416563658838072,809
-software,Software engineer (general),Dashboards,concept,0.059332509270704575,809
-software,Software engineer (general),Excel / spreadsheets,tool,0.007416563658838072,809
-software,Software engineer (general),Pandas / NumPy,tool,0.003708281829419036,809
-software,Software engineer (general),Data analysis,concept,0.1260815822002472,809
-software,Software engineer (general),Data science ethics and privacy,concept,0.02595797280593325,809
-software,Software engineer (general),ROS,tool,0.011124845488257108,809
-software,Software engineer (general),Robotics simulation,concept,0.1619283065512979,809
-software,Software engineer (general),SLAM and localization,concept,0.0,809
-software,Software engineer (general),State estimation,concept,0.023485784919653894,809
-software,Software engineer (general),Sensor fusion,concept,0.0580964153275649,809
-software,Software engineer (general),Perception,concept,0.02595797280593325,809
-software,Software engineer (general),Computer vision,concept,0.0173053152039555,809
-software,Software engineer (general),3D vision and point clouds,concept,0.002472187886279357,809
-software,Software engineer (general),Motion planning,concept,0.03337453646477132,809
-software,Software engineer (general),Control systems,concept,0.022249690976514216,809
-software,Software engineer (general),Kinematics and dynamics,concept,0.011124845488257108,809
-software,Software engineer (general),Robotic manipulation,concept,0.0,809
-software,Software engineer (general),Robot learning,concept,0.004944375772558714,809
-software,Software engineer (general),Embedded systems,concept,0.103831891223733,809
-software,Software engineer (general),Real-time systems,concept,0.05067985166872682,809
-software,Software engineer (general),"Robot sensors (LiDAR, radar, IMU)",concept,0.027194066749072928,809
-software,Software engineer (general),Hardware interfaces,tool,0.0407911001236094,809
-software,Software engineer (general),FPGA and hardware design,tool,0.00865265760197775,809
-software,Software engineer (general),Mechatronics and actuators,concept,0.024721878862793572,809
-software,Software engineer (general),"Guidance, navigation and control",concept,0.03584672435105068,809
-software,Software engineer (general),Safety-critical systems,concept,0.18912237330037082,809
-software,Software engineer (general),Hardware testing and validation,concept,0.07787391841779975,809
-software,Software engineer (general),Electrical engineering,concept,0.07787391841779975,809
-software,Software engineer (general),Autonomous vehicles,practice,0.1100123609394314,809
+software,Software engineer (general),Python,tool,0.4603960396039604,808
+software,Software engineer (general),SQL,tool,0.10148514851485149,808
+software,Software engineer (general),Java,tool,0.22772277227722773,808
+software,Software engineer (general),C++,tool,0.40470297029702973,808
+software,Software engineer (general),C,tool,0.0891089108910891,808
+software,Software engineer (general),Go,tool,0.2636138613861386,808
+software,Software engineer (general),Rust,tool,0.20173267326732675,808
+software,Software engineer (general),Scala,tool,0.053217821782178217,808
+software,Software engineer (general),Kotlin,tool,0.028465346534653466,808
+software,Software engineer (general),TypeScript,tool,0.17202970297029702,808
+software,Software engineer (general),JavaScript,tool,0.14975247524752475,808
+software,Software engineer (general),C#,tool,0.06435643564356436,808
+software,Software engineer (general),R,tool,0.0,808
+software,Software engineer (general),MATLAB,tool,0.01608910891089109,808
+software,Software engineer (general),Bash / shell,tool,0.023514851485148515,808
+software,Software engineer (general),Ruby,tool,0.028465346534653466,808
+software,Software engineer (general),Swift,tool,0.0037128712871287127,808
+software,Software engineer (general),Machine learning,concept,0.19306930693069307,808
+software,Software engineer (general),Deep learning,concept,0.006188118811881188,808
+software,Software engineer (general),Reinforcement learning,concept,0.01485148514851485,808
+software,Software engineer (general),Statistics,concept,0.04579207920792079,808
+software,Software engineer (general),Probability and Bayesian methods,concept,0.022277227722772276,808
+software,Software engineer (general),Experimentation and A/B testing,concept,0.08787128712871287,808
+software,Software engineer (general),Causal inference,concept,0.0012376237623762376,808
+software,Software engineer (general),Time series and forecasting,concept,0.028465346534653466,808
+software,Software engineer (general),Recommender systems,concept,0.006188118811881188,808
+software,Software engineer (general),Search and ranking,concept,0.012376237623762377,808
+software,Software engineer (general),Anomaly detection,concept,0.022277227722772276,808
+software,Software engineer (general),Mathematical optimization,concept,0.01608910891089109,808
+software,Software engineer (general),Linear algebra,concept,0.02103960396039604,808
+software,Software engineer (general),Classical ML methods,concept,0.06806930693069307,808
+software,Software engineer (general),Feature engineering,concept,0.007425742574257425,808
+software,Software engineer (general),Data mining,concept,0.0,808
+software,Software engineer (general),Large language models,concept,0.11757425742574257,808
+software,Software engineer (general),Generative AI,concept,0.023514851485148515,808
+software,Software engineer (general),Fine-tuning and post-training,concept,0.013613861386138614,808
+software,Software engineer (general),Retrieval-augmented generation,concept,0.013613861386138614,808
+software,Software engineer (general),Prompt engineering,concept,0.013613861386138614,808
+software,Software engineer (general),Embeddings and vector search,concept,0.01485148514851485,808
+software,Software engineer (general),AI agents,concept,0.16584158415841585,808
+software,Software engineer (general),LLM frameworks,tool,0.0037128712871287127,808
+software,Software engineer (general),Model evaluation,concept,0.04455445544554455,808
+software,Software engineer (general),Transformers,concept,0.0012376237623762376,808
+software,Software engineer (general),Diffusion models,concept,0.0012376237623762376,808
+software,Software engineer (general),Multimodal models,concept,0.013613861386138614,808
+software,Software engineer (general),NLP,concept,0.0012376237623762376,808
+software,Software engineer (general),Inference optimization,concept,0.017326732673267328,808
+software,Software engineer (general),PyTorch,tool,0.007425742574257425,808
+software,Software engineer (general),TensorFlow,tool,0.0037128712871287127,808
+software,Software engineer (general),JAX,tool,0.0024752475247524753,808
+software,Software engineer (general),scikit-learn,tool,0.0,808
+software,Software engineer (general),Hugging Face,tool,0.0,808
+software,Software engineer (general),Gradient boosting libraries,tool,0.0,808
+software,Software engineer (general),GPU programming (CUDA),tool,0.02103960396039604,808
+software,Software engineer (general),Model serving,tool,0.02103960396039604,808
+software,Software engineer (general),MLOps,tool,0.017326732673267328,808
+software,Software engineer (general),Distributed training,concept,0.011138613861386138,808
+software,Software engineer (general),Spark,tool,0.04579207920792079,808
+software,Software engineer (general),Kafka and streaming,tool,0.0952970297029703,808
+software,Software engineer (general),Workflow orchestration,tool,0.01608910891089109,808
+software,Software engineer (general),dbt,tool,0.006188118811881188,808
+software,Software engineer (general),ETL / data pipelines,concept,0.09777227722772278,808
+software,Software engineer (general),Data warehousing,tool,0.03217821782178218,808
+software,Software engineer (general),Databricks and lakehouse,tool,0.05693069306930693,808
+software,Software engineer (general),Data modeling,concept,0.03217821782178218,808
+software,Software engineer (general),Hadoop ecosystem,tool,0.017326732673267328,808
+software,Software engineer (general),Distributed query engines,tool,0.009900990099009901,808
+software,Software engineer (general),Big data,concept,0.05198019801980198,808
+software,Software engineer (general),PostgreSQL,tool,0.11014851485148515,808
+software,Software engineer (general),MySQL,tool,0.03094059405940594,808
+software,Software engineer (general),NoSQL databases,tool,0.10767326732673267,808
+software,Software engineer (general),Redis,tool,0.03589108910891089,808
+software,Software engineer (general),Elasticsearch,tool,0.018564356435643563,808
+software,Software engineer (general),ClickHouse,tool,0.013613861386138614,808
+software,Software engineer (general),Relational databases,concept,0.04455445544554455,808
+software,Software engineer (general),Graph databases,concept,0.0,808
+software,Software engineer (general),AWS,tool,0.17698019801980197,808
+software,Software engineer (general),GCP,tool,0.0853960396039604,808
+software,Software engineer (general),Azure,tool,0.09282178217821782,808
+software,Software engineer (general),Kubernetes,tool,0.18811881188118812,808
+software,Software engineer (general),Docker and containers,tool,0.12995049504950495,808
+software,Software engineer (general),Infrastructure as code,tool,0.0952970297029703,808
+software,Software engineer (general),CI/CD,tool,0.19306930693069307,808
+software,Software engineer (general),Linux,tool,0.15717821782178218,808
+software,Software engineer (general),Observability,tool,0.2561881188118812,808
+software,Software engineer (general),Cloud computing,concept,0.14232673267326731,808
+software,Software engineer (general),High-performance computing,concept,0.04207920792079208,808
+software,Software engineer (general),Distributed systems,concept,0.3972772277227723,808
+software,Software engineer (general),System design,concept,0.1485148514851485,808
+software,Software engineer (general),Microservices,concept,0.06806930693069307,808
+software,Software engineer (general),APIs,concept,0.29455445544554454,808
+software,Software engineer (general),Concurrency,concept,0.08787128712871287,808
+software,Software engineer (general),Software testing,practice,0.10396039603960396,808
+software,Software engineer (general),Version control (Git),tool,0.11633663366336634,808
+software,Software engineer (general),Code review,practice,0.1745049504950495,808
+software,Software engineer (general),Debugging,practice,0.3069306930693069,808
+software,Software engineer (general),Performance optimization,concept,0.2079207920792079,808
+software,Software engineer (general),Frontend development,concept,0.25742574257425743,808
+software,Software engineer (general),Backend development,concept,0.40965346534653463,808
+software,Software engineer (general),Mobile development,concept,0.038366336633663366,808
+software,Software engineer (general),Security engineering,concept,0.0853960396039604,808
+software,Software engineer (general),Networking,concept,0.0655940594059406,808
+software,Software engineer (general),Compilers and programming languages,concept,0.011138613861386138,808
+software,Software engineer (general),Operating systems,concept,0.10272277227722772,808
+software,Software engineer (general),Agile practices,practice,0.04702970297029703,808
+software,Software engineer (general),Site reliability engineering,concept,0.1782178217821782,808
+software,Software engineer (general),Data visualization,concept,0.039603960396039604,808
+software,Software engineer (general),BI tools,tool,0.007425742574257425,808
+software,Software engineer (general),Dashboards,concept,0.0594059405940594,808
+software,Software engineer (general),Excel / spreadsheets,tool,0.007425742574257425,808
+software,Software engineer (general),Pandas / NumPy,tool,0.0037128712871287127,808
+software,Software engineer (general),Data analysis,concept,0.12623762376237624,808
+software,Software engineer (general),Data science ethics and privacy,concept,0.02599009900990099,808
+software,Software engineer (general),ROS,tool,0.011138613861386138,808
+software,Software engineer (general),Robotics simulation,concept,0.16336633663366337,808
+software,Software engineer (general),SLAM and localization,concept,0.0,808
+software,Software engineer (general),State estimation,concept,0.023514851485148515,808
+software,Software engineer (general),Sensor fusion,concept,0.05816831683168317,808
+software,Software engineer (general),Perception,concept,0.02599009900990099,808
+software,Software engineer (general),Computer vision,concept,0.017326732673267328,808
+software,Software engineer (general),3D vision and point clouds,concept,0.0024752475247524753,808
+software,Software engineer (general),Motion planning,concept,0.03341584158415842,808
+software,Software engineer (general),Control systems,concept,0.022277227722772276,808
+software,Software engineer (general),Kinematics and dynamics,concept,0.011138613861386138,808
+software,Software engineer (general),Robotic manipulation,concept,0.0,808
+software,Software engineer (general),Robot learning,concept,0.0049504950495049506,808
+software,Software engineer (general),Embedded systems,concept,0.10396039603960396,808
+software,Software engineer (general),Real-time systems,concept,0.050742574257425746,808
+software,Software engineer (general),"Robot sensors (LiDAR, radar, IMU)",concept,0.027227722772277228,808
+software,Software engineer (general),Hardware interfaces,tool,0.04084158415841584,808
+software,Software engineer (general),FPGA and hardware design,tool,0.008663366336633664,808
+software,Software engineer (general),Mechatronics and actuators,concept,0.024752475247524754,808
+software,Software engineer (general),"Guidance, navigation and control",concept,0.03589108910891089,808
+software,Software engineer (general),Safety-critical systems,concept,0.18935643564356436,808
+software,Software engineer (general),Hardware testing and validation,concept,0.07797029702970297,808
+software,Software engineer (general),Electrical engineering,concept,0.07797029702970297,808
+software,Software engineer (general),Autonomous vehicles,practice,0.11014851485148515,808

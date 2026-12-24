@@ -1,22 +1,22 @@
 {
-  "as_of": "2026-12-23",
-  "n_open": 3159,
-  "n_analyzed": 2552,
-  "n_ds": 689,
-  "n_sw": 1556,
+  "as_of": "2026-12-24",
+  "n_open": 3152,
+  "n_analyzed": 2548,
+  "n_ds": 686,
+  "n_sw": 1555,
   "n_rob": 307,
   "n_companies": 53,
   "n_courses": 176,
-  "collection_dates": 40,
-  "history_postings": 3767,
-  "trend_span_days": 46,
+  "collection_dates": 41,
+  "history_postings": 3768,
+  "trend_span_days": 47,
   "readiness": {
     "MS Computational Data Science": {
-      "all_levels": 0.4042,
-      "entry_mid": 0.4023
+      "all_levels": 0.4033,
+      "entry_mid": 0.4005
     },
     "MS Computer Science": {
-      "all_levels": 0.2328,
+      "all_levels": 0.2329,
       "entry_mid": 0.237
     },
     "MS Robotics": {
@@ -41,8 +41,8 @@
       "Backend development",
       "Site reliability engineering",
       "APIs",
-      "Frontend development",
       "Safety-critical systems",
+      "Frontend development",
       "Performance optimization",
       "Cloud computing",
       "AI agents",
