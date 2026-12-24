@@ -11,30 +11,39 @@ them against the 2025-26 course catalogs of three UCR graduate programs.
 | M.S. Computer Science | software, backend, infrastructure, full-stack, and security roles |
 | M.S. Robotics | embedded, controls, autonomy, perception, and robotics software roles |
 
-> **Status:** complete, tested (60 tests), and refreshed daily by GitHub Actions.
-> Full results: [`outputs/report.md`](outputs/report.md).
+**Live dashboard: [ucr-skill-gap.vercel.app](https://ucr-skill-gap.vercel.app)** (rebuilt every day
+from the latest postings). Full written results: [`outputs/report.md`](outputs/report.md).
+
+[![dashboard](docs/dashboard.png)](https://ucr-skill-gap.vercel.app)
+
+> **Status:** complete, tested (61 tests), and refreshed daily by GitHub Actions. Each run collects
+> postings, reruns the analysis, commits the results, and Vercel redeploys the dashboard.
 
 **Extraction accuracy:** 91.5% precision, 94.2% recall (F1 92.8%) on a stratified sample of 141
 extracted skill mentions from 12 postings. Labels were model-drafted and every disputed call
 (12 false positives, 8 misses) was reviewed by hand.
 Workbook: [`data/labels/2026-11-13-label-sheet.xlsx`](data/labels/2026-11-13-label-sheet.xlsx).
 
-## Findings (Nov 13 2026: 2,695 postings from 54 employers)
+## Findings (Dec 23 2026: 2,552 postings from 53 employers, 40 daily collections)
 
 ![readiness](outputs/figures/readiness.png)
 
-- **Readiness** (demand-weighted coverage of each program's top 20 concept skills): Robotics 41%,
-  CDS 37%, CS 22%. CS is lowest because no course is required of every student, so every topic
+- **Readiness** (demand-weighted coverage of each program's top 20 concept skills): CDS 40%,
+  Robotics 40%, CS 23%. CS is lowest because no course is required of every student, so every topic
   depends on electives.
-- **M.S. CDS:** experimentation and A/B testing (23% of data science postings) and model evaluation
-  (22%) appear in no course description. LLMs are in 46% of postings and only one elective (EE 269)
-  covers them. Readiness is 66% for data scientist roles but 24% for AI/LLM engineer and 20% for AI
+- **M.S. CDS:** experimentation and A/B testing (22% of data science postings) and model evaluation
+  (22%) appear in no course description. LLMs are in 43% of postings and only one elective (EE 269)
+  covers them. Readiness is 65% for data scientist roles but 25% for AI/LLM engineer and 22% for AI
   platform engineer roles.
-- **M.S. CS:** backend development (42% of software postings), APIs (31%), and site reliability
-  engineering (24%) are the largest gaps.
-- **M.S. Robotics:** safety-critical systems (31% of robotics postings), embedded systems (38% vs 8%
-  exposure), and hardware testing and validation (20%) are the largest gaps. Readiness is highest for
-  autonomy and planning roles (57%) and lowest for embedded and firmware roles (21%).
+- **M.S. CS:** backend development (43% of software postings vs 11% exposure), APIs (32% vs 11%),
+  and site reliability engineering (27% vs 0%) are the largest gaps. Readiness is lowest for
+  full-stack and frontend roles (14%).
+- **M.S. Robotics:** embedded systems (38% of robotics postings vs 8% exposure), safety-critical
+  systems (29% vs 0%), and hardware testing and validation (21% vs 0%) are the largest gaps. Readiness
+  is highest for autonomy and planning roles (55%) and lowest for embedded and firmware roles (21%).
+- **Trends:** over 46 days no skill's demand changed significantly in any role family. The largest raw
+  move (robotics perception, 34% to 24%) has a corrected q-value of 1.0. Skill demand in these roles is
+  stable on a six-week horizon, so the gaps above are not artifacts of one week's postings.
 
 ![quadrants](outputs/figures/quadrants.png)
 ![roles](outputs/figures/readiness_by_role.png)
@@ -76,16 +85,22 @@ Workbook: [`data/labels/2026-11-13-label-sheet.xlsx`](data/labels/2026-11-13-lab
 5. **Concepts vs tools.** Catalog descriptions name concepts ("relational data model"), not tools
    ("PostgreSQL"). Only concepts get a gap score. Tools (Python, PyTorch, AWS) and practices (debugging,
    code review) are reported as demand only, instead of being shown as false gaps.
-6. **Trends.** Demand is recomputed for the postings open on every collection date. Emerging and
-   declining flags switch on once the history spans 14 days, so a few days of noise is never called a trend.
+6. **Trends.** Demand is recomputed for the postings open on every collection date. A skill is flagged
+   emerging or declining only when a two-proportion z-test between the first and last date is significant
+   after Benjamini-Hochberg correction across every skill tested (411 skill and role-family pairs, so about
+   20 would pass an uncorrected 5% test by chance), the change is at least 3 points, and the history spans
+   at least 14 days.
+7. **Dashboard** ([`skillgap/site.py`](skillgap/site.py)). Each run writes a static page to
+   `outputs/site/` with the results embedded as JSON and charts drawn by Vega-Lite (bundled, no CDN).
+   Vercel serves that folder, so the page loads instantly and never sleeps.
 
 ## Run it
 
 ```bash
 pip install -e ".[dashboard,dev]"
-make test         # 60 tests
+make test         # 61 tests
 make run          # writes outputs/report.md, 16 CSV/JSON tables, and 11 charts
-make dashboard    # local Streamlit dashboard
+make dashboard    # local Streamlit dashboard (the public one is outputs/site/index.html)
 python -m skillgap extract "Experience with ROS 2, Kalman filters and C/C++"
 python -m skillgap discover --family robotics
 ```
@@ -99,10 +114,12 @@ python -m skillgap discover --family robotics
 | `surface_form_audit.csv`, `taxonomy_review_queue.csv` | taxonomy audit and discovered terms to review |
 | `analyzed_postings.csv`, `curriculum_annotated.csv` | every analyzed posting and course with its extracted skills |
 | `summary.json` | headline numbers |
+| `site/index.html` | the static dashboard deployed to Vercel |
 
 ## Limitations
 
 - Exposure is a lower bound: a course can teach a concept its short catalog description does not name.
 - Electives are modeled as a uniform choice. Real students cluster in popular electives.
-- Career boards over-represent tech companies and funded startups. Robotics has the smallest sample (302).
-- Trends need a few more weeks of daily collection before they mean anything.
+- Career boards over-represent tech companies and funded startups. Robotics has the smallest sample (307).
+- Six weeks is a short window for hiring trends. The significance test will flag real shifts as the
+  history grows.
