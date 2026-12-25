@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-24",
-  "n_open": 3152,
-  "n_analyzed": 2548,
+  "as_of": "2026-12-25",
+  "n_open": 3151,
+  "n_analyzed": 2547,
   "n_ds": 686,
-  "n_sw": 1555,
+  "n_sw": 1554,
   "n_rob": 307,
   "n_companies": 53,
   "n_courses": 176,
-  "collection_dates": 41,
+  "collection_dates": 42,
   "history_postings": 3768,
-  "trend_span_days": 47,
+  "trend_span_days": 48,
   "readiness": {
     "MS Computational Data Science": {
       "all_levels": 0.4033,
