@@ -68,11 +68,11 @@ software,Full-stack / frontend,Backend development,concept,0.5448717948717948,15
 software,Full-stack / frontend,APIs,concept,0.41025641025641024,156,MS Computer Science,0.1063829787234043,CS 167,0.30387343153300594
 software,Full-stack / frontend,Mobile development,concept,0.26282051282051283,156,MS Computer Science,0.0,,0.26282051282051283
 software,Full-stack / frontend,Site reliability engineering,concept,0.1987179487179487,156,MS Computer Science,0.0,,0.1987179487179487
-software,Infrastructure / SRE,Site reliability engineering,concept,0.42685851318944845,417,MS Computer Science,0.0,,0.42685851318944845
-software,Infrastructure / SRE,Backend development,concept,0.34772182254196643,417,MS Computer Science,0.1063829787234043,CS 110,0.24133884381856213
-software,Infrastructure / SRE,APIs,concept,0.31894484412470026,417,MS Computer Science,0.1063829787234043,CS 167,0.21256186540129596
-software,Infrastructure / SRE,Cloud computing,concept,0.30455635491606714,417,MS Computer Science,0.1063829787234043,CS 208,0.19817337619266284
-software,Infrastructure / SRE,Safety-critical systems,concept,0.14148681055155876,417,MS Computer Science,0.0,,0.14148681055155876
+software,Infrastructure / SRE,Site reliability engineering,concept,0.42788461538461536,416,MS Computer Science,0.0,,0.42788461538461536
+software,Infrastructure / SRE,Backend development,concept,0.34615384615384615,416,MS Computer Science,0.1063829787234043,CS 110,0.23977086743044185
+software,Infrastructure / SRE,APIs,concept,0.31971153846153844,416,MS Computer Science,0.1063829787234043,CS 167,0.21332855973813414
+software,Infrastructure / SRE,Cloud computing,concept,0.30528846153846156,416,MS Computer Science,0.1063829787234043,CS 208,0.19890548281505727
+software,Infrastructure / SRE,Safety-critical systems,concept,0.14182692307692307,416,MS Computer Science,0.0,,0.14182692307692307
 software,Security engineer,Site reliability engineering,concept,0.5,60,MS Computer Science,0.0,,0.5
 software,Security engineer,Security engineering,concept,0.85,60,MS Computer Science,0.43015444848991213,"CS 255, CS 254, CS 216, CS 250, CS 165",0.41984555151008784
 software,Security engineer,Backend development,concept,0.2833333333333333,60,MS Computer Science,0.1063829787234043,CS 110,0.17695035460992903

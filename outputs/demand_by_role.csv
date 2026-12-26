@@ -1917,143 +1917,143 @@ software,Full-stack / frontend,Safety-critical systems,concept,0.141025641025641
 software,Full-stack / frontend,Hardware testing and validation,concept,0.01282051282051282,156
 software,Full-stack / frontend,Electrical engineering,concept,0.019230769230769232,156
 software,Full-stack / frontend,Autonomous vehicles,practice,0.02564102564102564,156
-software,Infrastructure / SRE,Python,tool,0.565947242206235,417
-software,Infrastructure / SRE,SQL,tool,0.09832134292565947,417
-software,Infrastructure / SRE,Java,tool,0.21342925659472423,417
-software,Infrastructure / SRE,C++,tool,0.2302158273381295,417
-software,Infrastructure / SRE,C,tool,0.02158273381294964,417
-software,Infrastructure / SRE,Go,tool,0.35731414868105515,417
-software,Infrastructure / SRE,Rust,tool,0.13189448441247004,417
-software,Infrastructure / SRE,Scala,tool,0.050359712230215826,417
-software,Infrastructure / SRE,Kotlin,tool,0.03836930455635491,417
-software,Infrastructure / SRE,TypeScript,tool,0.10311750599520383,417
-software,Infrastructure / SRE,JavaScript,tool,0.0671462829736211,417
-software,Infrastructure / SRE,C#,tool,0.047961630695443645,417
-software,Infrastructure / SRE,R,tool,0.0,417
-software,Infrastructure / SRE,MATLAB,tool,0.004796163069544364,417
-software,Infrastructure / SRE,Bash / shell,tool,0.09592326139088729,417
-software,Infrastructure / SRE,Ruby,tool,0.03836930455635491,417
-software,Infrastructure / SRE,Swift,tool,0.02877697841726619,417
-software,Infrastructure / SRE,Machine learning,concept,0.1510791366906475,417
-software,Infrastructure / SRE,Deep learning,concept,0.002398081534772182,417
-software,Infrastructure / SRE,Reinforcement learning,concept,0.016786570743405275,417
-software,Infrastructure / SRE,Statistics,concept,0.026378896882494004,417
-software,Infrastructure / SRE,Probability and Bayesian methods,concept,0.002398081534772182,417
-software,Infrastructure / SRE,Experimentation and A/B testing,concept,0.045563549160671464,417
-software,Infrastructure / SRE,Causal inference,concept,0.0,417
-software,Infrastructure / SRE,Time series and forecasting,concept,0.009592326139088728,417
-software,Infrastructure / SRE,Recommender systems,concept,0.002398081534772182,417
-software,Infrastructure / SRE,Search and ranking,concept,0.007194244604316547,417
-software,Infrastructure / SRE,Anomaly detection,concept,0.002398081534772182,417
-software,Infrastructure / SRE,Mathematical optimization,concept,0.0,417
-software,Infrastructure / SRE,Linear algebra,concept,0.002398081534772182,417
-software,Infrastructure / SRE,Classical ML methods,concept,0.04316546762589928,417
-software,Infrastructure / SRE,Feature engineering,concept,0.007194244604316547,417
-software,Infrastructure / SRE,Data mining,concept,0.0,417
-software,Infrastructure / SRE,Large language models,concept,0.09832134292565947,417
-software,Infrastructure / SRE,Generative AI,concept,0.016786570743405275,417
-software,Infrastructure / SRE,Fine-tuning and post-training,concept,0.014388489208633094,417
-software,Infrastructure / SRE,Retrieval-augmented generation,concept,0.002398081534772182,417
-software,Infrastructure / SRE,Prompt engineering,concept,0.004796163069544364,417
-software,Infrastructure / SRE,Embeddings and vector search,concept,0.007194244604316547,417
-software,Infrastructure / SRE,AI agents,concept,0.15587529976019185,417
-software,Infrastructure / SRE,LLM frameworks,tool,0.002398081534772182,417
-software,Infrastructure / SRE,Model evaluation,concept,0.02877697841726619,417
-software,Infrastructure / SRE,Transformers,concept,0.0,417
-software,Infrastructure / SRE,Diffusion models,concept,0.0,417
-software,Infrastructure / SRE,Multimodal models,concept,0.002398081534772182,417
-software,Infrastructure / SRE,NLP,concept,0.002398081534772182,417
-software,Infrastructure / SRE,Inference optimization,concept,0.014388489208633094,417
-software,Infrastructure / SRE,PyTorch,tool,0.004796163069544364,417
-software,Infrastructure / SRE,TensorFlow,tool,0.002398081534772182,417
-software,Infrastructure / SRE,JAX,tool,0.004796163069544364,417
-software,Infrastructure / SRE,scikit-learn,tool,0.0,417
-software,Infrastructure / SRE,Hugging Face,tool,0.0,417
-software,Infrastructure / SRE,Gradient boosting libraries,tool,0.0,417
-software,Infrastructure / SRE,GPU programming (CUDA),tool,0.026378896882494004,417
-software,Infrastructure / SRE,Model serving,tool,0.02158273381294964,417
-software,Infrastructure / SRE,MLOps,tool,0.026378896882494004,417
-software,Infrastructure / SRE,Distributed training,concept,0.016786570743405275,417
-software,Infrastructure / SRE,Spark,tool,0.08633093525179857,417
-software,Infrastructure / SRE,Kafka and streaming,tool,0.11750599520383694,417
-software,Infrastructure / SRE,Workflow orchestration,tool,0.05995203836930456,417
-software,Infrastructure / SRE,dbt,tool,0.019184652278177457,417
-software,Infrastructure / SRE,ETL / data pipelines,concept,0.09592326139088729,417
-software,Infrastructure / SRE,Data warehousing,tool,0.0671462829736211,417
-software,Infrastructure / SRE,Databricks and lakehouse,tool,0.045563549160671464,417
-software,Infrastructure / SRE,Data modeling,concept,0.07194244604316546,417
-software,Infrastructure / SRE,Hadoop ecosystem,tool,0.02158273381294964,417
-software,Infrastructure / SRE,Distributed query engines,tool,0.03597122302158273,417
-software,Infrastructure / SRE,Big data,concept,0.08393285371702638,417
-software,Infrastructure / SRE,PostgreSQL,tool,0.09832134292565947,417
-software,Infrastructure / SRE,MySQL,tool,0.03117505995203837,417
-software,Infrastructure / SRE,NoSQL databases,tool,0.09592326139088729,417
-software,Infrastructure / SRE,Redis,tool,0.05995203836930456,417
-software,Infrastructure / SRE,Elasticsearch,tool,0.0407673860911271,417
-software,Infrastructure / SRE,ClickHouse,tool,0.050359712230215826,417
-software,Infrastructure / SRE,Relational databases,concept,0.04316546762589928,417
-software,Infrastructure / SRE,Graph databases,concept,0.0,417
-software,Infrastructure / SRE,AWS,tool,0.3333333333333333,417
-software,Infrastructure / SRE,GCP,tool,0.15587529976019185,417
-software,Infrastructure / SRE,Azure,tool,0.11510791366906475,417
-software,Infrastructure / SRE,Kubernetes,tool,0.4988009592326139,417
-software,Infrastructure / SRE,Docker and containers,tool,0.24940047961630696,417
-software,Infrastructure / SRE,Infrastructure as code,tool,0.31894484412470026,417
-software,Infrastructure / SRE,CI/CD,tool,0.2637889688249401,417
-software,Infrastructure / SRE,Linux,tool,0.26139088729016785,417
-software,Infrastructure / SRE,Observability,tool,0.44844124700239807,417
-software,Infrastructure / SRE,Cloud computing,concept,0.30455635491606714,417
-software,Infrastructure / SRE,High-performance computing,concept,0.03597122302158273,417
-software,Infrastructure / SRE,Distributed systems,concept,0.45083932853717024,417
-software,Infrastructure / SRE,System design,concept,0.1366906474820144,417
-software,Infrastructure / SRE,Microservices,concept,0.09592326139088729,417
-software,Infrastructure / SRE,APIs,concept,0.31894484412470026,417
-software,Infrastructure / SRE,Concurrency,concept,0.09592326139088729,417
-software,Infrastructure / SRE,Software testing,practice,0.047961630695443645,417
-software,Infrastructure / SRE,Version control (Git),tool,0.14148681055155876,417
-software,Infrastructure / SRE,Code review,practice,0.11270983213429256,417
-software,Infrastructure / SRE,Debugging,practice,0.38848920863309355,417
-software,Infrastructure / SRE,Performance optimization,concept,0.21342925659472423,417
-software,Infrastructure / SRE,Frontend development,concept,0.13189448441247004,417
-software,Infrastructure / SRE,Backend development,concept,0.34772182254196643,417
-software,Infrastructure / SRE,Mobile development,concept,0.05275779376498801,417
-software,Infrastructure / SRE,Security engineering,concept,0.11270983213429256,417
-software,Infrastructure / SRE,Networking,concept,0.12709832134292565,417
-software,Infrastructure / SRE,Compilers and programming languages,concept,0.007194244604316547,417
-software,Infrastructure / SRE,Operating systems,concept,0.2014388489208633,417
-software,Infrastructure / SRE,Agile practices,practice,0.03836930455635491,417
-software,Infrastructure / SRE,Site reliability engineering,concept,0.42685851318944845,417
-software,Infrastructure / SRE,Data visualization,concept,0.016786570743405275,417
-software,Infrastructure / SRE,BI tools,tool,0.011990407673860911,417
-software,Infrastructure / SRE,Dashboards,concept,0.09112709832134293,417
-software,Infrastructure / SRE,Excel / spreadsheets,tool,0.009592326139088728,417
-software,Infrastructure / SRE,Pandas / NumPy,tool,0.002398081534772182,417
-software,Infrastructure / SRE,Data analysis,concept,0.14148681055155876,417
-software,Infrastructure / SRE,Data science ethics and privacy,concept,0.0407673860911271,417
-software,Infrastructure / SRE,ROS,tool,0.0,417
-software,Infrastructure / SRE,Robotics simulation,concept,0.05995203836930456,417
-software,Infrastructure / SRE,SLAM and localization,concept,0.0,417
-software,Infrastructure / SRE,State estimation,concept,0.0,417
-software,Infrastructure / SRE,Sensor fusion,concept,0.016786570743405275,417
-software,Infrastructure / SRE,Perception,concept,0.03836930455635491,417
-software,Infrastructure / SRE,Computer vision,concept,0.009592326139088728,417
-software,Infrastructure / SRE,3D vision and point clouds,concept,0.0,417
-software,Infrastructure / SRE,Motion planning,concept,0.0,417
-software,Infrastructure / SRE,Control systems,concept,0.016786570743405275,417
-software,Infrastructure / SRE,Kinematics and dynamics,concept,0.0,417
-software,Infrastructure / SRE,Robotic manipulation,concept,0.0,417
-software,Infrastructure / SRE,Robot learning,concept,0.0,417
-software,Infrastructure / SRE,Embedded systems,concept,0.09592326139088729,417
-software,Infrastructure / SRE,Real-time systems,concept,0.026378896882494004,417
-software,Infrastructure / SRE,"Robot sensors (LiDAR, radar, IMU)",concept,0.019184652278177457,417
-software,Infrastructure / SRE,Hardware interfaces,tool,0.04316546762589928,417
-software,Infrastructure / SRE,FPGA and hardware design,tool,0.016786570743405275,417
-software,Infrastructure / SRE,Mechatronics and actuators,concept,0.004796163069544364,417
-software,Infrastructure / SRE,"Guidance, navigation and control",concept,0.004796163069544364,417
-software,Infrastructure / SRE,Safety-critical systems,concept,0.14148681055155876,417
-software,Infrastructure / SRE,Hardware testing and validation,concept,0.026378896882494004,417
-software,Infrastructure / SRE,Electrical engineering,concept,0.06235011990407674,417
-software,Infrastructure / SRE,Autonomous vehicles,practice,0.08872901678657075,417
+software,Infrastructure / SRE,Python,tool,0.5673076923076923,416
+software,Infrastructure / SRE,SQL,tool,0.09615384615384616,416
+software,Infrastructure / SRE,Java,tool,0.21153846153846154,416
+software,Infrastructure / SRE,C++,tool,0.2283653846153846,416
+software,Infrastructure / SRE,C,tool,0.021634615384615384,416
+software,Infrastructure / SRE,Go,tool,0.3557692307692308,416
+software,Infrastructure / SRE,Rust,tool,0.13221153846153846,416
+software,Infrastructure / SRE,Scala,tool,0.04807692307692308,416
+software,Infrastructure / SRE,Kotlin,tool,0.038461538461538464,416
+software,Infrastructure / SRE,TypeScript,tool,0.10336538461538461,416
+software,Infrastructure / SRE,JavaScript,tool,0.0673076923076923,416
+software,Infrastructure / SRE,C#,tool,0.04807692307692308,416
+software,Infrastructure / SRE,R,tool,0.0,416
+software,Infrastructure / SRE,MATLAB,tool,0.004807692307692308,416
+software,Infrastructure / SRE,Bash / shell,tool,0.09615384615384616,416
+software,Infrastructure / SRE,Ruby,tool,0.038461538461538464,416
+software,Infrastructure / SRE,Swift,tool,0.028846153846153848,416
+software,Infrastructure / SRE,Machine learning,concept,0.14903846153846154,416
+software,Infrastructure / SRE,Deep learning,concept,0.002403846153846154,416
+software,Infrastructure / SRE,Reinforcement learning,concept,0.016826923076923076,416
+software,Infrastructure / SRE,Statistics,concept,0.026442307692307692,416
+software,Infrastructure / SRE,Probability and Bayesian methods,concept,0.002403846153846154,416
+software,Infrastructure / SRE,Experimentation and A/B testing,concept,0.04567307692307692,416
+software,Infrastructure / SRE,Causal inference,concept,0.0,416
+software,Infrastructure / SRE,Time series and forecasting,concept,0.009615384615384616,416
+software,Infrastructure / SRE,Recommender systems,concept,0.002403846153846154,416
+software,Infrastructure / SRE,Search and ranking,concept,0.007211538461538462,416
+software,Infrastructure / SRE,Anomaly detection,concept,0.002403846153846154,416
+software,Infrastructure / SRE,Mathematical optimization,concept,0.0,416
+software,Infrastructure / SRE,Linear algebra,concept,0.002403846153846154,416
+software,Infrastructure / SRE,Classical ML methods,concept,0.04326923076923077,416
+software,Infrastructure / SRE,Feature engineering,concept,0.007211538461538462,416
+software,Infrastructure / SRE,Data mining,concept,0.0,416
+software,Infrastructure / SRE,Large language models,concept,0.09615384615384616,416
+software,Infrastructure / SRE,Generative AI,concept,0.016826923076923076,416
+software,Infrastructure / SRE,Fine-tuning and post-training,concept,0.014423076923076924,416
+software,Infrastructure / SRE,Retrieval-augmented generation,concept,0.002403846153846154,416
+software,Infrastructure / SRE,Prompt engineering,concept,0.004807692307692308,416
+software,Infrastructure / SRE,Embeddings and vector search,concept,0.007211538461538462,416
+software,Infrastructure / SRE,AI agents,concept,0.15625,416
+software,Infrastructure / SRE,LLM frameworks,tool,0.002403846153846154,416
+software,Infrastructure / SRE,Model evaluation,concept,0.028846153846153848,416
+software,Infrastructure / SRE,Transformers,concept,0.0,416
+software,Infrastructure / SRE,Diffusion models,concept,0.0,416
+software,Infrastructure / SRE,Multimodal models,concept,0.002403846153846154,416
+software,Infrastructure / SRE,NLP,concept,0.002403846153846154,416
+software,Infrastructure / SRE,Inference optimization,concept,0.014423076923076924,416
+software,Infrastructure / SRE,PyTorch,tool,0.004807692307692308,416
+software,Infrastructure / SRE,TensorFlow,tool,0.002403846153846154,416
+software,Infrastructure / SRE,JAX,tool,0.004807692307692308,416
+software,Infrastructure / SRE,scikit-learn,tool,0.0,416
+software,Infrastructure / SRE,Hugging Face,tool,0.0,416
+software,Infrastructure / SRE,Gradient boosting libraries,tool,0.0,416
+software,Infrastructure / SRE,GPU programming (CUDA),tool,0.026442307692307692,416
+software,Infrastructure / SRE,Model serving,tool,0.021634615384615384,416
+software,Infrastructure / SRE,MLOps,tool,0.026442307692307692,416
+software,Infrastructure / SRE,Distributed training,concept,0.016826923076923076,416
+software,Infrastructure / SRE,Spark,tool,0.08653846153846154,416
+software,Infrastructure / SRE,Kafka and streaming,tool,0.11538461538461539,416
+software,Infrastructure / SRE,Workflow orchestration,tool,0.06009615384615385,416
+software,Infrastructure / SRE,dbt,tool,0.019230769230769232,416
+software,Infrastructure / SRE,ETL / data pipelines,concept,0.09375,416
+software,Infrastructure / SRE,Data warehousing,tool,0.0673076923076923,416
+software,Infrastructure / SRE,Databricks and lakehouse,tool,0.04567307692307692,416
+software,Infrastructure / SRE,Data modeling,concept,0.06971153846153846,416
+software,Infrastructure / SRE,Hadoop ecosystem,tool,0.021634615384615384,416
+software,Infrastructure / SRE,Distributed query engines,tool,0.03365384615384615,416
+software,Infrastructure / SRE,Big data,concept,0.08413461538461539,416
+software,Infrastructure / SRE,PostgreSQL,tool,0.0985576923076923,416
+software,Infrastructure / SRE,MySQL,tool,0.03125,416
+software,Infrastructure / SRE,NoSQL databases,tool,0.09615384615384616,416
+software,Infrastructure / SRE,Redis,tool,0.06009615384615385,416
+software,Infrastructure / SRE,Elasticsearch,tool,0.040865384615384616,416
+software,Infrastructure / SRE,ClickHouse,tool,0.04807692307692308,416
+software,Infrastructure / SRE,Relational databases,concept,0.040865384615384616,416
+software,Infrastructure / SRE,Graph databases,concept,0.0,416
+software,Infrastructure / SRE,AWS,tool,0.3317307692307692,416
+software,Infrastructure / SRE,GCP,tool,0.15384615384615385,416
+software,Infrastructure / SRE,Azure,tool,0.11538461538461539,416
+software,Infrastructure / SRE,Kubernetes,tool,0.49759615384615385,416
+software,Infrastructure / SRE,Docker and containers,tool,0.25,416
+software,Infrastructure / SRE,Infrastructure as code,tool,0.3173076923076923,416
+software,Infrastructure / SRE,CI/CD,tool,0.2644230769230769,416
+software,Infrastructure / SRE,Linux,tool,0.2620192307692308,416
+software,Infrastructure / SRE,Observability,tool,0.4495192307692308,416
+software,Infrastructure / SRE,Cloud computing,concept,0.30528846153846156,416
+software,Infrastructure / SRE,High-performance computing,concept,0.036057692307692304,416
+software,Infrastructure / SRE,Distributed systems,concept,0.4495192307692308,416
+software,Infrastructure / SRE,System design,concept,0.13701923076923078,416
+software,Infrastructure / SRE,Microservices,concept,0.09615384615384616,416
+software,Infrastructure / SRE,APIs,concept,0.31971153846153844,416
+software,Infrastructure / SRE,Concurrency,concept,0.09615384615384616,416
+software,Infrastructure / SRE,Software testing,practice,0.04807692307692308,416
+software,Infrastructure / SRE,Version control (Git),tool,0.14182692307692307,416
+software,Infrastructure / SRE,Code review,practice,0.11298076923076923,416
+software,Infrastructure / SRE,Debugging,practice,0.3870192307692308,416
+software,Infrastructure / SRE,Performance optimization,concept,0.21153846153846154,416
+software,Infrastructure / SRE,Frontend development,concept,0.13221153846153846,416
+software,Infrastructure / SRE,Backend development,concept,0.34615384615384615,416
+software,Infrastructure / SRE,Mobile development,concept,0.052884615384615384,416
+software,Infrastructure / SRE,Security engineering,concept,0.11298076923076923,416
+software,Infrastructure / SRE,Networking,concept,0.12740384615384615,416
+software,Infrastructure / SRE,Compilers and programming languages,concept,0.007211538461538462,416
+software,Infrastructure / SRE,Operating systems,concept,0.20192307692307693,416
+software,Infrastructure / SRE,Agile practices,practice,0.038461538461538464,416
+software,Infrastructure / SRE,Site reliability engineering,concept,0.42788461538461536,416
+software,Infrastructure / SRE,Data visualization,concept,0.016826923076923076,416
+software,Infrastructure / SRE,BI tools,tool,0.01201923076923077,416
+software,Infrastructure / SRE,Dashboards,concept,0.09134615384615384,416
+software,Infrastructure / SRE,Excel / spreadsheets,tool,0.009615384615384616,416
+software,Infrastructure / SRE,Pandas / NumPy,tool,0.002403846153846154,416
+software,Infrastructure / SRE,Data analysis,concept,0.13942307692307693,416
+software,Infrastructure / SRE,Data science ethics and privacy,concept,0.040865384615384616,416
+software,Infrastructure / SRE,ROS,tool,0.0,416
+software,Infrastructure / SRE,Robotics simulation,concept,0.06009615384615385,416
+software,Infrastructure / SRE,SLAM and localization,concept,0.0,416
+software,Infrastructure / SRE,State estimation,concept,0.0,416
+software,Infrastructure / SRE,Sensor fusion,concept,0.016826923076923076,416
+software,Infrastructure / SRE,Perception,concept,0.038461538461538464,416
+software,Infrastructure / SRE,Computer vision,concept,0.009615384615384616,416
+software,Infrastructure / SRE,3D vision and point clouds,concept,0.0,416
+software,Infrastructure / SRE,Motion planning,concept,0.0,416
+software,Infrastructure / SRE,Control systems,concept,0.016826923076923076,416
+software,Infrastructure / SRE,Kinematics and dynamics,concept,0.0,416
+software,Infrastructure / SRE,Robotic manipulation,concept,0.0,416
+software,Infrastructure / SRE,Robot learning,concept,0.0,416
+software,Infrastructure / SRE,Embedded systems,concept,0.09615384615384616,416
+software,Infrastructure / SRE,Real-time systems,concept,0.026442307692307692,416
+software,Infrastructure / SRE,"Robot sensors (LiDAR, radar, IMU)",concept,0.019230769230769232,416
+software,Infrastructure / SRE,Hardware interfaces,tool,0.04326923076923077,416
+software,Infrastructure / SRE,FPGA and hardware design,tool,0.016826923076923076,416
+software,Infrastructure / SRE,Mechatronics and actuators,concept,0.004807692307692308,416
+software,Infrastructure / SRE,"Guidance, navigation and control",concept,0.004807692307692308,416
+software,Infrastructure / SRE,Safety-critical systems,concept,0.14182692307692307,416
+software,Infrastructure / SRE,Hardware testing and validation,concept,0.026442307692307692,416
+software,Infrastructure / SRE,Electrical engineering,concept,0.0625,416
+software,Infrastructure / SRE,Autonomous vehicles,practice,0.0889423076923077,416
 software,Security engineer,Python,tool,0.6833333333333333,60
 software,Security engineer,SQL,tool,0.0,60
 software,Security engineer,Java,tool,0.15,60
