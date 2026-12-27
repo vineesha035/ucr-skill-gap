@@ -4,11 +4,11 @@ data_science,AI / LLM engineer,Large language models,concept,0.6611570247933884,
 data_science,AI / LLM engineer,APIs,concept,0.35537190082644626,121,MS Computational Data Science,0.0,,0.35537190082644626
 data_science,AI / LLM engineer,AI agents,concept,0.5537190082644629,121,MS Computational Data Science,0.26086956521739135,CS 258,0.2928494430470715
 data_science,AI / LLM engineer,Generative AI,concept,0.18181818181818182,121,MS Computational Data Science,0.0,,0.18181818181818182
-data_science,AI platform engineer,Site reliability engineering,concept,0.22988505747126436,174,MS Computational Data Science,0.0,,0.22988505747126436
-data_science,AI platform engineer,APIs,concept,0.22413793103448276,174,MS Computational Data Science,0.0,,0.22413793103448276
-data_science,AI platform engineer,Backend development,concept,0.21839080459770116,174,MS Computational Data Science,0.0,,0.21839080459770116
-data_science,AI platform engineer,Model evaluation,concept,0.1781609195402299,174,MS Computational Data Science,0.0,,0.1781609195402299
-data_science,AI platform engineer,Distributed systems,concept,0.16666666666666666,174,MS Computational Data Science,0.0,,0.16666666666666666
+data_science,AI platform engineer,Site reliability engineering,concept,0.22857142857142856,175,MS Computational Data Science,0.0,,0.22857142857142856
+data_science,AI platform engineer,APIs,concept,0.22285714285714286,175,MS Computational Data Science,0.0,,0.22285714285714286
+data_science,AI platform engineer,Backend development,concept,0.21714285714285714,175,MS Computational Data Science,0.0,,0.21714285714285714
+data_science,AI platform engineer,Model evaluation,concept,0.17714285714285713,175,MS Computational Data Science,0.0,,0.17714285714285713
+data_science,AI platform engineer,Distributed systems,concept,0.1657142857142857,175,MS Computational Data Science,0.0,,0.1657142857142857
 data_science,Data analyst,Dashboards,concept,0.7142857142857143,7,MS Computational Data Science,0.0,,0.7142857142857143
 data_science,Data analyst,Experimentation and A/B testing,concept,0.2857142857142857,7,MS Computational Data Science,0.0,,0.2857142857142857
 data_science,Data analyst,ETL / data pipelines,concept,0.2857142857142857,7,MS Computational Data Science,0.0,,0.2857142857142857

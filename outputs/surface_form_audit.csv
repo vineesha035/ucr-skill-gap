@@ -16,7 +16,7 @@ Rust,rust,350
 Robotics simulation,simulation,342
 AI agents,agentic,331
 Linux,linux,315
-SQL,sql,313
+SQL,sql,314
 Frontend development,react,308
 TypeScript,typescript,296
 Site reliability engineering,on-call,295
@@ -235,8 +235,8 @@ Software testing,unit testing,31
 Frontend development,css,30
 Autonomous vehicles,self-driving,30
 Hadoop ecosystem,hadoop,29
-CI/CD,github actions,29
 Prompt engineering,prompt engineering,29
+CI/CD,github actions,29
 Big data,petabyte,29
 Classical ML methods,clustering,29
 Distributed systems,distributed system,29
@@ -283,8 +283,8 @@ Statistics,statistical modeling,24
 R,r,23
 Kubernetes,k8s,23
 Ruby,ruby on rails,23
-Mechatronics and actuators,actuator,23
 Safety-critical systems,functional safety,23
+Mechatronics and actuators,actuator,23
 Data warehousing,data warehouses,22
 AI agents,tool-calling,22
 AWS,ec2,22
@@ -304,8 +304,8 @@ Sensor fusion,sensor integration,21
 Embedded systems,bare metal,21
 Site reliability engineering,reliability engineering,20
 Cloud computing,serverless,20
-Distributed query engines,trino,20
 Hadoop ecosystem,hive,20
+Distributed query engines,trino,20
 AI agents,tool calling,20
 Microservices,microservice,20
 ROS,ros,20
@@ -458,8 +458,8 @@ Autonomous vehicles,uav,8
 MLOps,kubeflow,8
 High-performance computing,high performance computing,8
 Kinematics and dynamics,flight dynamics,8
-Control systems,controls engineering,8
 Control systems,control loops,8
+Control systems,controls engineering,8
 Electrical engineering,oscilloscope,8
 Robotics simulation,mujoco,8
 Distributed training,deepspeed,7
@@ -475,15 +475,15 @@ Software testing,integration tests,7
 Compilers and programming languages,static analysis,7
 Experimentation and A/B testing,experiment design,7
 ClickHouse,druid,7
-Observability,logging and monitoring,7
 AWS,lambda,7
+Observability,logging and monitoring,7
 Hardware testing and validation,hardware testing,7
 Deep learning,deep neural,7
 Robot learning,learning from demonstration,7
 Robot learning,vision-language-action,7
 Safety-critical systems,do-178,7
-Computer vision,semantic segmentation,7
 3D vision and point clouds,3d reconstruction,7
+Computer vision,semantic segmentation,7
 Computer vision,object tracking,7
 Distributed systems,fault tolerant,7
 High-performance computing,parallel programming,7
@@ -593,8 +593,8 @@ Control systems,optimal control,3
 Networking,computer networking,3
 3D vision and point clouds,gaussian splatting,3
 Embedded systems,embedded-software,3
-Data modeling,dimensional modeling,3
 BI tools,power bi,3
+Data modeling,dimensional modeling,3
 3D vision and point clouds,3d vision,3
 Frontend development,reactjs,3
 Kinematics and dynamics,inverse kinematics,3
@@ -637,8 +637,8 @@ Pandas / NumPy,polars,2
 C,c programming,2
 Hardware testing and validation,software in-the-loop,2
 Robotics simulation,carla,2
-Data visualization,matplotlib,2
 Data visualization,seaborn,2
+Data visualization,matplotlib,2
 "Guidance, navigation and control",gn&c,2
 Elasticsearch,lucene,2
 Kinematics and dynamics,multibody dynamics,2
@@ -665,8 +665,8 @@ Mathematical optimization,combinatorial optimization,1
 Recommender systems,recommender-systems,1
 Distributed training,distributed-training,1
 Generative AI,gen-ai,1
-Graph databases,neo4j,1
 Graph databases,graph databases,1
+Graph databases,neo4j,1
 Compilers and programming languages,program analysis,1
 Embeddings and vector search,faiss,1
 Workflow orchestration,luigi,1
@@ -691,8 +691,8 @@ Debugging,root-cause-analysis,1
 Model evaluation,model/evaluation,1
 Data modeling,data modelling,1
 Software testing,tdd,1
-Control systems,nonlinear control,1
 "Robot sensors (LiDAR, radar, IMU)",inertial measurement,1
+Control systems,nonlinear control,1
 Pandas / NumPy,scipy,1
 Multimodal models,vision language,1
 Mathematical optimization,integer programming,1

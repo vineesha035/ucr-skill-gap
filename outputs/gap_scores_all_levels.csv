@@ -1,141 +1,141 @@
 program,skill,exposure,courses,role_family,category,kind,demand,n_postings,gap,quadrant
-MS Computational Data Science,Python,0.0,,data_science,Programming languages,tool,0.6064139941690962,686,0.6064139941690962,tool (demand only)
-MS Computational Data Science,Experimentation and A/B testing,0.0,,data_science,Machine learning and statistics,concept,0.2230320699708455,686,0.2230320699708455,critical gap
-MS Computational Data Science,Model evaluation,0.0,,data_science,Generative AI and LLMs,concept,0.22011661807580174,686,0.22011661807580174,critical gap
-MS Computational Data Science,SQL,0.0,,data_science,Programming languages,tool,0.1924198250728863,686,0.1924198250728863,tool (demand only)
-MS Computational Data Science,PyTorch,0.0,,data_science,ML frameworks and MLOps,tool,0.1880466472303207,686,0.1880466472303207,tool (demand only)
-MS Computational Data Science,C++,0.0,,data_science,Programming languages,tool,0.18075801749271136,686,0.18075801749271136,tool (demand only)
-MS Computational Data Science,APIs,0.0,,data_science,Software engineering,concept,0.18075801749271136,686,0.18075801749271136,critical gap
-MS Computational Data Science,Debugging,0.0,,data_science,Software engineering,practice,0.1793002915451895,686,0.1793002915451895,practice (demand only)
-MS Computational Data Science,Large language models,0.26086956521739135,EE 269,data_science,Generative AI and LLMs,concept,0.4329446064139942,686,0.17207504119660283,critical gap
-MS Computational Data Science,ETL / data pipelines,0.0,,data_science,Data engineering,concept,0.16034985422740525,686,0.16034985422740525,critical gap
-MS Computational Data Science,Observability,0.0,,data_science,Cloud and infrastructure,tool,0.16034985422740525,686,0.16034985422740525,tool (demand only)
-MS Computational Data Science,Distributed systems,0.0,,data_science,Software engineering,concept,0.13994169096209913,686,0.13994169096209913,critical gap
-MS Computational Data Science,MLOps,0.0,,data_science,ML frameworks and MLOps,tool,0.13848396501457727,686,0.13848396501457727,tool (demand only)
-MS Computational Data Science,Generative AI,0.0,,data_science,Generative AI and LLMs,concept,0.13702623906705538,686,0.13702623906705538,critical gap
-MS Computational Data Science,Backend development,0.0,,data_science,Software engineering,concept,0.13556851311953352,686,0.13556851311953352,critical gap
-MS Computational Data Science,Spark,0.0,,data_science,Data engineering,tool,0.12536443148688048,686,0.12536443148688048,tool (demand only)
-MS Computational Data Science,Kubernetes,0.0,,data_science,Cloud and infrastructure,tool,0.1239067055393586,686,0.1239067055393586,tool (demand only)
-MS Computational Data Science,Site reliability engineering,0.0,,data_science,Software engineering,concept,0.1151603498542274,686,0.1151603498542274,critical gap
-MS Computational Data Science,TensorFlow,0.0,,data_science,ML frameworks and MLOps,tool,0.10787172011661808,686,0.10787172011661808,tool (demand only)
-MS Computational Data Science,AWS,0.0,,data_science,Cloud and infrastructure,tool,0.10495626822157435,686,0.10495626822157435,tool (demand only)
-MS Computational Data Science,Safety-critical systems,0.0,,data_science,Robotics and autonomy,concept,0.10495626822157435,686,0.10495626822157435,critical gap
-MS Computational Data Science,CI/CD,0.0,,data_science,Cloud and infrastructure,tool,0.09329446064139942,686,0.09329446064139942,tool (demand only)
-MS Computational Data Science,Data warehousing,0.0,,data_science,Data engineering,tool,0.08454810495626822,686,0.08454810495626822,tool (demand only)
-MS Computational Data Science,Docker and containers,0.0,,data_science,Cloud and infrastructure,tool,0.08454810495626822,686,0.08454810495626822,tool (demand only)
-MS Computational Data Science,System design,0.0,,data_science,Software engineering,concept,0.08454810495626822,686,0.08454810495626822,low priority
-MS Computational Data Science,Dashboards,0.0,,data_science,Data analysis and visualization,concept,0.08017492711370262,686,0.08017492711370262,low priority
-MS Computational Data Science,Embeddings and vector search,0.0,,data_science,Generative AI and LLMs,concept,0.07871720116618076,686,0.07871720116618076,low priority
-MS Computational Data Science,Electrical engineering,0.0,,data_science,Robotics and autonomy,concept,0.07871720116618076,686,0.07871720116618076,low priority
-MS Computational Data Science,Java,0.0,,data_science,Programming languages,tool,0.07580174927113703,686,0.07580174927113703,tool (demand only)
-MS Computational Data Science,Retrieval-augmented generation,0.0,,data_science,Generative AI and LLMs,concept,0.07580174927113703,686,0.07580174927113703,low priority
-MS Computational Data Science,Workflow orchestration,0.0,,data_science,Data engineering,tool,0.0728862973760933,686,0.0728862973760933,tool (demand only)
-MS Computational Data Science,Cloud computing,0.0,,data_science,Cloud and infrastructure,concept,0.0728862973760933,686,0.0728862973760933,low priority
-MS Computational Data Science,JAX,0.0,,data_science,ML frameworks and MLOps,tool,0.06997084548104957,686,0.06997084548104957,tool (demand only)
-MS Computational Data Science,GCP,0.0,,data_science,Cloud and infrastructure,tool,0.06997084548104957,686,0.06997084548104957,tool (demand only)
-MS Computational Data Science,Code review,0.0,,data_science,Software engineering,practice,0.06851311953352769,686,0.06851311953352769,practice (demand only)
-MS Computational Data Science,Feature engineering,0.0,,data_science,Machine learning and statistics,concept,0.06705539358600583,686,0.06705539358600583,low priority
-MS Computational Data Science,Kafka and streaming,0.0,,data_science,Data engineering,tool,0.06705539358600583,686,0.06705539358600583,tool (demand only)
-MS Computational Data Science,Version control (Git),0.0,,data_science,Software engineering,tool,0.06559766763848396,686,0.06559766763848396,tool (demand only)
-MS Computational Data Science,Frontend development,0.0,,data_science,Software engineering,concept,0.0641399416909621,686,0.0641399416909621,low priority
-MS Computational Data Science,Go,0.0,,data_science,Programming languages,tool,0.06268221574344024,686,0.06268221574344024,tool (demand only)
-MS Computational Data Science,TypeScript,0.0,,data_science,Programming languages,tool,0.06268221574344024,686,0.06268221574344024,tool (demand only)
-MS Computational Data Science,Model serving,0.0,,data_science,ML frameworks and MLOps,tool,0.06268221574344024,686,0.06268221574344024,tool (demand only)
-MS Computational Data Science,Recommender systems,0.0,,data_science,Machine learning and statistics,concept,0.061224489795918366,686,0.061224489795918366,low priority
-MS Computational Data Science,Databricks and lakehouse,0.0,,data_science,Data engineering,tool,0.05830903790087463,686,0.05830903790087463,tool (demand only)
-MS Computational Data Science,AI agents,0.26086956521739135,CS 258,data_science,Generative AI and LLMs,concept,0.3163265306122449,686,0.05545696539485356,critical gap
-MS Computational Data Science,Infrastructure as code,0.0,,data_science,Cloud and infrastructure,tool,0.05393586005830904,686,0.05393586005830904,tool (demand only)
-MS Computational Data Science,Security engineering,0.0,,data_science,Software engineering,concept,0.052478134110787174,686,0.052478134110787174,low priority
-MS Computational Data Science,Anomaly detection,0.0,,data_science,Machine learning and statistics,concept,0.05102040816326531,686,0.05102040816326531,low priority
-MS Computational Data Science,Prompt engineering,0.0,,data_science,Generative AI and LLMs,concept,0.04956268221574344,686,0.04956268221574344,low priority
-MS Computational Data Science,JavaScript,0.0,,data_science,Programming languages,tool,0.048104956268221574,686,0.048104956268221574,tool (demand only)
-MS Computational Data Science,Rust,0.0,,data_science,Programming languages,tool,0.04664723032069971,686,0.04664723032069971,tool (demand only)
-MS Computational Data Science,Azure,0.0,,data_science,Cloud and infrastructure,tool,0.04081632653061224,686,0.04081632653061224,tool (demand only)
-MS Computational Data Science,Linux,0.0,,data_science,Cloud and infrastructure,tool,0.03935860058309038,686,0.03935860058309038,tool (demand only)
-MS Computational Data Science,Software testing,0.0,,data_science,Software engineering,practice,0.03935860058309038,686,0.03935860058309038,practice (demand only)
-MS Computational Data Science,Motion planning,0.0,,data_science,Robotics and autonomy,concept,0.033527696793002916,686,0.033527696793002916,low priority
-MS Computational Data Science,Embedded systems,0.0,,data_science,Robotics and autonomy,concept,0.033527696793002916,686,0.033527696793002916,low priority
-MS Computational Data Science,R,0.0,,data_science,Programming languages,tool,0.03206997084548105,686,0.03206997084548105,tool (demand only)
-MS Computational Data Science,BI tools,0.0,,data_science,Data analysis and visualization,tool,0.030612244897959183,686,0.030612244897959183,tool (demand only)
-MS Computational Data Science,Agile practices,0.0,,data_science,Software engineering,practice,0.029154518950437316,686,0.029154518950437316,practice (demand only)
-MS Computational Data Science,PostgreSQL,0.0,,data_science,Databases,tool,0.027696793002915453,686,0.027696793002915453,tool (demand only)
-MS Computational Data Science,Networking,0.0,,data_science,Software engineering,concept,0.027696793002915453,686,0.027696793002915453,low priority
-MS Computational Data Science,dbt,0.0,,data_science,Data engineering,tool,0.026239067055393587,686,0.026239067055393587,tool (demand only)
-MS Computational Data Science,Compilers and programming languages,0.0,,data_science,Software engineering,concept,0.026239067055393587,686,0.026239067055393587,low priority
-MS Computational Data Science,Scala,0.0,,data_science,Programming languages,tool,0.02478134110787172,686,0.02478134110787172,tool (demand only)
-MS Computational Data Science,Linear algebra,0.0,,data_science,Machine learning and statistics,concept,0.02478134110787172,686,0.02478134110787172,low priority
-MS Computational Data Science,Data science ethics and privacy,0.0,,data_science,Data analysis and visualization,concept,0.02478134110787172,686,0.02478134110787172,low priority
-MS Computational Data Science,Bash / shell,0.0,,data_science,Programming languages,tool,0.021865889212827987,686,0.021865889212827987,tool (demand only)
-MS Computational Data Science,"Robot sensors (LiDAR, radar, IMU)",0.0,,data_science,Robotics and autonomy,concept,0.021865889212827987,686,0.021865889212827987,low priority
-MS Computational Data Science,Hardware interfaces,0.0,,data_science,Robotics and autonomy,tool,0.021865889212827987,686,0.021865889212827987,tool (demand only)
-MS Computational Data Science,MATLAB,0.0,,data_science,Programming languages,tool,0.02040816326530612,686,0.02040816326530612,tool (demand only)
-MS Computational Data Science,Distributed query engines,0.0,,data_science,Data engineering,tool,0.02040816326530612,686,0.02040816326530612,tool (demand only)
-MS Computational Data Science,NoSQL databases,0.0,,data_science,Databases,tool,0.02040816326530612,686,0.02040816326530612,tool (demand only)
-MS Computational Data Science,C,0.0,,data_science,Programming languages,tool,0.01749271137026239,686,0.01749271137026239,tool (demand only)
-MS Computational Data Science,Gradient boosting libraries,0.0,,data_science,ML frameworks and MLOps,tool,0.01749271137026239,686,0.01749271137026239,tool (demand only)
-MS Computational Data Science,Diffusion models,0.0,,data_science,Generative AI and LLMs,concept,0.016034985422740525,686,0.016034985422740525,low priority
-MS Computational Data Science,scikit-learn,0.0,,data_science,ML frameworks and MLOps,tool,0.016034985422740525,686,0.016034985422740525,tool (demand only)
-MS Computational Data Science,Pandas / NumPy,0.0,,data_science,Data analysis and visualization,tool,0.016034985422740525,686,0.016034985422740525,tool (demand only)
-MS Computational Data Science,LLM frameworks,0.0,,data_science,Generative AI and LLMs,tool,0.014577259475218658,686,0.014577259475218658,tool (demand only)
-MS Computational Data Science,Ruby,0.0,,data_science,Programming languages,tool,0.013119533527696793,686,0.013119533527696793,tool (demand only)
-MS Computational Data Science,Redis,0.0,,data_science,Databases,tool,0.013119533527696793,686,0.013119533527696793,tool (demand only)
-MS Computational Data Science,ClickHouse,0.0,,data_science,Databases,tool,0.013119533527696793,686,0.013119533527696793,tool (demand only)
-MS Computational Data Science,3D vision and point clouds,0.0,,data_science,Robotics and autonomy,concept,0.011661807580174927,686,0.011661807580174927,low priority
-MS Computational Data Science,Control systems,0.0,,data_science,Robotics and autonomy,concept,0.011661807580174927,686,0.011661807580174927,low priority
-MS Computational Data Science,FPGA and hardware design,0.0,,data_science,Robotics and autonomy,tool,0.011661807580174927,686,0.011661807580174927,tool (demand only)
-MS Computational Data Science,Hardware testing and validation,0.0,,data_science,Robotics and autonomy,concept,0.011661807580174927,686,0.011661807580174927,low priority
-MS Computational Data Science,Hugging Face,0.0,,data_science,ML frameworks and MLOps,tool,0.01020408163265306,686,0.01020408163265306,tool (demand only)
-MS Computational Data Science,Concurrency,0.0,,data_science,Software engineering,concept,0.01020408163265306,686,0.01020408163265306,low priority
-MS Computational Data Science,Kinematics and dynamics,0.0,,data_science,Robotics and autonomy,concept,0.01020408163265306,686,0.01020408163265306,low priority
-MS Computational Data Science,Real-time systems,0.0,,data_science,Robotics and autonomy,concept,0.01020408163265306,686,0.01020408163265306,low priority
-MS Computational Data Science,Kotlin,0.0,,data_science,Programming languages,tool,0.008746355685131196,686,0.008746355685131196,tool (demand only)
-MS Computational Data Science,MySQL,0.0,,data_science,Databases,tool,0.008746355685131196,686,0.008746355685131196,tool (demand only)
-MS Computational Data Science,Excel / spreadsheets,0.0,,data_science,Data analysis and visualization,tool,0.008746355685131196,686,0.008746355685131196,tool (demand only)
-MS Computational Data Science,Sensor fusion,0.0,,data_science,Robotics and autonomy,concept,0.008746355685131196,686,0.008746355685131196,low priority
-MS Computational Data Science,Microservices,0.0,,data_science,Software engineering,concept,0.007288629737609329,686,0.007288629737609329,low priority
-MS Computational Data Science,Robotic manipulation,0.0,,data_science,Robotics and autonomy,concept,0.007288629737609329,686,0.007288629737609329,low priority
-MS Computational Data Science,Elasticsearch,0.0,,data_science,Databases,tool,0.0058309037900874635,686,0.0058309037900874635,tool (demand only)
-MS Computational Data Science,Mechatronics and actuators,0.0,,data_science,Robotics and autonomy,concept,0.0058309037900874635,686,0.0058309037900874635,low priority
-MS Computational Data Science,C#,0.0,,data_science,Programming languages,tool,0.004373177842565598,686,0.004373177842565598,tool (demand only)
-MS Computational Data Science,"Guidance, navigation and control",0.0,,data_science,Robotics and autonomy,concept,0.004373177842565598,686,0.004373177842565598,low priority
-MS Computational Data Science,ROS,0.0,,data_science,Robotics and autonomy,tool,0.0029154518950437317,686,0.0029154518950437317,tool (demand only)
-MS Computational Data Science,Graph databases,0.0,,data_science,Databases,concept,0.0014577259475218659,686,0.0014577259475218659,low priority
-MS Computational Data Science,Mobile development,0.0,,data_science,Software engineering,concept,0.0014577259475218659,686,0.0014577259475218659,low priority
-MS Computational Data Science,Swift,0.0,,data_science,Programming languages,tool,0.0,686,0.0,tool (demand only)
-MS Computational Data Science,SLAM and localization,0.0,,data_science,Robotics and autonomy,concept,0.0,686,0.0,low priority
-MS Computational Data Science,Fine-tuning and post-training,0.26086956521739135,EE 269,data_science,Generative AI and LLMs,concept,0.17055393586005832,686,-0.09031562935733303,partially covered
-MS Computational Data Science,Robotics simulation,0.26086956521739135,EE 267,data_science,Robotics and autonomy,concept,0.14868804664723032,686,-0.11218151857016104,partially covered
-MS Computational Data Science,Performance optimization,0.26086956521739135,CS 211,data_science,Software engineering,concept,0.11661807580174927,686,-0.1442514894156421,partially covered
-MS Computational Data Science,Multimodal models,0.26086956521739135,EE 269,data_science,Generative AI and LLMs,concept,0.09037900874635568,686,-0.17049055647103567,low priority
-MS Computational Data Science,Distributed training,0.26086956521739135,CS 217,data_science,ML frameworks and MLOps,concept,0.08309037900874636,686,-0.177779186208645,low priority
-MS Computational Data Science,Inference optimization,0.26086956521739135,EE 241,data_science,Generative AI and LLMs,concept,0.0728862973760933,686,-0.18798326784129804,low priority
-MS Computational Data Science,Data modeling,0.26086956521739135,CS 225,data_science,Data engineering,concept,0.06705539358600583,686,-0.19381417163138553,low priority
-MS Computational Data Science,Operating systems,0.26086956521739135,CS 229,data_science,Software engineering,concept,0.052478134110787174,686,-0.20839143110660419,low priority
-MS Computational Data Science,Search and ranking,0.26086956521739135,CS 242,data_science,Machine learning and statistics,concept,0.04227405247813411,686,-0.21859551273925726,low priority
-MS Computational Data Science,GPU programming (CUDA),0.26086956521739135,CS 217,data_science,ML frameworks and MLOps,tool,0.03935860058309038,686,-0.22151096463430098,tool (demand only)
-MS Computational Data Science,Robot learning,0.26086956521739135,CS 258,data_science,Robotics and autonomy,concept,0.03498542274052478,686,-0.22588414247686656,low priority
-MS Computational Data Science,State estimation,0.26086956521739135,EE 236,data_science,Robotics and autonomy,concept,0.004373177842565598,686,-0.2564963873748258,low priority
-MS Computational Data Science,Autonomous vehicles,0.45368620037807195,"EE 268, EE 267",data_science,Robotics and autonomy,practice,0.12099125364431487,686,-0.3326949467337571,practice (demand only)
-MS Computational Data Science,Machine learning,1.0,"CS 212, CS 224, CS 228, CS 229, CS 248, EE 236, EE 268",data_science,Machine learning and statistics,concept,0.641399416909621,686,-0.358600583090379,well covered
-MS Computational Data Science,NLP,0.45368620037807195,"CS 205, CS 222",data_science,Generative AI and LLMs,concept,0.052478134110787174,686,-0.4012080662672848,low priority
-MS Computational Data Science,Mathematical optimization,0.45368620037807195,"CS 248, EE 231",data_science,Machine learning and statistics,concept,0.04518950437317784,686,-0.40849669600489413,low priority
-MS Computational Data Science,Transformers,0.45368620037807195,"CS 222, EE 269",data_science,Generative AI and LLMs,concept,0.03935860058309038,686,-0.41432759979498157,low priority
-MS Computational Data Science,Deep learning,0.5962028437577054,"CS 222, CS 228, CS 229",data_science,Machine learning and statistics,concept,0.17055393586005832,686,-0.4256489078976471,well covered
-MS Computational Data Science,High-performance computing,0.45368620037807195,"CS 211, CS 217",data_science,Cloud and infrastructure,concept,0.01749271137026239,686,-0.4361934890078096,low priority
-MS Computational Data Science,Reinforcement learning,0.5962028437577054,"CS 258, EE 244, EE 269",data_science,Machine learning and statistics,concept,0.1457725947521866,686,-0.45043024900551876,well covered
-MS Computational Data Science,Hadoop ecosystem,0.5,CS 226,data_science,Data engineering,tool,0.030612244897959183,686,-0.46938775510204084,tool (demand only)
-MS Computational Data Science,Perception,0.5962028437577054,"CS 205, CS 228, EE 267",data_science,Robotics and autonomy,concept,0.06268221574344024,686,-0.5335206280142651,"taught, low demand"
-MS Computational Data Science,Computer vision,0.5962028437577054,"CS 228, EE 241, EE 243",data_science,Robotics and autonomy,concept,0.04227405247813411,686,-0.5539287912795713,"taught, low demand"
-MS Computational Data Science,Relational databases,0.6304347826086957,"CS 236, CS 225",data_science,Databases,concept,0.01749271137026239,686,-0.6129420712384333,"taught, low demand"
-MS Computational Data Science,Data analysis,1.0,"CS 252A, CS 252B, CS 225",data_science,Data analysis and visualization,concept,0.21137026239067055,686,-0.7886297376093294,well covered
-MS Computational Data Science,Probability and Bayesian methods,0.8507706161713259,"CS 224, CS 227, CS 228, CS 258, CS 234",data_science,Machine learning and statistics,concept,0.05539358600583091,686,-0.795377030165495,"taught, low demand"
-MS Computational Data Science,Statistics,1.0,"CS 252A, CS 212, CS 252B, CS 248, EE 236, EE 240, CS 234",data_science,Machine learning and statistics,concept,0.18950437317784258,686,-0.8104956268221575,well covered
-MS Computational Data Science,Classical ML methods,1.0,"CS 235, CS 222, CS 229, EE 240, CS 234",data_science,Machine learning and statistics,concept,0.09620991253644315,686,-0.9037900874635568,"taught, low demand"
-MS Computational Data Science,Causal inference,1.0,CS 212,data_science,Machine learning and statistics,concept,0.09183673469387756,686,-0.9081632653061225,"taught, low demand"
-MS Computational Data Science,Big data,1.0,"CS 226, CS 279",data_science,Data engineering,concept,0.07580174927113703,686,-0.924198250728863,"taught, low demand"
-MS Computational Data Science,Time series and forecasting,1.0,CS 235,data_science,Machine learning and statistics,concept,0.05393586005830904,686,-0.9460641399416909,"taught, low demand"
-MS Computational Data Science,Data visualization,1.0,CS 252A,data_science,Data analysis and visualization,concept,0.03935860058309038,686,-0.9606413994169096,"taught, low demand"
-MS Computational Data Science,Data mining,1.0,"CS 252A, CS 235",data_science,Machine learning and statistics,concept,0.01749271137026239,686,-0.9825072886297376,"taught, low demand"
+MS Computational Data Science,Python,0.0,,data_science,Programming languages,tool,0.6055312954876274,687,0.6055312954876274,tool (demand only)
+MS Computational Data Science,Experimentation and A/B testing,0.0,,data_science,Machine learning and statistics,concept,0.22270742358078602,687,0.22270742358078602,critical gap
+MS Computational Data Science,Model evaluation,0.0,,data_science,Generative AI and LLMs,concept,0.2197962154294032,687,0.2197962154294032,critical gap
+MS Computational Data Science,SQL,0.0,,data_science,Programming languages,tool,0.19359534206695778,687,0.19359534206695778,tool (demand only)
+MS Computational Data Science,PyTorch,0.0,,data_science,ML frameworks and MLOps,tool,0.18777292576419213,687,0.18777292576419213,tool (demand only)
+MS Computational Data Science,C++,0.0,,data_science,Programming languages,tool,0.1804949053857351,687,0.1804949053857351,tool (demand only)
+MS Computational Data Science,APIs,0.0,,data_science,Software engineering,concept,0.1804949053857351,687,0.1804949053857351,critical gap
+MS Computational Data Science,Debugging,0.0,,data_science,Software engineering,practice,0.17903930131004367,687,0.17903930131004367,practice (demand only)
+MS Computational Data Science,Large language models,0.26086956521739135,EE 269,data_science,Generative AI and LLMs,concept,0.43231441048034935,687,0.171444845262958,critical gap
+MS Computational Data Science,ETL / data pipelines,0.0,,data_science,Data engineering,concept,0.16011644832605532,687,0.16011644832605532,critical gap
+MS Computational Data Science,Observability,0.0,,data_science,Cloud and infrastructure,tool,0.16011644832605532,687,0.16011644832605532,tool (demand only)
+MS Computational Data Science,Distributed systems,0.0,,data_science,Software engineering,concept,0.13973799126637554,687,0.13973799126637554,critical gap
+MS Computational Data Science,MLOps,0.0,,data_science,ML frameworks and MLOps,tool,0.13828238719068414,687,0.13828238719068414,tool (demand only)
+MS Computational Data Science,Generative AI,0.0,,data_science,Generative AI and LLMs,concept,0.13682678311499272,687,0.13682678311499272,critical gap
+MS Computational Data Science,Backend development,0.0,,data_science,Software engineering,concept,0.13537117903930132,687,0.13537117903930132,critical gap
+MS Computational Data Science,Spark,0.0,,data_science,Data engineering,tool,0.12518195050946143,687,0.12518195050946143,tool (demand only)
+MS Computational Data Science,Kubernetes,0.0,,data_science,Cloud and infrastructure,tool,0.12372634643377002,687,0.12372634643377002,tool (demand only)
+MS Computational Data Science,Site reliability engineering,0.0,,data_science,Software engineering,concept,0.11499272197962154,687,0.11499272197962154,critical gap
+MS Computational Data Science,TensorFlow,0.0,,data_science,ML frameworks and MLOps,tool,0.10771470160116449,687,0.10771470160116449,tool (demand only)
+MS Computational Data Science,AWS,0.0,,data_science,Cloud and infrastructure,tool,0.10480349344978165,687,0.10480349344978165,tool (demand only)
+MS Computational Data Science,Safety-critical systems,0.0,,data_science,Robotics and autonomy,concept,0.10480349344978165,687,0.10480349344978165,critical gap
+MS Computational Data Science,CI/CD,0.0,,data_science,Cloud and infrastructure,tool,0.09315866084425037,687,0.09315866084425037,tool (demand only)
+MS Computational Data Science,Data warehousing,0.0,,data_science,Data engineering,tool,0.08442503639010189,687,0.08442503639010189,tool (demand only)
+MS Computational Data Science,Docker and containers,0.0,,data_science,Cloud and infrastructure,tool,0.08442503639010189,687,0.08442503639010189,tool (demand only)
+MS Computational Data Science,System design,0.0,,data_science,Software engineering,concept,0.08442503639010189,687,0.08442503639010189,low priority
+MS Computational Data Science,Dashboards,0.0,,data_science,Data analysis and visualization,concept,0.08005822416302766,687,0.08005822416302766,low priority
+MS Computational Data Science,Embeddings and vector search,0.0,,data_science,Generative AI and LLMs,concept,0.07860262008733625,687,0.07860262008733625,low priority
+MS Computational Data Science,Electrical engineering,0.0,,data_science,Robotics and autonomy,concept,0.07860262008733625,687,0.07860262008733625,low priority
+MS Computational Data Science,Java,0.0,,data_science,Programming languages,tool,0.07569141193595343,687,0.07569141193595343,tool (demand only)
+MS Computational Data Science,Retrieval-augmented generation,0.0,,data_science,Generative AI and LLMs,concept,0.07569141193595343,687,0.07569141193595343,low priority
+MS Computational Data Science,Workflow orchestration,0.0,,data_science,Data engineering,tool,0.07278020378457059,687,0.07278020378457059,tool (demand only)
+MS Computational Data Science,Cloud computing,0.0,,data_science,Cloud and infrastructure,concept,0.07278020378457059,687,0.07278020378457059,low priority
+MS Computational Data Science,JAX,0.0,,data_science,ML frameworks and MLOps,tool,0.06986899563318777,687,0.06986899563318777,tool (demand only)
+MS Computational Data Science,GCP,0.0,,data_science,Cloud and infrastructure,tool,0.06986899563318777,687,0.06986899563318777,tool (demand only)
+MS Computational Data Science,Code review,0.0,,data_science,Software engineering,practice,0.06841339155749636,687,0.06841339155749636,practice (demand only)
+MS Computational Data Science,Feature engineering,0.0,,data_science,Machine learning and statistics,concept,0.06695778748180495,687,0.06695778748180495,low priority
+MS Computational Data Science,Kafka and streaming,0.0,,data_science,Data engineering,tool,0.06695778748180495,687,0.06695778748180495,tool (demand only)
+MS Computational Data Science,Version control (Git),0.0,,data_science,Software engineering,tool,0.06550218340611354,687,0.06550218340611354,tool (demand only)
+MS Computational Data Science,Frontend development,0.0,,data_science,Software engineering,concept,0.06404657933042213,687,0.06404657933042213,low priority
+MS Computational Data Science,Go,0.0,,data_science,Programming languages,tool,0.06259097525473072,687,0.06259097525473072,tool (demand only)
+MS Computational Data Science,TypeScript,0.0,,data_science,Programming languages,tool,0.06259097525473072,687,0.06259097525473072,tool (demand only)
+MS Computational Data Science,Model serving,0.0,,data_science,ML frameworks and MLOps,tool,0.06259097525473072,687,0.06259097525473072,tool (demand only)
+MS Computational Data Science,Recommender systems,0.0,,data_science,Machine learning and statistics,concept,0.0611353711790393,687,0.0611353711790393,low priority
+MS Computational Data Science,Databricks and lakehouse,0.0,,data_science,Data engineering,tool,0.05822416302765648,687,0.05822416302765648,tool (demand only)
+MS Computational Data Science,AI agents,0.26086956521739135,CS 258,data_science,Generative AI and LLMs,concept,0.3158660844250364,687,0.054996519207645034,critical gap
+MS Computational Data Science,Infrastructure as code,0.0,,data_science,Cloud and infrastructure,tool,0.053857350800582245,687,0.053857350800582245,tool (demand only)
+MS Computational Data Science,Security engineering,0.0,,data_science,Software engineering,concept,0.05240174672489083,687,0.05240174672489083,low priority
+MS Computational Data Science,Anomaly detection,0.0,,data_science,Machine learning and statistics,concept,0.050946142649199416,687,0.050946142649199416,low priority
+MS Computational Data Science,Prompt engineering,0.0,,data_science,Generative AI and LLMs,concept,0.049490538573508006,687,0.049490538573508006,low priority
+MS Computational Data Science,JavaScript,0.0,,data_science,Programming languages,tool,0.048034934497816595,687,0.048034934497816595,tool (demand only)
+MS Computational Data Science,Rust,0.0,,data_science,Programming languages,tool,0.046579330422125184,687,0.046579330422125184,tool (demand only)
+MS Computational Data Science,Azure,0.0,,data_science,Cloud and infrastructure,tool,0.040756914119359534,687,0.040756914119359534,tool (demand only)
+MS Computational Data Science,Linux,0.0,,data_science,Cloud and infrastructure,tool,0.039301310043668124,687,0.039301310043668124,tool (demand only)
+MS Computational Data Science,Software testing,0.0,,data_science,Software engineering,practice,0.039301310043668124,687,0.039301310043668124,practice (demand only)
+MS Computational Data Science,Motion planning,0.0,,data_science,Robotics and autonomy,concept,0.033478893740902474,687,0.033478893740902474,low priority
+MS Computational Data Science,Embedded systems,0.0,,data_science,Robotics and autonomy,concept,0.033478893740902474,687,0.033478893740902474,low priority
+MS Computational Data Science,R,0.0,,data_science,Programming languages,tool,0.03202328966521106,687,0.03202328966521106,tool (demand only)
+MS Computational Data Science,BI tools,0.0,,data_science,Data analysis and visualization,tool,0.03056768558951965,687,0.03056768558951965,tool (demand only)
+MS Computational Data Science,Agile practices,0.0,,data_science,Software engineering,practice,0.02911208151382824,687,0.02911208151382824,practice (demand only)
+MS Computational Data Science,PostgreSQL,0.0,,data_science,Databases,tool,0.027656477438136828,687,0.027656477438136828,tool (demand only)
+MS Computational Data Science,Networking,0.0,,data_science,Software engineering,concept,0.027656477438136828,687,0.027656477438136828,low priority
+MS Computational Data Science,dbt,0.0,,data_science,Data engineering,tool,0.026200873362445413,687,0.026200873362445413,tool (demand only)
+MS Computational Data Science,Compilers and programming languages,0.0,,data_science,Software engineering,concept,0.026200873362445413,687,0.026200873362445413,low priority
+MS Computational Data Science,Scala,0.0,,data_science,Programming languages,tool,0.024745269286754003,687,0.024745269286754003,tool (demand only)
+MS Computational Data Science,Linear algebra,0.0,,data_science,Machine learning and statistics,concept,0.024745269286754003,687,0.024745269286754003,low priority
+MS Computational Data Science,Data science ethics and privacy,0.0,,data_science,Data analysis and visualization,concept,0.024745269286754003,687,0.024745269286754003,low priority
+MS Computational Data Science,Bash / shell,0.0,,data_science,Programming languages,tool,0.021834061135371178,687,0.021834061135371178,tool (demand only)
+MS Computational Data Science,"Robot sensors (LiDAR, radar, IMU)",0.0,,data_science,Robotics and autonomy,concept,0.021834061135371178,687,0.021834061135371178,low priority
+MS Computational Data Science,Hardware interfaces,0.0,,data_science,Robotics and autonomy,tool,0.021834061135371178,687,0.021834061135371178,tool (demand only)
+MS Computational Data Science,MATLAB,0.0,,data_science,Programming languages,tool,0.020378457059679767,687,0.020378457059679767,tool (demand only)
+MS Computational Data Science,Distributed query engines,0.0,,data_science,Data engineering,tool,0.020378457059679767,687,0.020378457059679767,tool (demand only)
+MS Computational Data Science,NoSQL databases,0.0,,data_science,Databases,tool,0.020378457059679767,687,0.020378457059679767,tool (demand only)
+MS Computational Data Science,C,0.0,,data_science,Programming languages,tool,0.017467248908296942,687,0.017467248908296942,tool (demand only)
+MS Computational Data Science,Gradient boosting libraries,0.0,,data_science,ML frameworks and MLOps,tool,0.017467248908296942,687,0.017467248908296942,tool (demand only)
+MS Computational Data Science,Diffusion models,0.0,,data_science,Generative AI and LLMs,concept,0.01601164483260553,687,0.01601164483260553,low priority
+MS Computational Data Science,scikit-learn,0.0,,data_science,ML frameworks and MLOps,tool,0.01601164483260553,687,0.01601164483260553,tool (demand only)
+MS Computational Data Science,Pandas / NumPy,0.0,,data_science,Data analysis and visualization,tool,0.01601164483260553,687,0.01601164483260553,tool (demand only)
+MS Computational Data Science,LLM frameworks,0.0,,data_science,Generative AI and LLMs,tool,0.01455604075691412,687,0.01455604075691412,tool (demand only)
+MS Computational Data Science,Ruby,0.0,,data_science,Programming languages,tool,0.013100436681222707,687,0.013100436681222707,tool (demand only)
+MS Computational Data Science,Redis,0.0,,data_science,Databases,tool,0.013100436681222707,687,0.013100436681222707,tool (demand only)
+MS Computational Data Science,ClickHouse,0.0,,data_science,Databases,tool,0.013100436681222707,687,0.013100436681222707,tool (demand only)
+MS Computational Data Science,3D vision and point clouds,0.0,,data_science,Robotics and autonomy,concept,0.011644832605531296,687,0.011644832605531296,low priority
+MS Computational Data Science,Control systems,0.0,,data_science,Robotics and autonomy,concept,0.011644832605531296,687,0.011644832605531296,low priority
+MS Computational Data Science,FPGA and hardware design,0.0,,data_science,Robotics and autonomy,tool,0.011644832605531296,687,0.011644832605531296,tool (demand only)
+MS Computational Data Science,Hardware testing and validation,0.0,,data_science,Robotics and autonomy,concept,0.011644832605531296,687,0.011644832605531296,low priority
+MS Computational Data Science,Hugging Face,0.0,,data_science,ML frameworks and MLOps,tool,0.010189228529839884,687,0.010189228529839884,tool (demand only)
+MS Computational Data Science,Concurrency,0.0,,data_science,Software engineering,concept,0.010189228529839884,687,0.010189228529839884,low priority
+MS Computational Data Science,Kinematics and dynamics,0.0,,data_science,Robotics and autonomy,concept,0.010189228529839884,687,0.010189228529839884,low priority
+MS Computational Data Science,Real-time systems,0.0,,data_science,Robotics and autonomy,concept,0.010189228529839884,687,0.010189228529839884,low priority
+MS Computational Data Science,Kotlin,0.0,,data_science,Programming languages,tool,0.008733624454148471,687,0.008733624454148471,tool (demand only)
+MS Computational Data Science,MySQL,0.0,,data_science,Databases,tool,0.008733624454148471,687,0.008733624454148471,tool (demand only)
+MS Computational Data Science,Excel / spreadsheets,0.0,,data_science,Data analysis and visualization,tool,0.008733624454148471,687,0.008733624454148471,tool (demand only)
+MS Computational Data Science,Sensor fusion,0.0,,data_science,Robotics and autonomy,concept,0.008733624454148471,687,0.008733624454148471,low priority
+MS Computational Data Science,Microservices,0.0,,data_science,Software engineering,concept,0.00727802037845706,687,0.00727802037845706,low priority
+MS Computational Data Science,Robotic manipulation,0.0,,data_science,Robotics and autonomy,concept,0.00727802037845706,687,0.00727802037845706,low priority
+MS Computational Data Science,Elasticsearch,0.0,,data_science,Databases,tool,0.005822416302765648,687,0.005822416302765648,tool (demand only)
+MS Computational Data Science,Mechatronics and actuators,0.0,,data_science,Robotics and autonomy,concept,0.005822416302765648,687,0.005822416302765648,low priority
+MS Computational Data Science,C#,0.0,,data_science,Programming languages,tool,0.004366812227074236,687,0.004366812227074236,tool (demand only)
+MS Computational Data Science,"Guidance, navigation and control",0.0,,data_science,Robotics and autonomy,concept,0.004366812227074236,687,0.004366812227074236,low priority
+MS Computational Data Science,ROS,0.0,,data_science,Robotics and autonomy,tool,0.002911208151382824,687,0.002911208151382824,tool (demand only)
+MS Computational Data Science,Graph databases,0.0,,data_science,Databases,concept,0.001455604075691412,687,0.001455604075691412,low priority
+MS Computational Data Science,Mobile development,0.0,,data_science,Software engineering,concept,0.001455604075691412,687,0.001455604075691412,low priority
+MS Computational Data Science,Swift,0.0,,data_science,Programming languages,tool,0.0,687,0.0,tool (demand only)
+MS Computational Data Science,SLAM and localization,0.0,,data_science,Robotics and autonomy,concept,0.0,687,0.0,low priority
+MS Computational Data Science,Fine-tuning and post-training,0.26086956521739135,EE 269,data_science,Generative AI and LLMs,concept,0.1703056768558952,687,-0.09056388836149615,partially covered
+MS Computational Data Science,Robotics simulation,0.26086956521739135,EE 267,data_science,Robotics and autonomy,concept,0.14847161572052403,687,-0.11239794949686732,partially covered
+MS Computational Data Science,Performance optimization,0.26086956521739135,CS 211,data_science,Software engineering,concept,0.11644832605531295,687,-0.14442123916207839,partially covered
+MS Computational Data Science,Multimodal models,0.26086956521739135,EE 269,data_science,Generative AI and LLMs,concept,0.09024745269286755,687,-0.1706221125245238,low priority
+MS Computational Data Science,Distributed training,0.26086956521739135,CS 217,data_science,ML frameworks and MLOps,concept,0.08296943231441048,687,-0.17790013290298087,low priority
+MS Computational Data Science,Inference optimization,0.26086956521739135,EE 241,data_science,Generative AI and LLMs,concept,0.07278020378457059,687,-0.18808936143282076,low priority
+MS Computational Data Science,Data modeling,0.26086956521739135,CS 225,data_science,Data engineering,concept,0.06695778748180495,687,-0.1939117777355864,low priority
+MS Computational Data Science,Operating systems,0.26086956521739135,CS 229,data_science,Software engineering,concept,0.05240174672489083,687,-0.2084678184925005,low priority
+MS Computational Data Science,Search and ranking,0.26086956521739135,CS 242,data_science,Machine learning and statistics,concept,0.042212518195050945,687,-0.2186570470223404,low priority
+MS Computational Data Science,GPU programming (CUDA),0.26086956521739135,CS 217,data_science,ML frameworks and MLOps,tool,0.039301310043668124,687,-0.22156825517372322,tool (demand only)
+MS Computational Data Science,Robot learning,0.26086956521739135,CS 258,data_science,Robotics and autonomy,concept,0.034934497816593885,687,-0.22593506740079747,low priority
+MS Computational Data Science,State estimation,0.26086956521739135,EE 236,data_science,Robotics and autonomy,concept,0.004366812227074236,687,-0.2565027529903171,low priority
+MS Computational Data Science,Autonomous vehicles,0.45368620037807195,"EE 268, EE 267",data_science,Robotics and autonomy,practice,0.12081513828238719,687,-0.33287106209568473,practice (demand only)
+MS Computational Data Science,Machine learning,1.0,"CS 212, CS 224, CS 228, CS 229, CS 248, EE 236, EE 268",data_science,Machine learning and statistics,concept,0.6404657933042213,687,-0.35953420669577874,well covered
+MS Computational Data Science,NLP,0.45368620037807195,"CS 205, CS 222",data_science,Generative AI and LLMs,concept,0.05240174672489083,687,-0.4012844536531811,low priority
+MS Computational Data Science,Mathematical optimization,0.45368620037807195,"CS 248, EE 231",data_science,Machine learning and statistics,concept,0.04512372634643377,687,-0.40856247403163815,low priority
+MS Computational Data Science,Transformers,0.45368620037807195,"CS 222, EE 269",data_science,Generative AI and LLMs,concept,0.039301310043668124,687,-0.41438489033440384,low priority
+MS Computational Data Science,Deep learning,0.5962028437577054,"CS 222, CS 228, CS 229",data_science,Machine learning and statistics,concept,0.1703056768558952,687,-0.4258971669018102,well covered
+MS Computational Data Science,High-performance computing,0.45368620037807195,"CS 211, CS 217",data_science,Cloud and infrastructure,concept,0.017467248908296942,687,-0.436218951469775,low priority
+MS Computational Data Science,Reinforcement learning,0.5962028437577054,"CS 258, EE 244, EE 269",data_science,Machine learning and statistics,concept,0.14556040756914118,687,-0.4506424361885642,well covered
+MS Computational Data Science,Hadoop ecosystem,0.5,CS 226,data_science,Data engineering,tool,0.03056768558951965,687,-0.46943231441048033,tool (demand only)
+MS Computational Data Science,Perception,0.5962028437577054,"CS 205, CS 228, EE 267",data_science,Robotics and autonomy,concept,0.06259097525473072,687,-0.5336118685029747,"taught, low demand"
+MS Computational Data Science,Computer vision,0.5962028437577054,"CS 228, EE 241, EE 243",data_science,Robotics and autonomy,concept,0.042212518195050945,687,-0.5539903255626545,"taught, low demand"
+MS Computational Data Science,Relational databases,0.6304347826086957,"CS 236, CS 225",data_science,Databases,concept,0.017467248908296942,687,-0.6129675337003987,"taught, low demand"
+MS Computational Data Science,Data analysis,1.0,"CS 252A, CS 252B, CS 225",data_science,Data analysis and visualization,concept,0.21106259097525473,687,-0.7889374090247453,well covered
+MS Computational Data Science,Probability and Bayesian methods,0.8507706161713259,"CS 224, CS 227, CS 228, CS 258, CS 234",data_science,Machine learning and statistics,concept,0.055312954876273655,687,-0.7954576612950522,"taught, low demand"
+MS Computational Data Science,Statistics,1.0,"CS 252A, CS 212, CS 252B, CS 248, EE 236, EE 240, CS 234",data_science,Machine learning and statistics,concept,0.18922852983988356,687,-0.8107714701601164,well covered
+MS Computational Data Science,Classical ML methods,1.0,"CS 235, CS 222, CS 229, EE 240, CS 234",data_science,Machine learning and statistics,concept,0.09606986899563319,687,-0.9039301310043668,"taught, low demand"
+MS Computational Data Science,Causal inference,1.0,CS 212,data_science,Machine learning and statistics,concept,0.09170305676855896,687,-0.9082969432314411,"taught, low demand"
+MS Computational Data Science,Big data,1.0,"CS 226, CS 279",data_science,Data engineering,concept,0.07569141193595343,687,-0.9243085880640466,"taught, low demand"
+MS Computational Data Science,Time series and forecasting,1.0,CS 235,data_science,Machine learning and statistics,concept,0.053857350800582245,687,-0.9461426491994177,"taught, low demand"
+MS Computational Data Science,Data visualization,1.0,CS 252A,data_science,Data analysis and visualization,concept,0.039301310043668124,687,-0.9606986899563319,"taught, low demand"
+MS Computational Data Science,Data mining,1.0,"CS 252A, CS 235",data_science,Machine learning and statistics,concept,0.017467248908296942,687,-0.982532751091703,"taught, low demand"
 MS Computer Science,Backend development,0.1063829787234043,CS 110,software,Software engineering,concept,0.4307791371538957,1553,0.3243961584304914,critical gap
 MS Computer Science,Python,0.20144861928474433,"MATH 135A, MATH 135B",software,Programming languages,tool,0.4983902124919511,1553,0.29694159320720676,tool (demand only)
 MS Computer Science,Go,0.0,,software,Programming languages,tool,0.29555698647778494,1553,0.29555698647778494,tool (demand only)

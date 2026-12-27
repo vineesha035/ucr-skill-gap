@@ -136,143 +136,143 @@ data_science,AI / LLM engineer,Safety-critical systems,concept,0.041322314049586
 data_science,AI / LLM engineer,Hardware testing and validation,concept,0.0,121
 data_science,AI / LLM engineer,Electrical engineering,concept,0.024793388429752067,121
 data_science,AI / LLM engineer,Autonomous vehicles,practice,0.09917355371900827,121
-data_science,AI platform engineer,Python,tool,0.47126436781609193,174
-data_science,AI platform engineer,SQL,tool,0.04597701149425287,174
-data_science,AI platform engineer,Java,tool,0.04597701149425287,174
-data_science,AI platform engineer,C++,tool,0.1896551724137931,174
-data_science,AI platform engineer,C,tool,0.040229885057471264,174
-data_science,AI platform engineer,Go,tool,0.08620689655172414,174
-data_science,AI platform engineer,Rust,tool,0.028735632183908046,174
-data_science,AI platform engineer,Scala,tool,0.005747126436781609,174
-data_science,AI platform engineer,Kotlin,tool,0.005747126436781609,174
-data_science,AI platform engineer,TypeScript,tool,0.08045977011494253,174
-data_science,AI platform engineer,JavaScript,tool,0.05172413793103448,174
-data_science,AI platform engineer,C#,tool,0.011494252873563218,174
-data_science,AI platform engineer,R,tool,0.0,174
-data_science,AI platform engineer,MATLAB,tool,0.04597701149425287,174
-data_science,AI platform engineer,Bash / shell,tool,0.08620689655172414,174
-data_science,AI platform engineer,Ruby,tool,0.040229885057471264,174
-data_science,AI platform engineer,Swift,tool,0.0,174
-data_science,AI platform engineer,Machine learning,concept,0.3505747126436782,174
-data_science,AI platform engineer,Deep learning,concept,0.04597701149425287,174
-data_science,AI platform engineer,Reinforcement learning,concept,0.034482758620689655,174
-data_science,AI platform engineer,Statistics,concept,0.040229885057471264,174
-data_science,AI platform engineer,Probability and Bayesian methods,concept,0.005747126436781609,174
-data_science,AI platform engineer,Experimentation and A/B testing,concept,0.06896551724137931,174
-data_science,AI platform engineer,Causal inference,concept,0.005747126436781609,174
-data_science,AI platform engineer,Time series and forecasting,concept,0.034482758620689655,174
-data_science,AI platform engineer,Recommender systems,concept,0.011494252873563218,174
-data_science,AI platform engineer,Search and ranking,concept,0.017241379310344827,174
-data_science,AI platform engineer,Anomaly detection,concept,0.017241379310344827,174
-data_science,AI platform engineer,Mathematical optimization,concept,0.005747126436781609,174
-data_science,AI platform engineer,Linear algebra,concept,0.0,174
-data_science,AI platform engineer,Classical ML methods,concept,0.06321839080459771,174
-data_science,AI platform engineer,Feature engineering,concept,0.017241379310344827,174
-data_science,AI platform engineer,Data mining,concept,0.005747126436781609,174
-data_science,AI platform engineer,Large language models,concept,0.3563218390804598,174
-data_science,AI platform engineer,Generative AI,concept,0.07471264367816093,174
-data_science,AI platform engineer,Fine-tuning and post-training,concept,0.09195402298850575,174
-data_science,AI platform engineer,Retrieval-augmented generation,concept,0.07471264367816093,174
-data_science,AI platform engineer,Prompt engineering,concept,0.040229885057471264,174
-data_science,AI platform engineer,Embeddings and vector search,concept,0.08045977011494253,174
-data_science,AI platform engineer,AI agents,concept,0.3563218390804598,174
-data_science,AI platform engineer,LLM frameworks,tool,0.017241379310344827,174
-data_science,AI platform engineer,Model evaluation,concept,0.1781609195402299,174
-data_science,AI platform engineer,Transformers,concept,0.022988505747126436,174
-data_science,AI platform engineer,Diffusion models,concept,0.005747126436781609,174
-data_science,AI platform engineer,Multimodal models,concept,0.034482758620689655,174
-data_science,AI platform engineer,NLP,concept,0.017241379310344827,174
-data_science,AI platform engineer,Inference optimization,concept,0.04597701149425287,174
-data_science,AI platform engineer,PyTorch,tool,0.04597701149425287,174
-data_science,AI platform engineer,TensorFlow,tool,0.017241379310344827,174
-data_science,AI platform engineer,JAX,tool,0.022988505747126436,174
-data_science,AI platform engineer,scikit-learn,tool,0.0,174
-data_science,AI platform engineer,Hugging Face,tool,0.011494252873563218,174
-data_science,AI platform engineer,Gradient boosting libraries,tool,0.0,174
-data_science,AI platform engineer,GPU programming (CUDA),tool,0.028735632183908046,174
-data_science,AI platform engineer,Model serving,tool,0.05172413793103448,174
-data_science,AI platform engineer,MLOps,tool,0.04597701149425287,174
-data_science,AI platform engineer,Distributed training,concept,0.040229885057471264,174
-data_science,AI platform engineer,Spark,tool,0.040229885057471264,174
-data_science,AI platform engineer,Kafka and streaming,tool,0.028735632183908046,174
-data_science,AI platform engineer,Workflow orchestration,tool,0.011494252873563218,174
-data_science,AI platform engineer,dbt,tool,0.005747126436781609,174
-data_science,AI platform engineer,ETL / data pipelines,concept,0.05172413793103448,174
-data_science,AI platform engineer,Data warehousing,tool,0.028735632183908046,174
-data_science,AI platform engineer,Databricks and lakehouse,tool,0.06896551724137931,174
-data_science,AI platform engineer,Data modeling,concept,0.08620689655172414,174
-data_science,AI platform engineer,Hadoop ecosystem,tool,0.0,174
-data_science,AI platform engineer,Distributed query engines,tool,0.017241379310344827,174
-data_science,AI platform engineer,Big data,concept,0.05172413793103448,174
-data_science,AI platform engineer,PostgreSQL,tool,0.05172413793103448,174
-data_science,AI platform engineer,MySQL,tool,0.011494252873563218,174
-data_science,AI platform engineer,NoSQL databases,tool,0.011494252873563218,174
-data_science,AI platform engineer,Redis,tool,0.011494252873563218,174
-data_science,AI platform engineer,Elasticsearch,tool,0.005747126436781609,174
-data_science,AI platform engineer,ClickHouse,tool,0.005747126436781609,174
-data_science,AI platform engineer,Relational databases,concept,0.005747126436781609,174
-data_science,AI platform engineer,Graph databases,concept,0.0,174
-data_science,AI platform engineer,AWS,tool,0.13218390804597702,174
-data_science,AI platform engineer,GCP,tool,0.06896551724137931,174
-data_science,AI platform engineer,Azure,tool,0.05172413793103448,174
-data_science,AI platform engineer,Kubernetes,tool,0.20114942528735633,174
-data_science,AI platform engineer,Docker and containers,tool,0.1724137931034483,174
-data_science,AI platform engineer,Infrastructure as code,tool,0.12643678160919541,174
-data_science,AI platform engineer,CI/CD,tool,0.13218390804597702,174
-data_science,AI platform engineer,Linux,tool,0.09770114942528736,174
-data_science,AI platform engineer,Observability,tool,0.27586206896551724,174
-data_science,AI platform engineer,Cloud computing,concept,0.08045977011494253,174
-data_science,AI platform engineer,High-performance computing,concept,0.05172413793103448,174
-data_science,AI platform engineer,Distributed systems,concept,0.16666666666666666,174
-data_science,AI platform engineer,System design,concept,0.12643678160919541,174
-data_science,AI platform engineer,Microservices,concept,0.005747126436781609,174
-data_science,AI platform engineer,APIs,concept,0.22413793103448276,174
-data_science,AI platform engineer,Concurrency,concept,0.011494252873563218,174
-data_science,AI platform engineer,Software testing,practice,0.040229885057471264,174
-data_science,AI platform engineer,Version control (Git),tool,0.05747126436781609,174
-data_science,AI platform engineer,Code review,practice,0.08045977011494253,174
-data_science,AI platform engineer,Debugging,practice,0.23563218390804597,174
-data_science,AI platform engineer,Performance optimization,concept,0.04597701149425287,174
-data_science,AI platform engineer,Frontend development,concept,0.12643678160919541,174
-data_science,AI platform engineer,Backend development,concept,0.21839080459770116,174
-data_science,AI platform engineer,Mobile development,concept,0.0,174
-data_science,AI platform engineer,Security engineering,concept,0.11494252873563218,174
-data_science,AI platform engineer,Networking,concept,0.10919540229885058,174
-data_science,AI platform engineer,Compilers and programming languages,concept,0.011494252873563218,174
-data_science,AI platform engineer,Operating systems,concept,0.10344827586206896,174
-data_science,AI platform engineer,Agile practices,practice,0.017241379310344827,174
-data_science,AI platform engineer,Site reliability engineering,concept,0.22988505747126436,174
-data_science,AI platform engineer,Data visualization,concept,0.011494252873563218,174
-data_science,AI platform engineer,BI tools,tool,0.005747126436781609,174
-data_science,AI platform engineer,Dashboards,concept,0.04597701149425287,174
-data_science,AI platform engineer,Excel / spreadsheets,tool,0.017241379310344827,174
-data_science,AI platform engineer,Pandas / NumPy,tool,0.0,174
-data_science,AI platform engineer,Data analysis,concept,0.13218390804597702,174
-data_science,AI platform engineer,Data science ethics and privacy,concept,0.022988505747126436,174
-data_science,AI platform engineer,ROS,tool,0.005747126436781609,174
-data_science,AI platform engineer,Robotics simulation,concept,0.09770114942528736,174
-data_science,AI platform engineer,SLAM and localization,concept,0.0,174
-data_science,AI platform engineer,State estimation,concept,0.0,174
-data_science,AI platform engineer,Sensor fusion,concept,0.0,174
-data_science,AI platform engineer,Perception,concept,0.011494252873563218,174
-data_science,AI platform engineer,Computer vision,concept,0.017241379310344827,174
-data_science,AI platform engineer,3D vision and point clouds,concept,0.0,174
-data_science,AI platform engineer,Motion planning,concept,0.0,174
-data_science,AI platform engineer,Control systems,concept,0.011494252873563218,174
-data_science,AI platform engineer,Kinematics and dynamics,concept,0.0,174
-data_science,AI platform engineer,Robotic manipulation,concept,0.028735632183908046,174
-data_science,AI platform engineer,Robot learning,concept,0.005747126436781609,174
-data_science,AI platform engineer,Embedded systems,concept,0.1206896551724138,174
-data_science,AI platform engineer,Real-time systems,concept,0.0,174
-data_science,AI platform engineer,"Robot sensors (LiDAR, radar, IMU)",concept,0.017241379310344827,174
-data_science,AI platform engineer,Hardware interfaces,tool,0.05172413793103448,174
-data_science,AI platform engineer,FPGA and hardware design,tool,0.034482758620689655,174
-data_science,AI platform engineer,Mechatronics and actuators,concept,0.022988505747126436,174
-data_science,AI platform engineer,"Guidance, navigation and control",concept,0.005747126436781609,174
-data_science,AI platform engineer,Safety-critical systems,concept,0.16091954022988506,174
-data_science,AI platform engineer,Hardware testing and validation,concept,0.028735632183908046,174
-data_science,AI platform engineer,Electrical engineering,concept,0.13218390804597702,174
-data_science,AI platform engineer,Autonomous vehicles,practice,0.05747126436781609,174
+data_science,AI platform engineer,Python,tool,0.4685714285714286,175
+data_science,AI platform engineer,SQL,tool,0.05142857142857143,175
+data_science,AI platform engineer,Java,tool,0.045714285714285714,175
+data_science,AI platform engineer,C++,tool,0.18857142857142858,175
+data_science,AI platform engineer,C,tool,0.04,175
+data_science,AI platform engineer,Go,tool,0.08571428571428572,175
+data_science,AI platform engineer,Rust,tool,0.02857142857142857,175
+data_science,AI platform engineer,Scala,tool,0.005714285714285714,175
+data_science,AI platform engineer,Kotlin,tool,0.005714285714285714,175
+data_science,AI platform engineer,TypeScript,tool,0.08,175
+data_science,AI platform engineer,JavaScript,tool,0.05142857142857143,175
+data_science,AI platform engineer,C#,tool,0.011428571428571429,175
+data_science,AI platform engineer,R,tool,0.0,175
+data_science,AI platform engineer,MATLAB,tool,0.045714285714285714,175
+data_science,AI platform engineer,Bash / shell,tool,0.08571428571428572,175
+data_science,AI platform engineer,Ruby,tool,0.04,175
+data_science,AI platform engineer,Swift,tool,0.0,175
+data_science,AI platform engineer,Machine learning,concept,0.3485714285714286,175
+data_science,AI platform engineer,Deep learning,concept,0.045714285714285714,175
+data_science,AI platform engineer,Reinforcement learning,concept,0.03428571428571429,175
+data_science,AI platform engineer,Statistics,concept,0.04,175
+data_science,AI platform engineer,Probability and Bayesian methods,concept,0.005714285714285714,175
+data_science,AI platform engineer,Experimentation and A/B testing,concept,0.06857142857142857,175
+data_science,AI platform engineer,Causal inference,concept,0.005714285714285714,175
+data_science,AI platform engineer,Time series and forecasting,concept,0.03428571428571429,175
+data_science,AI platform engineer,Recommender systems,concept,0.011428571428571429,175
+data_science,AI platform engineer,Search and ranking,concept,0.017142857142857144,175
+data_science,AI platform engineer,Anomaly detection,concept,0.017142857142857144,175
+data_science,AI platform engineer,Mathematical optimization,concept,0.005714285714285714,175
+data_science,AI platform engineer,Linear algebra,concept,0.0,175
+data_science,AI platform engineer,Classical ML methods,concept,0.06285714285714286,175
+data_science,AI platform engineer,Feature engineering,concept,0.017142857142857144,175
+data_science,AI platform engineer,Data mining,concept,0.005714285714285714,175
+data_science,AI platform engineer,Large language models,concept,0.35428571428571426,175
+data_science,AI platform engineer,Generative AI,concept,0.07428571428571429,175
+data_science,AI platform engineer,Fine-tuning and post-training,concept,0.09142857142857143,175
+data_science,AI platform engineer,Retrieval-augmented generation,concept,0.07428571428571429,175
+data_science,AI platform engineer,Prompt engineering,concept,0.04,175
+data_science,AI platform engineer,Embeddings and vector search,concept,0.08,175
+data_science,AI platform engineer,AI agents,concept,0.35428571428571426,175
+data_science,AI platform engineer,LLM frameworks,tool,0.017142857142857144,175
+data_science,AI platform engineer,Model evaluation,concept,0.17714285714285713,175
+data_science,AI platform engineer,Transformers,concept,0.022857142857142857,175
+data_science,AI platform engineer,Diffusion models,concept,0.005714285714285714,175
+data_science,AI platform engineer,Multimodal models,concept,0.03428571428571429,175
+data_science,AI platform engineer,NLP,concept,0.017142857142857144,175
+data_science,AI platform engineer,Inference optimization,concept,0.045714285714285714,175
+data_science,AI platform engineer,PyTorch,tool,0.045714285714285714,175
+data_science,AI platform engineer,TensorFlow,tool,0.017142857142857144,175
+data_science,AI platform engineer,JAX,tool,0.022857142857142857,175
+data_science,AI platform engineer,scikit-learn,tool,0.0,175
+data_science,AI platform engineer,Hugging Face,tool,0.011428571428571429,175
+data_science,AI platform engineer,Gradient boosting libraries,tool,0.0,175
+data_science,AI platform engineer,GPU programming (CUDA),tool,0.02857142857142857,175
+data_science,AI platform engineer,Model serving,tool,0.05142857142857143,175
+data_science,AI platform engineer,MLOps,tool,0.045714285714285714,175
+data_science,AI platform engineer,Distributed training,concept,0.04,175
+data_science,AI platform engineer,Spark,tool,0.04,175
+data_science,AI platform engineer,Kafka and streaming,tool,0.02857142857142857,175
+data_science,AI platform engineer,Workflow orchestration,tool,0.011428571428571429,175
+data_science,AI platform engineer,dbt,tool,0.005714285714285714,175
+data_science,AI platform engineer,ETL / data pipelines,concept,0.05142857142857143,175
+data_science,AI platform engineer,Data warehousing,tool,0.02857142857142857,175
+data_science,AI platform engineer,Databricks and lakehouse,tool,0.06857142857142857,175
+data_science,AI platform engineer,Data modeling,concept,0.08571428571428572,175
+data_science,AI platform engineer,Hadoop ecosystem,tool,0.0,175
+data_science,AI platform engineer,Distributed query engines,tool,0.017142857142857144,175
+data_science,AI platform engineer,Big data,concept,0.05142857142857143,175
+data_science,AI platform engineer,PostgreSQL,tool,0.05142857142857143,175
+data_science,AI platform engineer,MySQL,tool,0.011428571428571429,175
+data_science,AI platform engineer,NoSQL databases,tool,0.011428571428571429,175
+data_science,AI platform engineer,Redis,tool,0.011428571428571429,175
+data_science,AI platform engineer,Elasticsearch,tool,0.005714285714285714,175
+data_science,AI platform engineer,ClickHouse,tool,0.005714285714285714,175
+data_science,AI platform engineer,Relational databases,concept,0.005714285714285714,175
+data_science,AI platform engineer,Graph databases,concept,0.0,175
+data_science,AI platform engineer,AWS,tool,0.13142857142857142,175
+data_science,AI platform engineer,GCP,tool,0.06857142857142857,175
+data_science,AI platform engineer,Azure,tool,0.05142857142857143,175
+data_science,AI platform engineer,Kubernetes,tool,0.2,175
+data_science,AI platform engineer,Docker and containers,tool,0.17142857142857143,175
+data_science,AI platform engineer,Infrastructure as code,tool,0.12571428571428572,175
+data_science,AI platform engineer,CI/CD,tool,0.13142857142857142,175
+data_science,AI platform engineer,Linux,tool,0.09714285714285714,175
+data_science,AI platform engineer,Observability,tool,0.2742857142857143,175
+data_science,AI platform engineer,Cloud computing,concept,0.08,175
+data_science,AI platform engineer,High-performance computing,concept,0.05142857142857143,175
+data_science,AI platform engineer,Distributed systems,concept,0.1657142857142857,175
+data_science,AI platform engineer,System design,concept,0.12571428571428572,175
+data_science,AI platform engineer,Microservices,concept,0.005714285714285714,175
+data_science,AI platform engineer,APIs,concept,0.22285714285714286,175
+data_science,AI platform engineer,Concurrency,concept,0.011428571428571429,175
+data_science,AI platform engineer,Software testing,practice,0.04,175
+data_science,AI platform engineer,Version control (Git),tool,0.05714285714285714,175
+data_science,AI platform engineer,Code review,practice,0.08,175
+data_science,AI platform engineer,Debugging,practice,0.2342857142857143,175
+data_science,AI platform engineer,Performance optimization,concept,0.045714285714285714,175
+data_science,AI platform engineer,Frontend development,concept,0.12571428571428572,175
+data_science,AI platform engineer,Backend development,concept,0.21714285714285714,175
+data_science,AI platform engineer,Mobile development,concept,0.0,175
+data_science,AI platform engineer,Security engineering,concept,0.11428571428571428,175
+data_science,AI platform engineer,Networking,concept,0.10857142857142857,175
+data_science,AI platform engineer,Compilers and programming languages,concept,0.011428571428571429,175
+data_science,AI platform engineer,Operating systems,concept,0.10285714285714286,175
+data_science,AI platform engineer,Agile practices,practice,0.017142857142857144,175
+data_science,AI platform engineer,Site reliability engineering,concept,0.22857142857142856,175
+data_science,AI platform engineer,Data visualization,concept,0.011428571428571429,175
+data_science,AI platform engineer,BI tools,tool,0.005714285714285714,175
+data_science,AI platform engineer,Dashboards,concept,0.045714285714285714,175
+data_science,AI platform engineer,Excel / spreadsheets,tool,0.017142857142857144,175
+data_science,AI platform engineer,Pandas / NumPy,tool,0.0,175
+data_science,AI platform engineer,Data analysis,concept,0.13142857142857142,175
+data_science,AI platform engineer,Data science ethics and privacy,concept,0.022857142857142857,175
+data_science,AI platform engineer,ROS,tool,0.005714285714285714,175
+data_science,AI platform engineer,Robotics simulation,concept,0.09714285714285714,175
+data_science,AI platform engineer,SLAM and localization,concept,0.0,175
+data_science,AI platform engineer,State estimation,concept,0.0,175
+data_science,AI platform engineer,Sensor fusion,concept,0.0,175
+data_science,AI platform engineer,Perception,concept,0.011428571428571429,175
+data_science,AI platform engineer,Computer vision,concept,0.017142857142857144,175
+data_science,AI platform engineer,3D vision and point clouds,concept,0.0,175
+data_science,AI platform engineer,Motion planning,concept,0.0,175
+data_science,AI platform engineer,Control systems,concept,0.011428571428571429,175
+data_science,AI platform engineer,Kinematics and dynamics,concept,0.0,175
+data_science,AI platform engineer,Robotic manipulation,concept,0.02857142857142857,175
+data_science,AI platform engineer,Robot learning,concept,0.005714285714285714,175
+data_science,AI platform engineer,Embedded systems,concept,0.12,175
+data_science,AI platform engineer,Real-time systems,concept,0.0,175
+data_science,AI platform engineer,"Robot sensors (LiDAR, radar, IMU)",concept,0.017142857142857144,175
+data_science,AI platform engineer,Hardware interfaces,tool,0.05142857142857143,175
+data_science,AI platform engineer,FPGA and hardware design,tool,0.03428571428571429,175
+data_science,AI platform engineer,Mechatronics and actuators,concept,0.022857142857142857,175
+data_science,AI platform engineer,"Guidance, navigation and control",concept,0.005714285714285714,175
+data_science,AI platform engineer,Safety-critical systems,concept,0.16,175
+data_science,AI platform engineer,Hardware testing and validation,concept,0.02857142857142857,175
+data_science,AI platform engineer,Electrical engineering,concept,0.13142857142857142,175
+data_science,AI platform engineer,Autonomous vehicles,practice,0.05714285714285714,175
 data_science,Data analyst,Python,tool,0.8571428571428571,7
 data_science,Data analyst,SQL,tool,1.0,7
 data_science,Data analyst,Java,tool,0.0,7
