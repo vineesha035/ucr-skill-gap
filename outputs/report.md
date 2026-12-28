@@ -1,16 +1,16 @@
-# Skill gap report (2026-12-27)
+# Skill gap report (2026-12-28)
 
-Postings analyzed: **2,547** open company-board postings (687 data science, 1,553 software, 307 robotics) from 53 employers, after cleaning 3,151 open postings. Curriculum: 176 courses from the 2025-26 UCR catalog.
+Postings analyzed: **2,536** open company-board postings (683 data science, 1,547 software, 306 robotics) from 53 employers, after cleaning 3,141 open postings. Curriculum: 176 courses from the 2025-26 UCR catalog.
 
 **How to read this.** *Demand* is the share of a role family's postings that mention a skill. *Exposure* is the chance a typical graduate took at least one course whose catalog description covers it. A **critical gap** is a concept in at least 10% of postings that fewer than half of graduates are likely to have studied. Tools and practices are reported as demand only, because catalog descriptions do not list the tools a course uses.
 
 ## Headline findings
 
-- **M.S. Robotics:** readiness 40%, 10 critical gaps, led by Embedded systems (38% of postings, 8% exposure), Safety-critical systems (29% of postings, 0% exposure), Hardware testing and validation (21% of postings, 0% exposure).
 - **M.S. CDS:** readiness 40%, 11 critical gaps, led by Experimentation and A/B testing (22% of postings, 0% exposure), Model evaluation (22% of postings, 0% exposure), APIs (18% of postings, 0% exposure).
+- **M.S. Robotics:** readiness 40%, 9 critical gaps, led by Embedded systems (39% of postings, 8% exposure), Safety-critical systems (29% of postings, 0% exposure), Hardware testing and validation (21% of postings, 0% exposure).
 - **M.S. CS:** readiness 23%, 9 critical gaps, led by Backend development (43% of postings, 11% exposure), Site reliability engineering (27% of postings, 0% exposure), APIs (32% of postings, 11% exposure).
 - Across all three programs, readiness is highest for Data scientist roles in M.S. CDS (65%) and lowest for Full-stack / frontend roles in M.S. CS (14%).
-- Over 50 days of daily collection, no skill's demand changed significantly after correcting for multiple tests.
+- Over 51 days of daily collection, no skill's demand changed significantly after correcting for multiple tests.
 
 ## Readiness
 
@@ -20,7 +20,7 @@ Postings analyzed: **2,547** open company-board postings (687 data science, 1,55
 |---|---|---|
 | M.S. CDS | 40% | 40% |
 | M.S. CS | 23% | 24% |
-| M.S. Robotics | 40% | 39% |
+| M.S. Robotics | 40% | 36% |
 
 ## Critical gaps by program
 
@@ -41,7 +41,7 @@ Postings analyzed: **2,547** open company-board postings (687 data science, 1,55
 | ETL / data pipelines | 16% | 0% | none |
 | Distributed systems | 14% | 0% | none |
 | Generative AI | 14% | 0% | none |
-| Backend development | 14% | 0% | none |
+| Backend development | 13% | 0% | none |
 
 **Entry and mid level**
 
@@ -65,7 +65,7 @@ Well covered: Machine learning, Deep learning, Reinforcement learning, Data anal
 | Data mining | 2% | 100% | CS 252A, CS 235 |
 | Data visualization | 4% | 100% | CS 252A |
 | Time series and forecasting | 5% | 100% | CS 235 |
-| Big data | 8% | 100% | CS 226, CS 279 |
+| Big data | 7% | 100% | CS 226, CS 279 |
 | Causal inference | 9% | 100% | CS 212 |
 | Classical ML methods | 10% | 100% | CS 235, CS 222, CS 229, EE 240, CS 234 |
 
@@ -80,8 +80,8 @@ Well covered: Machine learning, Deep learning, Reinforcement learning, Data anal
 | Backend development | 43% | 11% | CS 110 |
 | Site reliability engineering | 27% | 0% | none |
 | APIs | 32% | 11% | CS 167 |
-| Safety-critical systems | 16% | 0% | none |
 | Frontend development | 27% | 11% | CS 110 |
+| Safety-critical systems | 16% | 0% | none |
 | Performance optimization | 21% | 11% | CS 211 |
 | Cloud computing | 18% | 11% | CS 208 |
 | AI agents | 17% | 11% | CS 258 |
@@ -108,7 +108,7 @@ Well covered: Machine learning, Operating systems, Robotics simulation.
 | Mathematical optimization | 1% | 72% | CS 218, CS 219, CS 248, CS 142, CS 145, MATH 120 |
 | High-performance computing | 3% | 68% | CS 202, CS 223, CS 217, CS 211, CS 147 |
 | Compilers and programming languages | 1% | 64% | CS 201, CS 223, CS 207, CS 249 |
-| Statistics | 4% | 54% | CS 234, CS 248, CS 252A, CS 241, CS 212, CS 252B, CS 108 |
+| Statistics | 3% | 54% | CS 234, CS 248, CS 252A, CS 241, CS 212, CS 252B, CS 108 |
 | Linear algebra | 1% | 50% | CS 218 |
 
 ### M.S. Robotics
@@ -119,27 +119,27 @@ Well covered: Machine learning, Operating systems, Robotics simulation.
 
 | Skill | Demand | Exposure | Covering courses |
 |---|---|---|---|
-| Embedded systems | 38% | 8% | EE 128, ME 133 |
+| Embedded systems | 39% | 8% | EE 128, ME 133 |
 | Safety-critical systems | 29% | 0% | none |
 | Hardware testing and validation | 21% | 0% | none |
 | Electrical engineering | 41% | 23% | ME 133, EE 230, EE 286C, EE 221, EE 118, EE 135 |
 | Robot sensors (LiDAR, radar, IMU) | 17% | 0% | none |
 | Guidance, navigation and control | 12% | 0% | none |
-| System design | 16% | 8% | EE 128, CS 255 |
 | Real-time systems | 16% | 8% | EE 128, CS 251 |
+| Sensor fusion | 12% | 4% | EE 247 |
 
 **Entry and mid level**
 
 | Skill | Demand | Exposure | Covering courses |
 |---|---|---|---|
-| Embedded systems | 39% | 8% | EE 128, ME 133 |
+| Embedded systems | 40% | 8% | EE 128, ME 133 |
 | Safety-critical systems | 22% | 0% | none |
 | Hardware testing and validation | 20% | 0% | none |
 | Electrical engineering | 42% | 23% | ME 133, EE 230, EE 286C, EE 221, EE 118, EE 135 |
 | Robot sensors (LiDAR, radar, IMU) | 15% | 0% | none |
 | Guidance, navigation and control | 14% | 0% | none |
-| System design | 16% | 8% | EE 128, CS 255 |
-| Sensor fusion | 11% | 4% | EE 247 |
+| System design | 15% | 8% | EE 128, CS 255 |
+| Real-time systems | 15% | 8% | EE 128, CS 251 |
 
 Well covered: Robotics simulation, Mechatronics and actuators, Perception, Machine learning, Motion planning, State estimation.
 
@@ -160,20 +160,20 @@ Well covered: Robotics simulation, Mechatronics and actuators, Perception, Machi
 | Program | Role | Postings | Readiness |
 |---|---|---|---|
 | M.S. CDS | AI platform engineer | 175 | 22% |
-| M.S. CDS | AI / LLM engineer | 121 | 25% |
-| M.S. CDS | Data engineer | 46 | 34% |
-| M.S. CDS | ML engineer | 194 | 40% |
+| M.S. CDS | AI / LLM engineer | 120 | 25% |
+| M.S. CDS | Data engineer | 45 | 35% |
+| M.S. CDS | ML engineer | 194 | 39% |
 | M.S. CDS | Research scientist | 62 | 46% |
 | M.S. CDS | Data analyst | 7 | 61% |
-| M.S. CDS | Data scientist | 82 | 65% |
-| M.S. CS | Full-stack / frontend | 156 | 14% |
-| M.S. CS | Backend engineer | 113 | 18% |
-| M.S. CS | Infrastructure / SRE | 416 | 22% |
-| M.S. CS | Software engineer (general) | 808 | 24% |
+| M.S. CDS | Data scientist | 80 | 65% |
+| M.S. CS | Full-stack / frontend | 154 | 14% |
+| M.S. CS | Backend engineer | 114 | 18% |
+| M.S. CS | Infrastructure / SRE | 414 | 22% |
+| M.S. CS | Software engineer (general) | 805 | 24% |
 | M.S. CS | Security engineer | 60 | 28% |
-| M.S. Robotics | Embedded / firmware | 93 | 21% |
+| M.S. Robotics | Embedded / firmware | 96 | 21% |
 | M.S. Robotics | Perception / computer vision | 41 | 36% |
-| M.S. Robotics | Controls / GNC | 68 | 37% |
+| M.S. Robotics | Controls / GNC | 64 | 37% |
 | M.S. Robotics | Robotics software (general) | 46 | 49% |
 | M.S. Robotics | Autonomy / planning | 59 | 55% |
 
@@ -181,8 +181,8 @@ Well covered: Robotics simulation, Mechatronics and actuators, Perception, Machi
 
 ![trends](figures/trends.png)
 
-History covers 44 collection dates over 50 days (3,769 cleaned postings ever seen).
-**No skill's demand changed significantly.** Each of the 411 skill and role family pairs was tested with a two-proportion z-test, Benjamini-Hochberg corrected, and required to move at least 3 points. The largest raw moves were robotics Perception (34% to 24%, q = 1.00), robotics Autonomous vehicles (45% to 36%, q = 1.00), robotics Robotics simulation (44% to 36%, q = 1.00), all within noise.
+History covers 45 collection dates over 51 days (3,776 cleaned postings ever seen).
+**No skill's demand changed significantly.** Each of the 411 skill and role family pairs was tested with a two-proportion z-test, Benjamini-Hochberg corrected, and required to move at least 3 points. The largest raw moves were robotics Perception (34% to 24%, q = 1.00), robotics Autonomous vehicles (45% to 36%, q = 1.00), robotics Robotics simulation (43% to 36%, q = 1.00), all within noise.
 
 ## Recommendations
 
@@ -195,7 +195,7 @@ Derived mechanically from the scores above. They point at where the catalog and 
 - **Software engineering:** no course description covers APIs, Distributed systems, Backend development, Site reliability engineering. Candidates for a new course, a module in an existing core course, or an approved outside elective.
 - **Data engineering:** no course description covers ETL / data pipelines. Candidates for a new course, a module in an existing core course, or an approved outside elective.
 - **Robotics and autonomy:** no course description covers Safety-critical systems. Candidates for a new course, a module in an existing core course, or an approved outside elective.
-- **Raise exposure:** Large language models (43% of postings) is in EE 269 but reaches 26% of graduates, AI agents (32% of postings) is in CS 258 but reaches 26% of graduates. None of these is in a required course. Moving the content into a core course or a pick-one option raises exposure most.
+- **Raise exposure:** Large language models (43% of postings) is in EE 269 but reaches 26% of graduates, AI agents (31% of postings) is in CS 258 but reaches 26% of graduates. None of these is in a required course. Moving the content into a core course or a pick-one option raises exposure most.
 - **Rarely requested:** Data mining, Data visualization, Time series and forecasting, Big data have high exposure but appear in under 10% of postings. Worth a look when electives are reviewed, though foundational topics are often prerequisites rather than job-posting keywords.
 - **Weakest role fit:** AI platform engineer (22% readiness). Students targeting it should plan electives and projects around the role's gaps on the dashboard.
 
@@ -210,7 +210,7 @@ Derived mechanically from the scores above. They point at where the catalog and 
 **M.S. Robotics**
 
 - **Robotics and autonomy:** no course description covers Safety-critical systems, Hardware testing and validation, Robot sensors (LiDAR, radar, IMU), Guidance, navigation and control. Candidates for a new course, a module in an existing core course, or an approved outside elective.
-- **Raise exposure:** Electrical engineering (41% of postings) is in ME 133 and EE 230 (+4 more) but reaches 23% of graduates, Embedded systems (38% of postings) is in EE 128 and ME 133 but reaches 8% of graduates, Control systems (26% of postings) is in ME 121 and EE 151 (+5 more) but reaches 26% of graduates. None of these is in a required course. Moving the content into a core course or a pick-one option raises exposure most.
+- **Raise exposure:** Electrical engineering (41% of postings) is in ME 133 and EE 230 (+4 more) but reaches 23% of graduates, Embedded systems (39% of postings) is in EE 128 and ME 133 but reaches 8% of graduates, Real-time systems (16% of postings) is in EE 128 and CS 251 but reaches 8% of graduates. None of these is in a required course. Moving the content into a core course or a pick-one option raises exposure most.
 - **Rarely requested:** Probability and Bayesian methods, SLAM and localization, Kinematics and dynamics have high exposure but appear in under 10% of postings. Worth a look when electives are reviewed, though foundational topics are often prerequisites rather than job-posting keywords.
 - **Weakest role fit:** Embedded / firmware (21% readiness). Students targeting it should plan electives and projects around the role's gaps on the dashboard.
 
@@ -219,7 +219,7 @@ Derived mechanically from the scores above. They point at where the catalog and 
 Frequent terms (TF-IDF over 1 to 3 word phrases) that no taxonomy alias covers. Each run writes the full list to `taxonomy_review_queue.csv` to review for new skills.
 
 - **Data science:** learning, research, infrastructure, model, production, training, business, machine, software, platform, engineers, evaluation
-- **Robotics:** control, test, data, embedded, vehicle, electrical, robotics, autonomous, technical, system, controls, safety
+- **Robotics:** control, test, data, embedded, vehicle, electrical, robotics, autonomous, technical, system, safety, controls
 - **Software:** platform, security, production, development, scale, performance, services, tools, reliability, code, distributed, system
 
 ## Tools and practices in demand

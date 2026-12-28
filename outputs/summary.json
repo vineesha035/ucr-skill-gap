@@ -1,27 +1,27 @@
 {
-  "as_of": "2026-12-27",
-  "n_open": 3151,
-  "n_analyzed": 2547,
-  "n_ds": 687,
-  "n_sw": 1553,
-  "n_rob": 307,
+  "as_of": "2026-12-28",
+  "n_open": 3141,
+  "n_analyzed": 2536,
+  "n_ds": 683,
+  "n_sw": 1547,
+  "n_rob": 306,
   "n_companies": 53,
   "n_courses": 176,
-  "collection_dates": 44,
-  "history_postings": 3769,
-  "trend_span_days": 50,
+  "collection_dates": 45,
+  "history_postings": 3776,
+  "trend_span_days": 51,
   "readiness": {
     "MS Computational Data Science": {
-      "all_levels": 0.4033,
-      "entry_mid": 0.4005
+      "all_levels": 0.403,
+      "entry_mid": 0.4012
     },
     "MS Computer Science": {
       "all_levels": 0.2329,
-      "entry_mid": 0.237
+      "entry_mid": 0.2371
     },
     "MS Robotics": {
-      "all_levels": 0.4048,
-      "entry_mid": 0.3885
+      "all_levels": 0.4029,
+      "entry_mid": 0.3599
     }
   },
   "critical_gaps": {
@@ -41,8 +41,8 @@
       "Backend development",
       "Site reliability engineering",
       "APIs",
-      "Safety-critical systems",
       "Frontend development",
+      "Safety-critical systems",
       "Performance optimization",
       "Cloud computing",
       "AI agents",
@@ -55,10 +55,9 @@
       "Electrical engineering",
       "Robot sensors (LiDAR, radar, IMU)",
       "Guidance, navigation and control",
-      "System design",
       "Real-time systems",
       "Sensor fusion",
-      "Control systems"
+      "System design"
     ]
   }
 }
