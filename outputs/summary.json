@@ -1,22 +1,22 @@
 {
-  "as_of": "2026-12-28",
-  "n_open": 3141,
-  "n_analyzed": 2536,
-  "n_ds": 683,
-  "n_sw": 1547,
+  "as_of": "2026-12-29",
+  "n_open": 3137,
+  "n_analyzed": 2535,
+  "n_ds": 684,
+  "n_sw": 1545,
   "n_rob": 306,
   "n_companies": 53,
   "n_courses": 176,
-  "collection_dates": 45,
-  "history_postings": 3776,
-  "trend_span_days": 51,
+  "collection_dates": 46,
+  "history_postings": 3781,
+  "trend_span_days": 52,
   "readiness": {
     "MS Computational Data Science": {
-      "all_levels": 0.403,
-      "entry_mid": 0.4012
+      "all_levels": 0.404,
+      "entry_mid": 0.4018
     },
     "MS Computer Science": {
-      "all_levels": 0.2329,
+      "all_levels": 0.233,
       "entry_mid": 0.2371
     },
     "MS Robotics": {

@@ -1,33 +1,33 @@
 role_family,role,skill,kind,demand,n_postings,program,exposure,courses,role_gap
-data_science,AI / LLM engineer,Model evaluation,concept,0.5,120,MS Computational Data Science,0.0,,0.5
-data_science,AI / LLM engineer,Large language models,concept,0.6583333333333333,120,MS Computational Data Science,0.26086956521739135,EE 269,0.397463768115942
-data_science,AI / LLM engineer,APIs,concept,0.35833333333333334,120,MS Computational Data Science,0.0,,0.35833333333333334
-data_science,AI / LLM engineer,AI agents,concept,0.55,120,MS Computational Data Science,0.26086956521739135,CS 258,0.2891304347826087
-data_science,AI / LLM engineer,Generative AI,concept,0.175,120,MS Computational Data Science,0.0,,0.175
-data_science,AI platform engineer,Site reliability engineering,concept,0.22857142857142856,175,MS Computational Data Science,0.0,,0.22857142857142856
-data_science,AI platform engineer,APIs,concept,0.22285714285714286,175,MS Computational Data Science,0.0,,0.22285714285714286
-data_science,AI platform engineer,Backend development,concept,0.21714285714285714,175,MS Computational Data Science,0.0,,0.21714285714285714
-data_science,AI platform engineer,Model evaluation,concept,0.17714285714285713,175,MS Computational Data Science,0.0,,0.17714285714285713
-data_science,AI platform engineer,Distributed systems,concept,0.1657142857142857,175,MS Computational Data Science,0.0,,0.1657142857142857
+data_science,AI / LLM engineer,Model evaluation,concept,0.49586776859504134,121,MS Computational Data Science,0.0,,0.49586776859504134
+data_science,AI / LLM engineer,Large language models,concept,0.6528925619834711,121,MS Computational Data Science,0.26086956521739135,EE 269,0.39202299676607977
+data_science,AI / LLM engineer,APIs,concept,0.35537190082644626,121,MS Computational Data Science,0.0,,0.35537190082644626
+data_science,AI / LLM engineer,AI agents,concept,0.5454545454545454,121,MS Computational Data Science,0.26086956521739135,CS 258,0.28458498023715406
+data_science,AI / LLM engineer,Generative AI,concept,0.18181818181818182,121,MS Computational Data Science,0.0,,0.18181818181818182
+data_science,AI platform engineer,Site reliability engineering,concept,0.23295454545454544,176,MS Computational Data Science,0.0,,0.23295454545454544
+data_science,AI platform engineer,APIs,concept,0.2215909090909091,176,MS Computational Data Science,0.0,,0.2215909090909091
+data_science,AI platform engineer,Backend development,concept,0.2159090909090909,176,MS Computational Data Science,0.0,,0.2159090909090909
+data_science,AI platform engineer,Model evaluation,concept,0.17613636363636365,176,MS Computational Data Science,0.0,,0.17613636363636365
+data_science,AI platform engineer,Distributed systems,concept,0.16477272727272727,176,MS Computational Data Science,0.0,,0.16477272727272727
 data_science,Data analyst,Dashboards,concept,0.7142857142857143,7,MS Computational Data Science,0.0,,0.7142857142857143
 data_science,Data analyst,Experimentation and A/B testing,concept,0.2857142857142857,7,MS Computational Data Science,0.0,,0.2857142857142857
 data_science,Data analyst,ETL / data pipelines,concept,0.2857142857142857,7,MS Computational Data Science,0.0,,0.2857142857142857
 data_science,Data analyst,Feature engineering,concept,0.14285714285714285,7,MS Computational Data Science,0.0,,0.14285714285714285
 data_science,Data analyst,Data modeling,concept,0.2857142857142857,7,MS Computational Data Science,0.26086956521739135,CS 225,0.024844720496894346
-data_science,Data engineer,ETL / data pipelines,concept,0.7111111111111111,45,MS Computational Data Science,0.0,,0.7111111111111111
-data_science,Data engineer,Dashboards,concept,0.4222222222222222,45,MS Computational Data Science,0.0,,0.4222222222222222
-data_science,Data engineer,APIs,concept,0.26666666666666666,45,MS Computational Data Science,0.0,,0.26666666666666666
-data_science,Data engineer,Distributed systems,concept,0.2,45,MS Computational Data Science,0.0,,0.2
-data_science,Data engineer,Site reliability engineering,concept,0.17777777777777778,45,MS Computational Data Science,0.0,,0.17777777777777778
+data_science,Data engineer,ETL / data pipelines,concept,0.6956521739130435,46,MS Computational Data Science,0.0,,0.6956521739130435
+data_science,Data engineer,Dashboards,concept,0.43478260869565216,46,MS Computational Data Science,0.0,,0.43478260869565216
+data_science,Data engineer,APIs,concept,0.2391304347826087,46,MS Computational Data Science,0.0,,0.2391304347826087
+data_science,Data engineer,Distributed systems,concept,0.1956521739130435,46,MS Computational Data Science,0.0,,0.1956521739130435
+data_science,Data engineer,Site reliability engineering,concept,0.17391304347826086,46,MS Computational Data Science,0.0,,0.17391304347826086
 data_science,Data scientist,Experimentation and A/B testing,concept,0.5625,80,MS Computational Data Science,0.0,,0.5625
 data_science,Data scientist,Model evaluation,concept,0.15,80,MS Computational Data Science,0.0,,0.15
 data_science,Data scientist,ETL / data pipelines,concept,0.15,80,MS Computational Data Science,0.0,,0.15
 data_science,Data scientist,Dashboards,concept,0.15,80,MS Computational Data Science,0.0,,0.15
-data_science,ML engineer,Experimentation and A/B testing,concept,0.31958762886597936,194,MS Computational Data Science,0.0,,0.31958762886597936
-data_science,ML engineer,Large language models,concept,0.520618556701031,194,MS Computational Data Science,0.26086956521739135,EE 269,0.2597489914836396
-data_science,ML engineer,Generative AI,concept,0.23711340206185566,194,MS Computational Data Science,0.0,,0.23711340206185566
-data_science,ML engineer,Model evaluation,concept,0.20618556701030927,194,MS Computational Data Science,0.0,,0.20618556701030927
-data_science,ML engineer,ETL / data pipelines,concept,0.20618556701030927,194,MS Computational Data Science,0.0,,0.20618556701030927
+data_science,ML engineer,Experimentation and A/B testing,concept,0.3177083333333333,192,MS Computational Data Science,0.0,,0.3177083333333333
+data_science,ML engineer,Large language models,concept,0.515625,192,MS Computational Data Science,0.26086956521739135,EE 269,0.25475543478260865
+data_science,ML engineer,Generative AI,concept,0.23958333333333334,192,MS Computational Data Science,0.0,,0.23958333333333334
+data_science,ML engineer,ETL / data pipelines,concept,0.203125,192,MS Computational Data Science,0.0,,0.203125
+data_science,ML engineer,Model evaluation,concept,0.19791666666666666,192,MS Computational Data Science,0.0,,0.19791666666666666
 data_science,Research scientist,Electrical engineering,concept,0.27419354838709675,62,MS Computational Data Science,0.0,,0.27419354838709675
 data_science,Research scientist,Linear algebra,concept,0.25806451612903225,62,MS Computational Data Science,0.0,,0.25806451612903225
 data_science,Research scientist,Safety-critical systems,concept,0.25806451612903225,62,MS Computational Data Science,0.0,,0.25806451612903225
@@ -58,19 +58,19 @@ robotics,Robotics software (general),Sensor fusion,concept,0.21739130434782608,4
 robotics,Robotics software (general),"Robot sensors (LiDAR, radar, IMU)",concept,0.15217391304347827,46,MS Robotics,0.0,,0.15217391304347827
 robotics,Robotics software (general),Embedded systems,concept,0.21739130434782608,46,MS Robotics,0.0815972222222221,"EE 128, ME 133",0.13579408212560398
 robotics,Robotics software (general),Hardware testing and validation,concept,0.13043478260869565,46,MS Robotics,0.0,,0.13043478260869565
-software,Backend engineer,Backend development,concept,0.8157894736842105,114,MS Computer Science,0.1063829787234043,CS 110,0.7094064949608062
-software,Backend engineer,APIs,concept,0.543859649122807,114,MS Computer Science,0.1063829787234043,CS 167,0.43747667039940275
-software,Backend engineer,Site reliability engineering,concept,0.2807017543859649,114,MS Computer Science,0.0,,0.2807017543859649
-software,Backend engineer,Microservices,concept,0.17543859649122806,114,MS Computer Science,0.0,,0.17543859649122806
-software,Backend engineer,Frontend development,concept,0.2543859649122807,114,MS Computer Science,0.1063829787234043,CS 110,0.14800298618887642
-software,Full-stack / frontend,Frontend development,concept,0.7467532467532467,154,MS Computer Science,0.1063829787234043,CS 110,0.6403702680298424
-software,Full-stack / frontend,Backend development,concept,0.5454545454545454,154,MS Computer Science,0.1063829787234043,CS 110,0.4390715667311411
-software,Full-stack / frontend,APIs,concept,0.4090909090909091,154,MS Computer Science,0.1063829787234043,CS 167,0.3027079303675048
-software,Full-stack / frontend,Mobile development,concept,0.2532467532467532,154,MS Computer Science,0.0,,0.2532467532467532
-software,Full-stack / frontend,Site reliability engineering,concept,0.18831168831168832,154,MS Computer Science,0.0,,0.18831168831168832
+software,Backend engineer,Backend development,concept,0.8141592920353983,113,MS Computer Science,0.1063829787234043,CS 110,0.707776313311994
+software,Backend engineer,APIs,concept,0.5398230088495575,113,MS Computer Science,0.1063829787234043,CS 167,0.4334400301261532
+software,Backend engineer,Site reliability engineering,concept,0.2831858407079646,113,MS Computer Science,0.0,,0.2831858407079646
+software,Backend engineer,Microservices,concept,0.17699115044247787,113,MS Computer Science,0.0,,0.17699115044247787
+software,Backend engineer,Frontend development,concept,0.25663716814159293,113,MS Computer Science,0.1063829787234043,CS 110,0.15025418941818863
+software,Full-stack / frontend,Frontend development,concept,0.7483870967741936,155,MS Computer Science,0.1063829787234043,CS 110,0.6420041180507893
+software,Full-stack / frontend,Backend development,concept,0.5483870967741935,155,MS Computer Science,0.1063829787234043,CS 110,0.4420041180507892
+software,Full-stack / frontend,APIs,concept,0.4064516129032258,155,MS Computer Science,0.1063829787234043,CS 167,0.3000686341798215
+software,Full-stack / frontend,Mobile development,concept,0.25161290322580643,155,MS Computer Science,0.0,,0.25161290322580643
+software,Full-stack / frontend,Site reliability engineering,concept,0.1935483870967742,155,MS Computer Science,0.0,,0.1935483870967742
 software,Infrastructure / SRE,Site reliability engineering,concept,0.427536231884058,414,MS Computer Science,0.0,,0.427536231884058
-software,Infrastructure / SRE,Backend development,concept,0.34782608695652173,414,MS Computer Science,0.1063829787234043,CS 110,0.24144310823311743
-software,Infrastructure / SRE,APIs,concept,0.321256038647343,414,MS Computer Science,0.1063829787234043,CS 167,0.21487305992393868
+software,Infrastructure / SRE,Backend development,concept,0.3502415458937198,414,MS Computer Science,0.1063829787234043,CS 110,0.2438585671703155
+software,Infrastructure / SRE,APIs,concept,0.32367149758454106,414,MS Computer Science,0.1063829787234043,CS 167,0.21728851886113676
 software,Infrastructure / SRE,Cloud computing,concept,0.30434782608695654,414,MS Computer Science,0.1063829787234043,CS 208,0.19796484736355224
 software,Infrastructure / SRE,Safety-critical systems,concept,0.14251207729468598,414,MS Computer Science,0.0,,0.14251207729468598
 software,Security engineer,Site reliability engineering,concept,0.5,60,MS Computer Science,0.0,,0.5
@@ -78,8 +78,8 @@ software,Security engineer,Security engineering,concept,0.85,60,MS Computer Scie
 software,Security engineer,Backend development,concept,0.2833333333333333,60,MS Computer Science,0.1063829787234043,CS 110,0.17695035460992903
 software,Security engineer,Cloud computing,concept,0.25,60,MS Computer Science,0.1063829787234043,CS 208,0.1436170212765957
 software,Security engineer,AI agents,concept,0.18333333333333332,60,MS Computer Science,0.1063829787234043,CS 258,0.07695035460992902
-software,Software engineer (general),Backend development,concept,0.40993788819875776,805,MS Computer Science,0.1063829787234043,CS 110,0.30355490947535346
-software,Software engineer (general),Safety-critical systems,concept,0.18881987577639753,805,MS Computer Science,0.0,,0.18881987577639753
-software,Software engineer (general),APIs,concept,0.29440993788819875,805,MS Computer Science,0.1063829787234043,CS 167,0.18802695916479445
-software,Software engineer (general),Site reliability engineering,concept,0.1763975155279503,805,MS Computer Science,0.0,,0.1763975155279503
-software,Software engineer (general),Frontend development,concept,0.2596273291925466,805,MS Computer Science,0.1063829787234043,CS 110,0.1532443504691423
+software,Software engineer (general),Backend development,concept,0.40971357409713577,803,MS Computer Science,0.1063829787234043,CS 110,0.30333059537373147
+software,Software engineer (general),Safety-critical systems,concept,0.18929016189290163,803,MS Computer Science,0.0,,0.18929016189290163
+software,Software engineer (general),APIs,concept,0.29389788293897884,803,MS Computer Science,0.1063829787234043,CS 167,0.18751490421557454
+software,Software engineer (general),Site reliability engineering,concept,0.17434620174346202,803,MS Computer Science,0.0,,0.17434620174346202
+software,Software engineer (general),Frontend development,concept,0.2602739726027397,803,MS Computer Science,0.1063829787234043,CS 110,0.1538909938793354

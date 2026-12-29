@@ -1,16 +1,16 @@
-# Skill gap report (2026-12-28)
+# Skill gap report (2026-12-29)
 
-Postings analyzed: **2,536** open company-board postings (683 data science, 1,547 software, 306 robotics) from 53 employers, after cleaning 3,141 open postings. Curriculum: 176 courses from the 2025-26 UCR catalog.
+Postings analyzed: **2,535** open company-board postings (684 data science, 1,545 software, 306 robotics) from 53 employers, after cleaning 3,137 open postings. Curriculum: 176 courses from the 2025-26 UCR catalog.
 
 **How to read this.** *Demand* is the share of a role family's postings that mention a skill. *Exposure* is the chance a typical graduate took at least one course whose catalog description covers it. A **critical gap** is a concept in at least 10% of postings that fewer than half of graduates are likely to have studied. Tools and practices are reported as demand only, because catalog descriptions do not list the tools a course uses.
 
 ## Headline findings
 
-- **M.S. CDS:** readiness 40%, 11 critical gaps, led by Experimentation and A/B testing (22% of postings, 0% exposure), Model evaluation (22% of postings, 0% exposure), APIs (18% of postings, 0% exposure).
+- **M.S. CDS:** readiness 40%, 11 critical gaps, led by Experimentation and A/B testing (22% of postings, 0% exposure), Model evaluation (21% of postings, 0% exposure), APIs (18% of postings, 0% exposure).
 - **M.S. Robotics:** readiness 40%, 9 critical gaps, led by Embedded systems (39% of postings, 8% exposure), Safety-critical systems (29% of postings, 0% exposure), Hardware testing and validation (21% of postings, 0% exposure).
-- **M.S. CS:** readiness 23%, 9 critical gaps, led by Backend development (43% of postings, 11% exposure), Site reliability engineering (27% of postings, 0% exposure), APIs (32% of postings, 11% exposure).
+- **M.S. CS:** readiness 23%, 9 critical gaps, led by Backend development (43% of postings, 11% exposure), Site reliability engineering (26% of postings, 0% exposure), APIs (32% of postings, 11% exposure).
 - Across all three programs, readiness is highest for Data scientist roles in M.S. CDS (65%) and lowest for Full-stack / frontend roles in M.S. CS (14%).
-- Over 51 days of daily collection, no skill's demand changed significantly after correcting for multiple tests.
+- Over 52 days of daily collection, no skill's demand changed significantly after correcting for multiple tests.
 
 ## Readiness
 
@@ -35,7 +35,7 @@ Postings analyzed: **2,536** open company-board postings (683 data science, 1,54
 | Skill | Demand | Exposure | Covering courses |
 |---|---|---|---|
 | Experimentation and A/B testing | 22% | 0% | none |
-| Model evaluation | 22% | 0% | none |
+| Model evaluation | 21% | 0% | none |
 | APIs | 18% | 0% | none |
 | Large language models | 43% | 26% | EE 269 |
 | ETL / data pipelines | 16% | 0% | none |
@@ -53,7 +53,7 @@ Postings analyzed: **2,536** open company-board postings (683 data science, 1,54
 | APIs | 16% | 0% | none |
 | Generative AI | 15% | 0% | none |
 | Distributed systems | 14% | 0% | none |
-| Large language models | 40% | 26% | EE 269 |
+| Large language models | 39% | 26% | EE 269 |
 | Backend development | 13% | 0% | none |
 
 Well covered: Machine learning, Deep learning, Reinforcement learning, Data analysis, Statistics.
@@ -78,7 +78,7 @@ Well covered: Machine learning, Deep learning, Reinforcement learning, Data anal
 | Skill | Demand | Exposure | Covering courses |
 |---|---|---|---|
 | Backend development | 43% | 11% | CS 110 |
-| Site reliability engineering | 27% | 0% | none |
+| Site reliability engineering | 26% | 0% | none |
 | APIs | 32% | 11% | CS 167 |
 | Frontend development | 27% | 11% | CS 110 |
 | Safety-critical systems | 16% | 0% | none |
@@ -159,17 +159,17 @@ Well covered: Robotics simulation, Mechatronics and actuators, Perception, Machi
 
 | Program | Role | Postings | Readiness |
 |---|---|---|---|
-| M.S. CDS | AI platform engineer | 175 | 22% |
-| M.S. CDS | AI / LLM engineer | 120 | 25% |
-| M.S. CDS | Data engineer | 45 | 35% |
-| M.S. CDS | ML engineer | 194 | 39% |
+| M.S. CDS | AI platform engineer | 176 | 22% |
+| M.S. CDS | AI / LLM engineer | 121 | 26% |
+| M.S. CDS | Data engineer | 46 | 35% |
+| M.S. CDS | ML engineer | 192 | 40% |
 | M.S. CDS | Research scientist | 62 | 46% |
 | M.S. CDS | Data analyst | 7 | 61% |
 | M.S. CDS | Data scientist | 80 | 65% |
-| M.S. CS | Full-stack / frontend | 154 | 14% |
-| M.S. CS | Backend engineer | 114 | 18% |
+| M.S. CS | Full-stack / frontend | 155 | 14% |
+| M.S. CS | Backend engineer | 113 | 19% |
 | M.S. CS | Infrastructure / SRE | 414 | 22% |
-| M.S. CS | Software engineer (general) | 805 | 24% |
+| M.S. CS | Software engineer (general) | 803 | 24% |
 | M.S. CS | Security engineer | 60 | 28% |
 | M.S. Robotics | Embedded / firmware | 96 | 21% |
 | M.S. Robotics | Perception / computer vision | 41 | 36% |
@@ -181,7 +181,7 @@ Well covered: Robotics simulation, Mechatronics and actuators, Perception, Machi
 
 ![trends](figures/trends.png)
 
-History covers 45 collection dates over 51 days (3,776 cleaned postings ever seen).
+History covers 46 collection dates over 52 days (3,781 cleaned postings ever seen).
 **No skill's demand changed significantly.** Each of the 411 skill and role family pairs was tested with a two-proportion z-test, Benjamini-Hochberg corrected, and required to move at least 3 points. The largest raw moves were robotics Perception (34% to 24%, q = 1.00), robotics Autonomous vehicles (45% to 36%, q = 1.00), robotics Robotics simulation (43% to 36%, q = 1.00), all within noise.
 
 ## Recommendations
