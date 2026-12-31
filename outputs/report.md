@@ -1,6 +1,6 @@
-# Skill gap report (2026-12-30)
+# Skill gap report (2026-12-31)
 
-Postings analyzed: **2,532** open company-board postings (684 data science, 1,542 software, 306 robotics) from 53 employers, after cleaning 3,137 open postings. Curriculum: 176 courses from the 2025-26 UCR catalog.
+Postings analyzed: **2,528** open company-board postings (683 data science, 1,539 software, 306 robotics) from 53 employers, after cleaning 3,131 open postings. Curriculum: 176 courses from the 2025-26 UCR catalog.
 
 **How to read this.** *Demand* is the share of a role family's postings that mention a skill. *Exposure* is the chance a typical graduate took at least one course whose catalog description covers it. A **critical gap** is a concept in at least 10% of postings that fewer than half of graduates are likely to have studied. Tools and practices are reported as demand only, because catalog descriptions do not list the tools a course uses.
 
@@ -10,7 +10,7 @@ Postings analyzed: **2,532** open company-board postings (684 data science, 1,54
 - **M.S. Robotics:** readiness 40%, 9 critical gaps, led by Embedded systems (39% of postings, 8% exposure), Safety-critical systems (29% of postings, 0% exposure), Hardware testing and validation (21% of postings, 0% exposure).
 - **M.S. CS:** readiness 23%, 9 critical gaps, led by Backend development (43% of postings, 11% exposure), Site reliability engineering (26% of postings, 0% exposure), APIs (33% of postings, 11% exposure).
 - Across all three programs, readiness is highest for Data scientist roles in M.S. CDS (66%) and lowest for Full-stack / frontend roles in M.S. CS (15%).
-- Over 53 days of daily collection, no skill's demand changed significantly after correcting for multiple tests.
+- Over 54 days of daily collection, no skill's demand changed significantly after correcting for multiple tests.
 
 ## Readiness
 
@@ -48,13 +48,13 @@ Postings analyzed: **2,532** open company-board postings (684 data science, 1,54
 | Skill | Demand | Exposure | Covering courses |
 |---|---|---|---|
 | Experimentation and A/B testing | 19% | 0% | none |
-| ETL / data pipelines | 18% | 0% | none |
-| Model evaluation | 18% | 0% | none |
+| ETL / data pipelines | 19% | 0% | none |
+| Model evaluation | 17% | 0% | none |
 | APIs | 16% | 0% | none |
 | Generative AI | 15% | 0% | none |
 | Distributed systems | 14% | 0% | none |
 | Large language models | 39% | 26% | EE 269 |
-| Backend development | 13% | 0% | none |
+| Backend development | 12% | 0% | none |
 
 Well covered: Machine learning, Deep learning, Reinforcement learning, Data analysis, Statistics.
 
@@ -80,7 +80,7 @@ Well covered: Machine learning, Deep learning, Reinforcement learning, Data anal
 | Backend development | 43% | 11% | CS 110 |
 | Site reliability engineering | 26% | 0% | none |
 | APIs | 33% | 11% | CS 167 |
-| Frontend development | 27% | 11% | CS 110 |
+| Frontend development | 26% | 11% | CS 110 |
 | Safety-critical systems | 16% | 0% | none |
 | Performance optimization | 21% | 11% | CS 211 |
 | Cloud computing | 18% | 11% | CS 208 |
@@ -90,11 +90,11 @@ Well covered: Machine learning, Deep learning, Reinforcement learning, Data anal
 
 | Skill | Demand | Exposure | Covering courses |
 |---|---|---|---|
-| Backend development | 42% | 11% | CS 110 |
+| Backend development | 43% | 11% | CS 110 |
 | APIs | 33% | 11% | CS 167 |
-| Site reliability engineering | 22% | 0% | none |
+| Site reliability engineering | 21% | 0% | none |
 | Frontend development | 32% | 11% | CS 110 |
-| Safety-critical systems | 18% | 0% | none |
+| Safety-critical systems | 17% | 0% | none |
 | Performance optimization | 19% | 11% | CS 211 |
 | Cloud computing | 18% | 11% | CS 208 |
 | AI agents | 13% | 11% | CS 258 |
@@ -162,14 +162,14 @@ Well covered: Robotics simulation, Mechatronics and actuators, Perception, Machi
 | M.S. CDS | AI platform engineer | 176 | 22% |
 | M.S. CDS | AI / LLM engineer | 119 | 25% |
 | M.S. CDS | Data engineer | 45 | 36% |
-| M.S. CDS | ML engineer | 193 | 40% |
+| M.S. CDS | ML engineer | 192 | 39% |
 | M.S. CDS | Research scientist | 62 | 48% |
 | M.S. CDS | Data analyst | 7 | 61% |
 | M.S. CDS | Data scientist | 82 | 66% |
-| M.S. CS | Full-stack / frontend | 153 | 15% |
+| M.S. CS | Full-stack / frontend | 151 | 15% |
 | M.S. CS | Backend engineer | 114 | 19% |
 | M.S. CS | Infrastructure / SRE | 412 | 22% |
-| M.S. CS | Software engineer (general) | 803 | 24% |
+| M.S. CS | Software engineer (general) | 802 | 24% |
 | M.S. CS | Security engineer | 60 | 28% |
 | M.S. Robotics | Embedded / firmware | 95 | 21% |
 | M.S. Robotics | Perception / computer vision | 41 | 36% |
@@ -181,7 +181,7 @@ Well covered: Robotics simulation, Mechatronics and actuators, Perception, Machi
 
 ![trends](figures/trends.png)
 
-History covers 47 collection dates over 53 days (3,791 cleaned postings ever seen).
+History covers 48 collection dates over 54 days (3,791 cleaned postings ever seen).
 **No skill's demand changed significantly.** Each of the 411 skill and role family pairs was tested with a two-proportion z-test, Benjamini-Hochberg corrected, and required to move at least 3 points. The largest raw moves were robotics Perception (34% to 24%, q = 1.00), robotics Autonomous vehicles (45% to 36%, q = 1.00), robotics Robotics simulation (43% to 36%, q = 1.00), all within noise.
 
 ## Recommendations
@@ -203,7 +203,7 @@ Derived mechanically from the scores above. They point at where the catalog and 
 
 - **Software engineering:** no course description covers Site reliability engineering. Candidates for a new course, a module in an existing core course, or an approved outside elective.
 - **Robotics and autonomy:** no course description covers Safety-critical systems. Candidates for a new course, a module in an existing core course, or an approved outside elective.
-- **Raise exposure:** Backend development (43% of postings) is in CS 110 but reaches 11% of graduates, APIs (33% of postings) is in CS 167 but reaches 11% of graduates, Frontend development (27% of postings) is in CS 110 but reaches 11% of graduates. None of these is in a required course. Moving the content into a core course or a pick-one option raises exposure most.
+- **Raise exposure:** Backend development (43% of postings) is in CS 110 but reaches 11% of graduates, APIs (33% of postings) is in CS 167 but reaches 11% of graduates, Frontend development (26% of postings) is in CS 110 but reaches 11% of graduates. None of these is in a required course. Moving the content into a core course or a pick-one option raises exposure most.
 - **Rarely requested:** Mathematical optimization, High-performance computing, Compilers and programming languages, Statistics have high exposure but appear in under 10% of postings. Worth a look when electives are reviewed, though foundational topics are often prerequisites rather than job-posting keywords.
 - **Weakest role fit:** Full-stack / frontend (15% readiness). Students targeting it should plan electives and projects around the role's gaps on the dashboard.
 
@@ -218,7 +218,7 @@ Derived mechanically from the scores above. They point at where the catalog and 
 
 Frequent terms (TF-IDF over 1 to 3 word phrases) that no taxonomy alias covers. Each run writes the full list to `taxonomy_review_queue.csv` to review for new skills.
 
-- **Data science:** learning, research, infrastructure, model, production, training, business, machine, software, platform, engineers, evaluation
+- **Data science:** learning, research, infrastructure, model, production, business, training, machine, software, platform, engineers, evaluation
 - **Robotics:** control, test, data, embedded, vehicle, electrical, robotics, autonomous, technical, system, safety, controls
 - **Software:** platform, security, production, development, scale, performance, services, tools, reliability, code, distributed, system
 

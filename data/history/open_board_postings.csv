@@ -1,4 +1,5 @@
 first_seen,source,role_family,company,title,location,url
+2026-12-31,boards,software,spacex,"Software Engineer, Hardware Test & Automation (Starlink)","Redmond, WA",https://boards.greenhouse.io/spacex/jobs/9003982002?gh_jid=9003982002
 2026-12-30,boards,data_science,waymo,"Senior Staff Software Engineer, Machine Learning, Post Training","Mountain View, California",https://careers.withwaymo.com/jobs?gh_jid=8495501
 2026-12-30,boards,data_science,spacex,Environmental Engineer (AI Supercomputer),"Memphis, TN",https://boards.greenhouse.io/spacex/jobs/9002377002?gh_jid=9002377002
 2026-12-30,boards,software,spacex,Sr. Software Engineer (Starlink Regulatory) ,"Bastrop, TX",https://boards.greenhouse.io/spacex/jobs/9003608002?gh_jid=9003608002
@@ -800,7 +801,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-18,boards,software,okta,Staff Software Engineer,Washington D.C.,https://www.okta.com/company/careers/opportunity/8385710?gh_jid=8385710
 2026-11-18,boards,software,okta,Staff Software Engineer ,"Washington, District of Columbia, United States",https://www.okta.com/company/careers/opportunity/8359871?gh_jid=8359871
 2026-11-18,boards,software,motional,Principal Software Engineer Team Lead - Fleet Operations & Experience,"Las Vegas, Nevada, United States",https://motional.com/open-positions/?gh_jid=8208194003#/8208194003
-2026-11-18,boards,robotics,lyft,"Training Lead, Autonomous Vehicle Technician Operations","Nashville, TN",https://app.careerpuck.com/job-board/lyft/job/8948514002?gh_jid=8948514002
 2026-11-18,boards,data_science,dropbox,"Director, Strategic AI Partnerships","Remote - US: San Francisco, CA",https://jobs.dropbox.com/listing/8048844?gh_jid=8048844
 2026-11-18,boards,data_science,doordashusa,"Senior Machine Learning Scientist, Applied Causal Inference","San Francisco, CA; Sunnyvale, CA; Seattle, WA",https://job-boards.greenhouse.io/doordashusa/jobs/8399363
 2026-11-18,boards,software,discord,"Staff Software Engineer, Safety Platform",San Francisco Bay Area or Remote (U.S.),https://job-boards.greenhouse.io/discord/jobs/8948573002
@@ -1214,7 +1214,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,data_science,spacex,AI Security Software Engineer (Starshield),"Washington, DC",https://boards.greenhouse.io/spacex/jobs/8880570002?gh_jid=8880570002
 2026-11-07,boards,data_science,spacex,AI Security Software Engineer (Starshield),"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8880556002?gh_jid=8880556002
 2026-11-07,boards,data_science,spacex,AI Software Engineer (Vehicle Engineering),"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8910071002?gh_jid=8910071002
-2026-11-07,boards,software,spacex,Application Software Engineer,"Palo Alto, CA",https://boards.greenhouse.io/spacex/jobs/8611189002?gh_jid=8611189002
 2026-11-07,boards,software,spacex,Application Software Engineer,"Starbase, TX",https://boards.greenhouse.io/spacex/jobs/8611118002?gh_jid=8611118002
 2026-11-07,boards,software,spacex,Application Software Engineer,"Cape Canaveral, FL",https://boards.greenhouse.io/spacex/jobs/8643772002?gh_jid=8643772002
 2026-11-07,boards,software,spacex,Application Software Engineer,"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8675909002?gh_jid=8675909002
@@ -1253,10 +1252,8 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,robotics,spacex,Environmental & Thermal Control Engineer (Dragon),"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8904042002?gh_jid=8904042002
 2026-11-07,boards,software,spacex,Flight Software Infrastructure Engineer (Starlink),"Redmond, WA",https://boards.greenhouse.io/spacex/jobs/8692260002?gh_jid=8692260002
 2026-11-07,boards,software,spacex,Full Stack Engineer (Application Software),"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8681166002?gh_jid=8681166002
-2026-11-07,boards,software,spacex,Full Stack Engineer (Application Software),"Palo Alto, CA",https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002
 2026-11-07,boards,software,spacex,Full Stack Engineer (Application Software),"Redmond, WA",https://boards.greenhouse.io/spacex/jobs/8701392002?gh_jid=8701392002
 2026-11-07,boards,software,spacex,Full Stack Engineer (Application Software),"Cape Canaveral, FL",https://boards.greenhouse.io/spacex/jobs/8710146002?gh_jid=8710146002
-2026-11-07,boards,software,spacex,"Full Stack Engineer, Employee Experience ","Palo Alto, CA",https://boards.greenhouse.io/spacex/jobs/8763492002?gh_jid=8763492002
 2026-11-07,boards,software,spacex,Full Stack Software Engineer,"Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8784864002?gh_jid=8784864002
 2026-11-07,boards,software,spacex,Full Stack Software Engineer,"Starbase, TX",https://boards.greenhouse.io/spacex/jobs/8837547002?gh_jid=8837547002
 2026-11-07,boards,software,spacex,Full Stack Software Engineer (Application Software),"Starbase, TX",https://boards.greenhouse.io/spacex/jobs/8639573002?gh_jid=8639573002
@@ -1385,7 +1382,6 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,spacex,"Software Engineer, Flight Software (Starship)","Cape Canaveral, FL",https://boards.greenhouse.io/spacex/jobs/8933873002?gh_jid=8933873002
 2026-11-07,boards,software,spacex,"Software Engineer, Flight Software (Starship)","Starbase, TX",https://boards.greenhouse.io/spacex/jobs/8562284002?gh_jid=8562284002
 2026-11-07,boards,software,spacex,"Software Engineer, Full Stack (Data & Video Analysis)","Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8927919002?gh_jid=8927919002
-2026-11-07,boards,software,spacex,"Software Engineer, Hardware Test & Automation (Starlink)","Redmond, WA",https://boards.greenhouse.io/spacex/jobs/8565155002?gh_jid=8565155002
 2026-11-07,boards,software,spacex,"Software Engineer, Hardware Test & Automation (Starshield)","Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8574243002?gh_jid=8574243002
 2026-11-07,boards,software,spacex,"Software Engineer, High Performance Computing","Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8621463002?gh_jid=8621463002
 2026-11-07,boards,software,spacex,"Software Engineer, HITL - Top Secret Clearance","Hawthorne, CA",https://boards.greenhouse.io/spacex/jobs/8749210002?gh_jid=8749210002
@@ -3003,12 +2999,10 @@ first_seen,source,role_family,company,title,location,url
 2026-11-07,boards,software,andurilindustries,"Software Engineer, Battlespace Awareness ","Broomfield, Colorado, United States",https://boards.greenhouse.io/andurilindustries/jobs/5281214007?gh_jid=5281214007
 2026-11-07,boards,software,andurilindustries,"Software Engineer, Connected Warfare","Washington, District of Columbia, United States",https://boards.greenhouse.io/andurilindustries/jobs/4596297007?gh_jid=4596297007
 2026-11-07,boards,software,andurilindustries," Software Engineer, Discovery","Boston, Massachusetts, United States; Costa Mesa, California, United States; Washington, District of Columbia, United States",https://boards.greenhouse.io/andurilindustries/jobs/5242907007?gh_jid=5242907007
-2026-11-07,boards,software,andurilindustries,"Software Engineer, Full Stack","Irvine, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/4836302007?gh_jid=4836302007
 2026-11-07,boards,software,andurilindustries,"Software Engineer, Ghost","Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/4932891007?gh_jid=4932891007
 2026-11-07,boards,software,andurilindustries,"Software Engineer, Manufacturing Test","Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5161512007?gh_jid=5161512007
 2026-11-07,boards,software,andurilindustries,Software Engineer - Maritime,"Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5131034007?gh_jid=5131034007
 2026-11-07,boards,software,andurilindustries,Software Engineer - Maritime Integrated Solutions,"Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5220095007?gh_jid=5220095007
-2026-11-07,boards,data_science,andurilindustries,Software Engineer - ML Infrastructure,"Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5195642007?gh_jid=5195642007
 2026-11-07,boards,software,andurilindustries,Software Engineer - Modeling & Simulation,"Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5062357007?gh_jid=5062357007
 2026-11-07,boards,software,andurilindustries,Software Engineer - Payload Integrations,"Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5269031007?gh_jid=5269031007
 2026-11-07,boards,robotics,andurilindustries,"Software Engineer, Perception","Costa Mesa, California, United States",https://boards.greenhouse.io/andurilindustries/jobs/5165250007?gh_jid=5165250007
