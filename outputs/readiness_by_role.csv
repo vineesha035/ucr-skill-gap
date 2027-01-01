@@ -1,15 +1,15 @@
 program,role,n_postings,readiness
-MS Computational Data Science,AI platform engineer,176,0.21945492065751088
+MS Computational Data Science,AI platform engineer,175,0.22040464916056826
 MS Computational Data Science,AI / LLM engineer,119,0.25398745661341215
-MS Computational Data Science,Data engineer,45,0.3552466555183947
+MS Computational Data Science,Data engineer,46,0.35298281092012124
 MS Computational Data Science,ML engineer,192,0.3946968236662923
 MS Computational Data Science,Research scientist,62,0.47678871466923844
 MS Computational Data Science,Data analyst,7,0.6073781291172595
-MS Computational Data Science,Data scientist,82,0.655275382339367
+MS Computational Data Science,Data scientist,81,0.6526696562272598
 MS Computer Science,Full-stack / frontend,151,0.14679047170936074
 MS Computer Science,Backend engineer,114,0.18564263426257013
-MS Computer Science,Infrastructure / SRE,412,0.2167028204333885
-MS Computer Science,Software engineer (general),802,0.2372331617400345
+MS Computer Science,Infrastructure / SRE,412,0.21661222218537904
+MS Computer Science,Software engineer (general),800,0.23728749527914803
 MS Computer Science,Security engineer,60,0.28459481738856895
 MS Robotics,Embedded / firmware,95,0.21256776107424827
 MS Robotics,Perception / computer vision,41,0.36210029521249965

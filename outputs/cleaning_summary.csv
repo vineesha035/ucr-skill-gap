@@ -1,14 +1,14 @@
 role_family,excluded,postings
-data_science,analyzed,683
+data_science,analyzed,682
 data_science,non_engineering,83
-data_science,company_cap,54
+data_science,company_cap,53
 data_science,student_or_contract,3
 data_science,non_us,1
 robotics,analyzed,306
 robotics,company_cap,156
 robotics,non_engineering,52
 robotics,student_or_contract,1
-software,analyzed,1539
+software,analyzed,1537
 software,company_cap,247
 software,non_engineering,3
 software,student_or_contract,2
